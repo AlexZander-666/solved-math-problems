@@ -5,10 +5,21 @@
     {
       "project": "ordered-partition-large-blocks",
       "topic": "有序集合划分",
-      "scope_zh": "对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。独立版本处理固定 C、充分大 j 时的 j ≤ n ≤ Cj。",
+      "scope_zh": "对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。完整窗口版本证明：对每个固定 C ≥ 1、充分大 j、j ≤ n ≤ Cj 和所有 1 ≤ h ≤ j，第 n 行与第 n+h 行的全部根严格交错。",
       "repository": "https://github.com/AlexZander-666/ordered-partition-large-blocks",
-      "pinned_commit": "9ad7624deb3fb8b55ca93837779578b6621c9fe1",
+      "pinned_commit": "69edf9c331d7f73a16e5b61c1e949685f5baf1a3",
       "releases": [
+        {
+          "tag": "bounded-window-v1.0.0",
+          "title": "Full interlacing windows for ordered set partitions at bounded ratio",
+          "published_at": "2026-11-27T03:33:00Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-window-v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/bounded-window-v1.0.0/ordered-partitions-bounded-window.pdf",
+          "paper_sha256": "7126d1a4fa88650b60925f6eb055679578e8044f0da5cf75b8d264e3dceef964",
+          "commit": "69edf9c331d7f73a16e5b61c1e949685f5baf1a3",
+          "zenodo": null,
+          "zenodo_type": null
+        },
         {
           "tag": "v1.1.0",
           "title": "Large blocks in ordered set partitions: Factorial moments and initial interlacing",

@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 15 个数学项目、25 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 15 个数学项目、26 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -10,7 +10,7 @@
 
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
-| [初始区间及有界比例](https://github.com/AlexZander-666/ordered-partition-large-blocks) | 对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。独立版本处理固定 C、充分大 j 时的 j ≤ n ≤ Cj。 | [v1.1.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0) |
+| [初始区间及有界比例](https://github.com/AlexZander-666/ordered-partition-large-blocks) | 对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。完整窗口版本证明：对每个固定 C ≥ 1、充分大 j、j ≤ n ≤ Cj 和所有 1 ≤ h ≤ j，第 n 行与第 n+h 行的全部根严格交错。 | [bounded-window-v1.0.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-window-v1.0.0) |
 | [阈值二](https://github.com/AlexZander-666/ordered-partition-threshold-two) | 在全部规模上，任意连续三行两两严格交错；四行窗口不能一致成立。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/tag/v1.0.0) |
 | [阈值三](https://github.com/AlexZander-666/ordered-partition-threshold-three) | 在全部规模上，任意连续四行两两严格交错；四行是最大统一窗口。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/tag/v1.0.0) |
 | [阈值四](https://github.com/AlexZander-666/ordered-partition-threshold-four) | 在全部规模上，任意连续五行两两严格交错；五行是最大统一窗口。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/tag/v1.0.0) |

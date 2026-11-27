@@ -49,4 +49,4 @@
 git clone --recurse-submodules https://github.com/AlexZander-666/solved-math-problems.git
 ```
 
-子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用数学结果时，请使用具体论文的作者、标题、版本与 DOI。源码、论文及第三方材料各自沿用原项目的许可。
+子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用论文时请采用 PDF 上的作者和题名；引用复现材料时请采用所用版本的软件 DOI。源码、论文及第三方材料各自沿用原项目的许可。

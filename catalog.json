@@ -15,8 +15,10 @@
           "published_at": "2026-11-26T22:19:02Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.1.0/ordered-large-blocks.pdf",
+          "paper_sha256": "03a791c0520b55851424550345895d0a793cef0498ad63ff42d873f81c403c7b",
           "commit": "9ad7624deb3fb8b55ca93837779578b6621c9fe1",
-          "zenodo": "https://doi.org/10.5281/zenodo.24571456"
+          "zenodo": "https://doi.org/10.5281/zenodo.24571456",
+          "zenodo_type": "publication"
         },
         {
           "tag": "bounded-ratio-v1.0.0",
@@ -24,8 +26,10 @@
           "published_at": "2026-11-26T20:54:46Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-ratio-v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/bounded-ratio-v1.0.0/bounded-ratio-paper.pdf",
+          "paper_sha256": "80422da530120e7136c46cc91d3709707bae1db3de209e6c75116e9c5f9e1499",
           "commit": "4d452333be24db372ebb145dc3cb60df588a4be9",
-          "zenodo": "https://doi.org/10.5281/zenodo.24570914"
+          "zenodo": "https://doi.org/10.5281/zenodo.24570914",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.0.0",
@@ -33,8 +37,10 @@
           "published_at": "2026-11-26T20:08:43Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.0.0/ordered-large-blocks.pdf",
+          "paper_sha256": "64c34d5a9f88381b97add0aa269dc3a469a704873b4b614858ab7ee1a69b074a",
           "commit": "80edc221da3767e6740e8ca20b4f4d789a637b89",
-          "zenodo": "https://doi.org/10.5281/zenodo.24569711"
+          "zenodo": "https://doi.org/10.5281/zenodo.24569711",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -51,8 +57,10 @@
           "published_at": "2026-11-26T21:09:32Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/download/v1.0.0/threshold-two-paper.pdf",
+          "paper_sha256": "0bf7d05219d463a0295d469f5c78410b7db4233b1710ab12883fa32aefcd9568",
           "commit": "0c6d55f28c4c97cf9f592aabac288054003ae309",
-          "zenodo": "https://doi.org/10.5281/zenodo.24571210"
+          "zenodo": "https://doi.org/10.5281/zenodo.24571210",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -69,8 +77,10 @@
           "published_at": "2026-11-26T22:14:48Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/download/v1.0.0/ordered-partition-threshold-three.pdf",
+          "paper_sha256": "2978927a8079cac940f4a25fc68e059d29f2e2e76c0b60e3d71c0fbd44245541",
           "commit": "7f510569e73aab7b8d43c826e83fc785ecd6b0b7",
-          "zenodo": "https://doi.org/10.5281/zenodo.24571945"
+          "zenodo": "https://doi.org/10.5281/zenodo.24571945",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -87,8 +97,10 @@
           "published_at": "2026-11-27T00:56:46Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/download/v1.0.0/ordered-partition-threshold-four.pdf",
+          "paper_sha256": "f49e6d4e34143ad8cbc7bceabbf87d0db7b7605bfcfb65eb2f44abda98cf1aaf",
           "commit": "865e14ff14b41e490ade1950f307d3862aa02f5f",
-          "zenodo": "https://doi.org/10.5281/zenodo.24574013"
+          "zenodo": "https://doi.org/10.5281/zenodo.24574013",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -101,12 +113,14 @@
       "releases": [
         {
           "tag": "v1.0.0",
-          "title": "Extreme zeros of ordered set-partition polynomials at a fixed block-size threshold",
+          "title": "EXTREME ZEROS OF ORDERED SET-PARTITION POLYNOMIALS AT A FIXED BLOCK-SIZE THRESHOLD",
           "published_at": "2026-11-26T22:58:44Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/download/v1.0.0/ordered-partition-extreme-roots.pdf",
+          "paper_sha256": "a6171efa35ed6158f7f907f8ffe9bc4d09885f79d20439fdcde80f186bd2cf3a",
           "commit": "9a16ed9321c014d267ad95ed3fa5cd5bbd1a248a",
-          "zenodo": "https://doi.org/10.5281/zenodo.24572343"
+          "zenodo": "https://doi.org/10.5281/zenodo.24572343",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -123,8 +137,10 @@
           "published_at": "2026-11-27T01:46:55Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.2.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.2.0/ordered-partitions-linear-prefix.pdf",
+          "paper_sha256": "ea8eb2c08a55fd2bc5b74a0fd22bf4fbda14204b7ca789039b52e104d351af6c",
           "commit": "1baf21b7c717859a4894d2989ac4aa0d928b75a4",
-          "zenodo": "https://doi.org/10.5281/zenodo.24574690"
+          "zenodo": "https://doi.org/10.5281/zenodo.24574690",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.1.0",
@@ -132,8 +148,10 @@
           "published_at": "2026-11-27T01:37:52Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.1.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.1.0/ordered-partition-inner-radii-all-thresholds.pdf",
+          "paper_sha256": "68541291435c4e6b8deffb5bb7ae3b4ff3f2145fe0a6e9597d86cdce989ca921",
           "commit": "45cbc918ed5180cba220a8ade0e31f5da5e56467",
-          "zenodo": "https://doi.org/10.5281/zenodo.24574436"
+          "zenodo": "https://doi.org/10.5281/zenodo.24574436",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.0.0",
@@ -141,8 +159,10 @@
           "published_at": "2026-11-26T23:39:18Z",
           "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.0.0/ordered-partition-inner-radii.pdf",
+          "paper_sha256": "b83052e5cd5392477cbfc140580f49d88a3be5b84642feb3b1dae0a98a73f4e0",
           "commit": "eef407aee6f4bc5bd579e505f94ad0cc4946da29",
-          "zenodo": "https://doi.org/10.5281/zenodo.24573157"
+          "zenodo": "https://doi.org/10.5281/zenodo.24573157",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -159,8 +179,10 @@
           "published_at": "2026-11-26T18:11:37Z",
           "release_url": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0",
           "paper_pdf": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.1.0/ordinary-eulerian-gaps.pdf",
+          "paper_sha256": "729628af6a1ecf8b028d5bd357d273e9335ee7c1043630700abcc4d00537654d",
           "commit": "4b306cd14fa5da5ab806b8ee613e0aedded5da1a",
-          "zenodo": "https://doi.org/10.5281/zenodo.24568094"
+          "zenodo": "https://doi.org/10.5281/zenodo.24568094",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.0.0",
@@ -168,8 +190,10 @@
           "published_at": "2026-11-26T09:48:59Z",
           "release_url": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.0.0/ordinary-descent-real-zeros.pdf",
+          "paper_sha256": "bbd93a7daad5560358cd22d7e8db271fcfb3d8cb67533604aaa8ee634c9250a6",
           "commit": "e632c19bc246b819cd6b882cbf22c2fa9bc453de",
-          "zenodo": "https://doi.org/10.5281/zenodo.24555977"
+          "zenodo": "https://doi.org/10.5281/zenodo.24555977",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -182,39 +206,47 @@
       "releases": [
         {
           "tag": "v1.3.0",
-          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "title": "Interlacing of excedance polynomials with a minimum cycle length",
           "published_at": "2026-11-27T02:36:43Z",
           "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.3.0",
           "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.3.0/cutoff-seven-paper.pdf",
+          "paper_sha256": "fb8274a212f36b5a4dd82c8c3b530602fcfae86af6405229cd1328c85251def6",
           "commit": "84418bbac7f071f49394c9dc297501671e1a2052",
-          "zenodo": "https://doi.org/10.5281/zenodo.24575236"
+          "zenodo": "https://doi.org/10.5281/zenodo.24575236",
+          "zenodo_type": "software"
         },
         {
           "tag": "v1.2.0",
-          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "title": "Interlacing of excedance polynomials with a minimum cycle length",
           "published_at": "2026-11-26T16:00:58Z",
           "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.2.0",
           "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.2.0/cutoff-six-paper.pdf",
+          "paper_sha256": "ea665ecdf2783c3ed1fc7eb07b7d0f44ef23b4e268d60b656b00fadeb4624c65",
           "commit": "46dc6e9cc3d768ae8b1ed41617d4b1eef9b1b554",
-          "zenodo": "https://doi.org/10.5281/zenodo.24566861"
+          "zenodo": "https://doi.org/10.5281/zenodo.24566861",
+          "zenodo_type": "software"
         },
         {
           "tag": "v1.1.0",
-          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "title": "Interlacing of excedance polynomials with a minimum cycle length",
           "published_at": "2026-11-26T11:55:57Z",
           "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.1.0",
           "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.1.0/cutoff-five-paper.pdf",
+          "paper_sha256": "01566b268afd6896a9da4be12ca25109acf489965f0cf5402ba8fc1d5ea1d332",
           "commit": "70cad373bce521d78d6de9bcff3d29d07fc7fe9f",
-          "zenodo": "https://doi.org/10.5281/zenodo.24565707"
+          "zenodo": "https://doi.org/10.5281/zenodo.24565707",
+          "zenodo_type": "software"
         },
         {
           "tag": "v1.0.0",
-          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "title": "Interlacing of excedance polynomials with a minimum cycle length",
           "published_at": "2026-11-26T09:51:07Z",
           "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.0.0/main.pdf",
+          "paper_sha256": "1337569c5562e0eb8becc953246ecf7fb7c3481a679550bb76205fbea977fa75",
           "commit": "f8fef864286a1bbc59f96484074f28d77b1a027f",
-          "zenodo": "https://doi.org/10.5281/zenodo.24556200"
+          "zenodo": "https://doi.org/10.5281/zenodo.24556200",
+          "zenodo_type": "software"
         }
       ]
     },
@@ -231,8 +263,10 @@
           "published_at": "2026-11-26T10:09:55Z",
           "release_url": "https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/download/v1.0.0/main.pdf",
+          "paper_sha256": "6e8dca153a81a4efd2791b4ffc556021312f8034569d45d0b69f72eef27aadfd",
           "commit": "8b5b71a1567e9212fbe7d790bdd10e4b5dd96d89",
-          "zenodo": "https://doi.org/10.5281/zenodo.24556865"
+          "zenodo": "https://doi.org/10.5281/zenodo.24556865",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -249,8 +283,10 @@
           "published_at": "2026-11-26T15:54:48Z",
           "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.2.0",
           "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.2.0/cycle-selection-v1.2.0.pdf",
+          "paper_sha256": "bda047616380fc0fa7eca2fb5797cadf294c4173a4c4cc2c177aeed5d0765e55",
           "commit": "c15326ce049324f722f5c9f00af665d57106d66e",
-          "zenodo": "https://doi.org/10.5281/zenodo.24565381"
+          "zenodo": "https://doi.org/10.5281/zenodo.24565381",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.1.0",
@@ -258,8 +294,10 @@
           "published_at": "2026-11-26T11:02:59Z",
           "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.1.0",
           "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.1.0/cycle-selection.pdf",
+          "paper_sha256": "eb67a5928ec4e8d9317b947f6ca6f2de2207ae0da7b498ea561d329af1cc8b4c",
           "commit": "b2a71ddf1ecb9306cd010bb97bb91a8ba78e9381",
-          "zenodo": "https://doi.org/10.5281/zenodo.24558017"
+          "zenodo": "https://doi.org/10.5281/zenodo.24558017",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.0.0",
@@ -267,8 +305,10 @@
           "published_at": "2026-11-26T10:01:15Z",
           "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.0.0/mixed-cycle-profiles.pdf",
+          "paper_sha256": "a88e966370f1f5dbbb0d798909382bc55d0826e3548f192c97a4d8fd4a142c7b",
           "commit": "ddc806cae0dfd85cb479c4cd3a6eeacc5020efdb",
-          "zenodo": "https://doi.org/10.5281/zenodo.24556513"
+          "zenodo": "https://doi.org/10.5281/zenodo.24556513",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -285,8 +325,10 @@
           "published_at": "2026-11-26T09:01:42Z",
           "release_url": "https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/download/v1.0.0/main.pdf",
+          "paper_sha256": "c61404e6c740a14886c3d9f582fbdd81358523026d7014309c909e4c825e6b03",
           "commit": "ba40b14532de94008432ec5ce4f6245880f9a078",
-          "zenodo": "https://doi.org/10.5281/zenodo.24554683"
+          "zenodo": "https://doi.org/10.5281/zenodo.24554683",
+          "zenodo_type": "software"
         }
       ]
     },
@@ -303,8 +345,10 @@
           "published_at": "2026-11-26T10:27:50Z",
           "release_url": "https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/download/v1.0.0/main.pdf",
+          "paper_sha256": "7c35bbd5a7a764f1ec25f2a317e3da751d88ed80c1b31af76c19243012c463ca",
           "commit": "6efb88ddd3b05db0670ec109da1bf62728d6feb7",
-          "zenodo": "https://doi.org/10.5281/zenodo.24557238"
+          "zenodo": "https://doi.org/10.5281/zenodo.24557238",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -321,8 +365,10 @@
           "published_at": "2026-11-26T10:23:12Z",
           "release_url": "https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/download/v1.0.0/cluster-graph-log-concavity.pdf",
+          "paper_sha256": "1dc3ddbfd7ee08e05b3e58e193d382b6414ba7965e71a0bed9b32e9d286bd324",
           "commit": "2dbedecaeaba6baec1c306af21af56bb9f8e03f3",
-          "zenodo": "https://doi.org/10.5281/zenodo.24557108"
+          "zenodo": "https://doi.org/10.5281/zenodo.24557108",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -339,8 +385,10 @@
           "published_at": "2026-11-26T17:15:40Z",
           "release_url": "https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/download/v1.0.0/half-genus-hurwitz-paper.pdf",
+          "paper_sha256": "57a67dda887df27c38b1821cf46cfdbaec1a8a3644c09f3af6e2996dfd8818ca",
           "commit": "c15fc82794fc6ccc21bd97f9e7f6b349c17066d7",
-          "zenodo": "https://doi.org/10.5281/zenodo.24567411"
+          "zenodo": "https://doi.org/10.5281/zenodo.24567411",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -357,8 +405,10 @@
           "published_at": "2026-11-26T10:26:33Z",
           "release_url": "https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/download/v1.0.0/hurwitz-two-profiles.pdf",
+          "paper_sha256": "9937e9d3afe7209ed69678f6cf0fbcb739a4d948bb0028711ab4f76ab3ce52ed",
           "commit": "d1275153429fd1b2d365f05c2ead483c2e3e432c",
-          "zenodo": "https://doi.org/10.5281/zenodo.24557177"
+          "zenodo": "https://doi.org/10.5281/zenodo.24557177",
+          "zenodo_type": "publication"
         }
       ]
     }

@@ -17,8 +17,8 @@
           "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/bounded-window-v1.0.0/ordered-partitions-bounded-window.pdf",
           "paper_sha256": "7126d1a4fa88650b60925f6eb055679578e8044f0da5cf75b8d264e3dceef964",
           "commit": "69edf9c331d7f73a16e5b61c1e949685f5baf1a3",
-          "zenodo": null,
-          "zenodo_type": null
+          "zenodo": "https://doi.org/10.5281/zenodo.24575934",
+          "zenodo_type": "publication"
         },
         {
           "tag": "v1.1.0",

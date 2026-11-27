@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 15 个数学项目、24 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 15 个数学项目、25 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -22,7 +22,7 @@
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
 | [普通下降数](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots) | 各最小循环长度的普通下降数行全部实根；同规模整行的非负非零组合也全部实根。后续版本给出共同的 Eulerian 根间隔。 | [v1.1.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0) |
-| [长循环严格超越数](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) | 硬阈值 3 至 6 的非退化相邻行去掉共同单零根后严格交错；对独立短循环权重还证明了充分大规模的结果。 | [v1.2.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.2.0) |
+| [长循环严格超越数](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) | 硬阈值 3 至 7 的非退化相邻行去掉共同单零根后严格交错。阈值七版本另证五个独立短循环权重下，上行规模 n ≥ 96 即充分，并注明硬阈值七的独立先行工作。 | [v1.3.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.3.0) |
 | [允许全部长循环的非实根反例](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample) | 在 40 个字母上，一组允许全部长度 ≥ 39 的循环的选择规则产生四个非实根。它检验一般独立权重扩展。 | [v1.0.0](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/tag/v1.0.0) |
 | [混合、依赖性及交错失效](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures) | 规模 34、44 给出实根端点的非实根混合；规模 129、130 给出同一选择规则下各自实根却不相互交错的相邻行。 | [v1.2.0](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.2.0) |
 

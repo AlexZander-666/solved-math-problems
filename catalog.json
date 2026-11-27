@@ -176,10 +176,19 @@
     {
       "project": "long-cycle-excedance-interlacing",
       "topic": "排列统计",
-      "scope_zh": "硬阈值 3 至 6 的非退化相邻行去掉共同单零根后严格交错；对独立短循环权重还证明了充分大规模的结果。",
+      "scope_zh": "硬阈值 3 至 7 的非退化相邻行去掉共同单零根后严格交错。阈值七版本另证五个独立短循环权重下，上行规模 n ≥ 96 即充分，并注明硬阈值七的独立先行工作。",
       "repository": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing",
-      "pinned_commit": "46dc6e9cc3d768ae8b1ed41617d4b1eef9b1b554",
+      "pinned_commit": "84418bbac7f071f49394c9dc297501671e1a2052",
       "releases": [
+        {
+          "tag": "v1.3.0",
+          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "published_at": "2026-11-27T02:36:43Z",
+          "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.3.0",
+          "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.3.0/cutoff-seven-paper.pdf",
+          "commit": "84418bbac7f071f49394c9dc297501671e1a2052",
+          "zenodo": "https://doi.org/10.5281/zenodo.24575236"
+        },
         {
           "tag": "v1.2.0",
           "title": "Long-cycle excedance polynomial interlacing in Lean 4",

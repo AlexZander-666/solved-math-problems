@@ -1,0 +1,357 @@
+{
+  "author": "Bowen Zuo",
+  "affiliation": "East China University of Science and Technology",
+  "projects": [
+    {
+      "project": "ordered-partition-large-blocks",
+      "topic": "有序集合划分",
+      "scope_zh": "对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。独立版本处理固定 C、充分大 j 时的 j ≤ n ≤ Cj。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-large-blocks",
+      "pinned_commit": "9ad7624deb3fb8b55ca93837779578b6621c9fe1",
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "title": "Large blocks in ordered set partitions: Factorial moments and initial interlacing",
+          "published_at": "2026-11-26T22:19:02Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.1.0/ordered-large-blocks.pdf",
+          "commit": "9ad7624deb3fb8b55ca93837779578b6621c9fe1",
+          "zenodo": "https://doi.org/10.5281/zenodo.24571456"
+        },
+        {
+          "tag": "bounded-ratio-v1.0.0",
+          "title": "Bounded-ratio interlacing for ordered set partitions",
+          "published_at": "2026-11-26T20:54:46Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-ratio-v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/bounded-ratio-v1.0.0/bounded-ratio-paper.pdf",
+          "commit": "4d452333be24db372ebb145dc3cb60df588a4be9",
+          "zenodo": "https://doi.org/10.5281/zenodo.24570914"
+        },
+        {
+          "tag": "v1.0.0",
+          "title": "Large blocks in ordered set partitions: Factorial moments and initial interlacing",
+          "published_at": "2026-11-26T20:08:43Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.0.0/ordered-large-blocks.pdf",
+          "commit": "80edc221da3767e6740e8ca20b4f4d789a637b89",
+          "zenodo": "https://doi.org/10.5281/zenodo.24569711"
+        }
+      ]
+    },
+    {
+      "project": "ordered-partition-threshold-two",
+      "topic": "有序集合划分",
+      "scope_zh": "在全部规模上，任意连续三行两两严格交错；四行窗口不能一致成立。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-threshold-two",
+      "pinned_commit": "0c6d55f28c4c97cf9f592aabac288054003ae309",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "A sharp three-row interlacing window for ordered partitions by nonsingleton blocks",
+          "published_at": "2026-11-26T21:09:32Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/download/v1.0.0/threshold-two-paper.pdf",
+          "commit": "0c6d55f28c4c97cf9f592aabac288054003ae309",
+          "zenodo": "https://doi.org/10.5281/zenodo.24571210"
+        }
+      ]
+    },
+    {
+      "project": "ordered-partition-threshold-three",
+      "topic": "有序集合划分",
+      "scope_zh": "在全部规模上，任意连续四行两两严格交错；四行是最大统一窗口。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-threshold-three",
+      "pinned_commit": "7f510569e73aab7b8d43c826e83fc785ecd6b0b7",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Four interlacing rows of ordered set partitions at threshold three",
+          "published_at": "2026-11-26T22:14:48Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/download/v1.0.0/ordered-partition-threshold-three.pdf",
+          "commit": "7f510569e73aab7b8d43c826e83fc785ecd6b0b7",
+          "zenodo": "https://doi.org/10.5281/zenodo.24571945"
+        }
+      ]
+    },
+    {
+      "project": "ordered-partition-threshold-four",
+      "topic": "有序集合划分",
+      "scope_zh": "在全部规模上，任意连续五行两两严格交错；五行是最大统一窗口。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-threshold-four",
+      "pinned_commit": "865e14ff14b41e490ade1950f307d3862aa02f5f",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Five interlacing rows of ordered set partitions at threshold four",
+          "published_at": "2026-11-27T00:56:46Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/download/v1.0.0/ordered-partition-threshold-four.pdf",
+          "commit": "865e14ff14b41e490ade1950f307d3862aa02f5f",
+          "zenodo": "https://doi.org/10.5281/zenodo.24574013"
+        }
+      ]
+    },
+    {
+      "project": "ordered-partition-extreme-roots",
+      "topic": "有序集合划分",
+      "scope_zh": "固定阈值 j 和根数 K，规模充分大时，最外侧 K 个根简单、为负，并在 j+1 行窗口内交错。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-extreme-roots",
+      "pinned_commit": "9a16ed9321c014d267ad95ed3fa5cd5bbd1a248a",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Extreme zeros of ordered set-partition polynomials at a fixed block-size threshold",
+          "published_at": "2026-11-26T22:58:44Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/download/v1.0.0/ordered-partition-extreme-roots.pdf",
+          "commit": "9a16ed9321c014d267ad95ed3fa5cd5bbd1a248a",
+          "zenodo": "https://doi.org/10.5281/zenodo.24572343"
+        }
+      ]
+    },
+    {
+      "project": "ordered-partition-inner-radii",
+      "topic": "有序集合划分",
+      "scope_zh": "涵盖固定阈值的最近复根极限，以及固定阈值、固定最大行距时，正比例内侧根的严格交错。两个问题的版本与引用见下表。",
+      "repository": "https://github.com/AlexZander-666/ordered-partition-inner-radii",
+      "pinned_commit": "1baf21b7c717859a4894d2989ac4aa0d928b75a4",
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "title": "A linear fraction of interlacing inner zeros in ordered set partitions",
+          "published_at": "2026-11-27T01:46:55Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.2.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.2.0/ordered-partitions-linear-prefix.pdf",
+          "commit": "1baf21b7c717859a4894d2989ac4aa0d928b75a4",
+          "zenodo": "https://doi.org/10.5281/zenodo.24574690"
+        },
+        {
+          "tag": "v1.1.0",
+          "title": "The nearest complex zeros of ordered set-partition polynomials with a large-block marker",
+          "published_at": "2026-11-27T01:37:52Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.1.0/ordered-partition-inner-radii-all-thresholds.pdf",
+          "commit": "45cbc918ed5180cba220a8ade0e31f5da5e56467",
+          "zenodo": "https://doi.org/10.5281/zenodo.24574436"
+        },
+        {
+          "tag": "v1.0.0",
+          "title": "The nearest complex zeros of ordered set-partition polynomials with a large-block marker",
+          "published_at": "2026-11-26T23:39:18Z",
+          "release_url": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.0.0/ordered-partition-inner-radii.pdf",
+          "commit": "eef407aee6f4bc5bd579e505f94ad0cc4946da29",
+          "zenodo": "https://doi.org/10.5281/zenodo.24573157"
+        }
+      ]
+    },
+    {
+      "project": "cycle-minimum-descent-real-roots",
+      "topic": "排列统计",
+      "scope_zh": "各最小循环长度的普通下降数行全部实根；同规模整行的非负非零组合也全部实根。后续版本给出共同的 Eulerian 根间隔。",
+      "repository": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots",
+      "pinned_commit": "4b306cd14fa5da5ab806b8ee613e0aedded5da1a",
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "title": "Real zeros of descent polynomials for permutations with a minimum cycle length",
+          "published_at": "2026-11-26T18:11:37Z",
+          "release_url": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.1.0/ordinary-eulerian-gaps.pdf",
+          "commit": "4b306cd14fa5da5ab806b8ee613e0aedded5da1a",
+          "zenodo": "https://doi.org/10.5281/zenodo.24568094"
+        },
+        {
+          "tag": "v1.0.0",
+          "title": "Real zeros of descent polynomials for permutations with a minimum cycle length",
+          "published_at": "2026-11-26T09:48:59Z",
+          "release_url": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.0.0/ordinary-descent-real-zeros.pdf",
+          "commit": "e632c19bc246b819cd6b882cbf22c2fa9bc453de",
+          "zenodo": "https://doi.org/10.5281/zenodo.24555977"
+        }
+      ]
+    },
+    {
+      "project": "long-cycle-excedance-interlacing",
+      "topic": "排列统计",
+      "scope_zh": "硬阈值 3 至 6 的非退化相邻行去掉共同单零根后严格交错；对独立短循环权重还证明了充分大规模的结果。",
+      "repository": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing",
+      "pinned_commit": "46dc6e9cc3d768ae8b1ed41617d4b1eef9b1b554",
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "published_at": "2026-11-26T16:00:58Z",
+          "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.2.0",
+          "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.2.0/cutoff-six-paper.pdf",
+          "commit": "46dc6e9cc3d768ae8b1ed41617d4b1eef9b1b554",
+          "zenodo": "https://doi.org/10.5281/zenodo.24566861"
+        },
+        {
+          "tag": "v1.1.0",
+          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "published_at": "2026-11-26T11:55:57Z",
+          "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.1.0/cutoff-five-paper.pdf",
+          "commit": "70cad373bce521d78d6de9bcff3d29d07fc7fe9f",
+          "zenodo": "https://doi.org/10.5281/zenodo.24565707"
+        },
+        {
+          "tag": "v1.0.0",
+          "title": "Long-cycle excedance polynomial interlacing in Lean 4",
+          "published_at": "2026-11-26T09:51:07Z",
+          "release_url": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.0.0/main.pdf",
+          "commit": "f8fef864286a1bbc59f96484074f28d77b1a027f",
+          "zenodo": "https://doi.org/10.5281/zenodo.24556200"
+        }
+      ]
+    },
+    {
+      "project": "unrestricted-tail-excedance-counterexample",
+      "topic": "排列统计",
+      "scope_zh": "在 40 个字母上，一组允许全部长度 ≥ 39 的循环的选择规则产生四个非实根。它检验一般独立权重扩展。",
+      "repository": "https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample",
+      "pinned_commit": "8b5b71a1567e9212fbe7d790bdd10e4b5dd96d89",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "A nonreal excedance polynomial with an unrestricted tail of cycle lengths",
+          "published_at": "2026-11-26T10:09:55Z",
+          "release_url": "https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/download/v1.0.0/main.pdf",
+          "commit": "8b5b71a1567e9212fbe7d790bdd10e4b5dd96d89",
+          "zenodo": "https://doi.org/10.5281/zenodo.24556865"
+        }
+      ]
+    },
+    {
+      "project": "excedance-cycle-profile-mixtures",
+      "topic": "排列统计",
+      "scope_zh": "规模 34、44 给出实根端点的非实根混合；规模 129、130 给出同一选择规则下各自实根却不相互交错的相邻行。",
+      "repository": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures",
+      "pinned_commit": "c15326ce049324f722f5c9f00af665d57106d66e",
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "title": "Cycle selection and the real zeros of excedance polynomials",
+          "published_at": "2026-11-26T15:54:48Z",
+          "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.2.0",
+          "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.2.0/cycle-selection-v1.2.0.pdf",
+          "commit": "c15326ce049324f722f5c9f00af665d57106d66e",
+          "zenodo": "https://doi.org/10.5281/zenodo.24565381"
+        },
+        {
+          "tag": "v1.1.0",
+          "title": "Cycle selection and the real zeros of excedance polynomials",
+          "published_at": "2026-11-26T11:02:59Z",
+          "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.1.0/cycle-selection.pdf",
+          "commit": "b2a71ddf1ecb9306cd010bb97bb91a8ba78e9381",
+          "zenodo": "https://doi.org/10.5281/zenodo.24558017"
+        },
+        {
+          "tag": "v1.0.0",
+          "title": "Nonreal averages of real-rooted cycle-restricted excedance polynomials",
+          "published_at": "2026-11-26T10:01:15Z",
+          "release_url": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.0.0/mixed-cycle-profiles.pdf",
+          "commit": "ddc806cae0dfd85cb479c4cd3a6eeacc5020efdb",
+          "zenodo": "https://doi.org/10.5281/zenodo.24556513"
+        }
+      ]
+    },
+    {
+      "project": "polygon-ehrhart-signs",
+      "topic": "多面体与图多项式",
+      "scope_zh": "对每个凸 n 边形，面格的序多胞体恰有 max(n−12, 0) 个负 Ehrhart 系数，并确定其全部次数。十三边形先例归于 Patel。",
+      "repository": "https://github.com/AlexZander-666/polygon-ehrhart-signs",
+      "pinned_commit": "ba40b14532de94008432ec5ce4f6245880f9a078",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "The signs of all Ehrhart coefficients for face lattices of polygons",
+          "published_at": "2026-11-26T09:01:42Z",
+          "release_url": "https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/download/v1.0.0/main.pdf",
+          "commit": "ba40b14532de94008432ec5ce4f6245880f9a078",
+          "zenodo": "https://doi.org/10.5281/zenodo.24554683"
+        }
+      ]
+    },
+    {
+      "project": "equal-flags-order-polytopes",
+      "topic": "多面体与图多项式",
+      "scope_zh": "两个三维多面体有相同的完整旗向量，其面格的序多胞体却分别有 35,946 和 35,944 个 25 维面。",
+      "repository": "https://github.com/AlexZander-666/equal-flags-order-polytopes",
+      "pinned_commit": "6efb88ddd3b05db0670ec109da1bf62728d6feb7",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Equal flag vectors and different codimension-three face counts for polytopal order polytopes",
+          "published_at": "2026-11-26T10:27:50Z",
+          "release_url": "https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/download/v1.0.0/main.pdf",
+          "commit": "6efb88ddd3b05db0670ec109da1bf62728d6feb7",
+          "zenodo": "https://doi.org/10.5281/zenodo.24557238"
+        }
+      ]
+    },
+    {
+      "project": "clique-union-mobius-log-concavity",
+      "topic": "多面体与图多项式",
+      "scope_zh": "对有限个完全图的不交并，带符号加权 bond Möbius 多项式与图拟结合多胞体 h 多项式之差的系数对数凹；论文还分类了等号。",
+      "repository": "https://github.com/AlexZander-666/clique-union-mobius-log-concavity",
+      "pinned_commit": "2dbedecaeaba6baec1c306af21af56bb9f8e03f3",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Log-concavity of the Möbius and h-polynomial difference for disjoint unions of cliques",
+          "published_at": "2026-11-26T10:23:12Z",
+          "release_url": "https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/download/v1.0.0/cluster-graph-log-concavity.pdf",
+          "commit": "2dbedecaeaba6baec1c306af21af56bb9f8e03f3",
+          "zenodo": "https://doi.org/10.5281/zenodo.24557108"
+        }
+      ]
+    },
+    {
+      "project": "half-genus-hurwitz-interlacing",
+      "topic": "Hurwitz 多项式",
+      "scope_zh": "确定连通单部分半亏格单调 Hurwitz 行在所有非平凡规模的根数，并证明去掉共同零根后的连续严格交错。",
+      "repository": "https://github.com/AlexZander-666/half-genus-hurwitz-interlacing",
+      "pinned_commit": "c15fc82794fc6ccc21bd97f9e7f6b349c17066d7",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Half-genus monotone Hurwitz polynomials and differences of ultraspherical polynomials",
+          "published_at": "2026-11-26T17:15:40Z",
+          "release_url": "https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/download/v1.0.0/half-genus-hurwitz-paper.pdf",
+          "commit": "c15fc82794fc6ccc21bd97f9e7f6b349c17066d7",
+          "zenodo": "https://doi.org/10.5281/zenodo.24567411"
+        }
+      ]
+    },
+    {
+      "project": "hurwitz-two-profile-interlacing",
+      "topic": "Hurwitz 多项式",
+      "scope_zh": "对分拆 (3,2) 与 (4,2)，在每个实参数 b ≠ −1 处非零根严格交替；b = −1 时两行恒为零。",
+      "repository": "https://github.com/AlexZander-666/hurwitz-two-profile-interlacing",
+      "pinned_commit": "d1275153429fd1b2d365f05c2ead483c2e3e432c",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Strict interlacing for two genus-two deformed monotone Hurwitz polynomials",
+          "published_at": "2026-11-26T10:26:33Z",
+          "release_url": "https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/download/v1.0.0/hurwitz-two-profiles.pdf",
+          "commit": "d1275153429fd1b2d365f05c2ead483c2e3e432c",
+          "zenodo": "https://doi.org/10.5281/zenodo.24557177"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# 已公开的组合数学成果
+
+**Bowen Zuo · East China University of Science and Technology**
+
+这里汇集 15 个数学项目、24 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+
+**[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [机器可读目录](catalog.json) · [全部项目源码](projects)
+
+## 有序集合划分
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [初始区间及有界比例](https://github.com/AlexZander-666/ordered-partition-large-blocks) | 对所有 j ≥ 2，初始相邻行严格交错直至首次四次行；另证全部正阶阶乘矩从首次出现起严格增长。独立版本处理固定 C、充分大 j 时的 j ≤ n ≤ Cj。 | [v1.1.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0) |
+| [阈值二](https://github.com/AlexZander-666/ordered-partition-threshold-two) | 在全部规模上，任意连续三行两两严格交错；四行窗口不能一致成立。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/tag/v1.0.0) |
+| [阈值三](https://github.com/AlexZander-666/ordered-partition-threshold-three) | 在全部规模上，任意连续四行两两严格交错；四行是最大统一窗口。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/tag/v1.0.0) |
+| [阈值四](https://github.com/AlexZander-666/ordered-partition-threshold-four) | 在全部规模上，任意连续五行两两严格交错；五行是最大统一窗口。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/tag/v1.0.0) |
+| [模最大的根](https://github.com/AlexZander-666/ordered-partition-extreme-roots) | 固定阈值 j 和根数 K，规模充分大时，最外侧 K 个根简单、为负，并在 j+1 行窗口内交错。 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/tag/v1.0.0) |
+| [最近复根与内侧根的交错](https://github.com/AlexZander-666/ordered-partition-inner-radii) | 涵盖固定阈值的最近复根极限，以及固定阈值、固定最大行距时，正比例内侧根的严格交错。两个问题的版本与引用见下表。 | [v1.2.0](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.2.0) |
+
+## 排列统计
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [普通下降数](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots) | 各最小循环长度的普通下降数行全部实根；同规模整行的非负非零组合也全部实根。后续版本给出共同的 Eulerian 根间隔。 | [v1.1.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0) |
+| [长循环严格超越数](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) | 硬阈值 3 至 6 的非退化相邻行去掉共同单零根后严格交错；对独立短循环权重还证明了充分大规模的结果。 | [v1.2.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.2.0) |
+| [允许全部长循环的非实根反例](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample) | 在 40 个字母上，一组允许全部长度 ≥ 39 的循环的选择规则产生四个非实根。它检验一般独立权重扩展。 | [v1.0.0](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/tag/v1.0.0) |
+| [混合、依赖性及交错失效](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures) | 规模 34、44 给出实根端点的非实根混合；规模 129、130 给出同一选择规则下各自实根却不相互交错的相邻行。 | [v1.2.0](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.2.0) |
+
+## 多面体与图多项式
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [多边形面格的 Ehrhart 系数](https://github.com/AlexZander-666/polygon-ehrhart-signs) | 对每个凸 n 边形，面格的序多胞体恰有 max(n−12, 0) 个负 Ehrhart 系数，并确定其全部次数。十三边形先例归于 Patel。 | [v1.0.0](https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0) |
+| [相同旗向量的反例](https://github.com/AlexZander-666/equal-flags-order-polytopes) | 两个三维多面体有相同的完整旗向量，其面格的序多胞体却分别有 35,946 和 35,944 个 25 维面。 | [v1.0.0](https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0) |
+| [完全图不交并的对数凹性](https://github.com/AlexZander-666/clique-union-mobius-log-concavity) | 对有限个完全图的不交并，带符号加权 bond Möbius 多项式与图拟结合多胞体 h 多项式之差的系数对数凹；论文还分类了等号。 | [v1.0.0](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0) |
+
+## Hurwitz 多项式
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [半亏格、单部分 Hurwitz 行](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing) | 确定连通单部分半亏格单调 Hurwitz 行在所有非平凡规模的根数，并证明去掉共同零根后的连续严格交错。 | [v1.0.0](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/tag/v1.0.0) |
+| [亏格二的两个分拆](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing) | 对分拆 (3,2) 与 (4,2)，在每个实参数 b ≠ −1 处非零根严格交替；b = −1 时两行恒为零。 | [v1.0.0](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0) |
+
+## 下载与引用
+
+浏览单项结果可直接点击项目名。从一个入口下载所有固定版本的源码可运行：
+
+```bash
+git clone --recurse-submodules https://github.com/AlexZander-666/solved-math-problems.git
+```
+
+子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用数学结果时，请使用具体论文的作者、标题、版本与 DOI。源码、论文及第三方材料各自沿用原项目的许可。

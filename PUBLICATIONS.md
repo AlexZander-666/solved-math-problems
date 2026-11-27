@@ -1,0 +1,132 @@
+# 公开版本与论文
+
+按项目列出全部已公开的 GitHub Release。每个版本均链接到该版 PDF 和固定提交。Zenodo 链接指向对应版本的公开记录。
+
+## 初始区间及有界比例
+
+[ordered-partition-large-blocks](https://github.com/AlexZander-666/ordered-partition-large-blocks)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.1.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0) · Large blocks in ordered set partitions: Factorial moments and initial interlacing | [PDF](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.1.0/ordered-large-blocks.pdf) | [9ad7624d](https://github.com/AlexZander-666/ordered-partition-large-blocks/tree/9ad7624deb3fb8b55ca93837779578b6621c9fe1) | [DOI](https://doi.org/10.5281/zenodo.24571456) |
+| 2026-11-26 | [bounded-ratio-v1.0.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-ratio-v1.0.0) · Bounded-ratio interlacing for ordered set partitions | [PDF](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/bounded-ratio-v1.0.0/bounded-ratio-paper.pdf) | [4d452333](https://github.com/AlexZander-666/ordered-partition-large-blocks/tree/4d452333be24db372ebb145dc3cb60df588a4be9) | [DOI](https://doi.org/10.5281/zenodo.24570914) |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.0.0) · Large blocks in ordered set partitions: Factorial moments and initial interlacing | [PDF](https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/download/v1.0.0/ordered-large-blocks.pdf) | [80edc221](https://github.com/AlexZander-666/ordered-partition-large-blocks/tree/80edc221da3767e6740e8ca20b4f4d789a637b89) | [DOI](https://doi.org/10.5281/zenodo.24569711) |
+
+## 阈值二
+
+[ordered-partition-threshold-two](https://github.com/AlexZander-666/ordered-partition-threshold-two)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/tag/v1.0.0) · A sharp three-row interlacing window for ordered partitions by nonsingleton blocks | [PDF](https://github.com/AlexZander-666/ordered-partition-threshold-two/releases/download/v1.0.0/threshold-two-paper.pdf) | [0c6d55f2](https://github.com/AlexZander-666/ordered-partition-threshold-two/tree/0c6d55f28c4c97cf9f592aabac288054003ae309) | [DOI](https://doi.org/10.5281/zenodo.24571210) |
+
+## 阈值三
+
+[ordered-partition-threshold-three](https://github.com/AlexZander-666/ordered-partition-threshold-three)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/tag/v1.0.0) · Four interlacing rows of ordered set partitions at threshold three | [PDF](https://github.com/AlexZander-666/ordered-partition-threshold-three/releases/download/v1.0.0/ordered-partition-threshold-three.pdf) | [7f510569](https://github.com/AlexZander-666/ordered-partition-threshold-three/tree/7f510569e73aab7b8d43c826e83fc785ecd6b0b7) | [DOI](https://doi.org/10.5281/zenodo.24571945) |
+
+## 阈值四
+
+[ordered-partition-threshold-four](https://github.com/AlexZander-666/ordered-partition-threshold-four)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/tag/v1.0.0) · Five interlacing rows of ordered set partitions at threshold four | [PDF](https://github.com/AlexZander-666/ordered-partition-threshold-four/releases/download/v1.0.0/ordered-partition-threshold-four.pdf) | [865e14ff](https://github.com/AlexZander-666/ordered-partition-threshold-four/tree/865e14ff14b41e490ade1950f307d3862aa02f5f) | [DOI](https://doi.org/10.5281/zenodo.24574013) |
+
+## 模最大的根
+
+[ordered-partition-extreme-roots](https://github.com/AlexZander-666/ordered-partition-extreme-roots)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/tag/v1.0.0) · Extreme zeros of ordered set-partition polynomials at a fixed block-size threshold | [PDF](https://github.com/AlexZander-666/ordered-partition-extreme-roots/releases/download/v1.0.0/ordered-partition-extreme-roots.pdf) | [9a16ed93](https://github.com/AlexZander-666/ordered-partition-extreme-roots/tree/9a16ed9321c014d267ad95ed3fa5cd5bbd1a248a) | [DOI](https://doi.org/10.5281/zenodo.24572343) |
+
+## 最近复根与内侧根的交错
+
+[ordered-partition-inner-radii](https://github.com/AlexZander-666/ordered-partition-inner-radii)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | [v1.2.0](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.2.0) · A linear fraction of interlacing inner zeros in ordered set partitions | [PDF](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.2.0/ordered-partitions-linear-prefix.pdf) | [1baf21b7](https://github.com/AlexZander-666/ordered-partition-inner-radii/tree/1baf21b7c717859a4894d2989ac4aa0d928b75a4) | [DOI](https://doi.org/10.5281/zenodo.24574690) |
+| 2026-11-27 | [v1.1.0](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.1.0) · The nearest complex zeros of ordered set-partition polynomials with a large-block marker | [PDF](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.1.0/ordered-partition-inner-radii-all-thresholds.pdf) | [45cbc918](https://github.com/AlexZander-666/ordered-partition-inner-radii/tree/45cbc918ed5180cba220a8ade0e31f5da5e56467) | [DOI](https://doi.org/10.5281/zenodo.24574436) |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/tag/v1.0.0) · The nearest complex zeros of ordered set-partition polynomials with a large-block marker | [PDF](https://github.com/AlexZander-666/ordered-partition-inner-radii/releases/download/v1.0.0/ordered-partition-inner-radii.pdf) | [eef407ae](https://github.com/AlexZander-666/ordered-partition-inner-radii/tree/eef407aee6f4bc5bd579e505f94ad0cc4946da29) | [DOI](https://doi.org/10.5281/zenodo.24573157) |
+
+## 普通下降数
+
+[cycle-minimum-descent-real-roots](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.1.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0) · Real zeros of descent polynomials for permutations with a minimum cycle length | [PDF](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.1.0/ordinary-eulerian-gaps.pdf) | [4b306cd1](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/tree/4b306cd14fa5da5ab806b8ee613e0aedded5da1a) | [DOI](https://doi.org/10.5281/zenodo.24568094) |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.0.0) · Real zeros of descent polynomials for permutations with a minimum cycle length | [PDF](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/download/v1.0.0/ordinary-descent-real-zeros.pdf) | [e632c19b](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/tree/e632c19bc246b819cd6b882cbf22c2fa9bc453de) | [DOI](https://doi.org/10.5281/zenodo.24555977) |
+
+## 长循环严格超越数
+
+[long-cycle-excedance-interlacing](https://github.com/AlexZander-666/long-cycle-excedance-interlacing)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.2.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.2.0) · Long-cycle excedance polynomial interlacing in Lean 4 | [PDF](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.2.0/cutoff-six-paper.pdf) | [46dc6e9c](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/tree/46dc6e9cc3d768ae8b1ed41617d4b1eef9b1b554) | [DOI](https://doi.org/10.5281/zenodo.24566861) |
+| 2026-11-26 | [v1.1.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.1.0) · Long-cycle excedance polynomial interlacing in Lean 4 | [PDF](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.1.0/cutoff-five-paper.pdf) | [70cad373](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/tree/70cad373bce521d78d6de9bcff3d29d07fc7fe9f) | [DOI](https://doi.org/10.5281/zenodo.24565707) |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.0.0) · Long-cycle excedance polynomial interlacing in Lean 4 | [PDF](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/download/v1.0.0/main.pdf) | [f8fef864](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/tree/f8fef864286a1bbc59f96484074f28d77b1a027f) | [DOI](https://doi.org/10.5281/zenodo.24556200) |
+
+## 允许全部长循环的非实根反例
+
+[unrestricted-tail-excedance-counterexample](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/tag/v1.0.0) · A nonreal excedance polynomial with an unrestricted tail of cycle lengths | [PDF](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/releases/download/v1.0.0/main.pdf) | [8b5b71a1](https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample/tree/8b5b71a1567e9212fbe7d790bdd10e4b5dd96d89) | [DOI](https://doi.org/10.5281/zenodo.24556865) |
+
+## 混合、依赖性及交错失效
+
+[excedance-cycle-profile-mixtures](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.2.0](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.2.0) · Cycle selection and the real zeros of excedance polynomials | [PDF](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.2.0/cycle-selection-v1.2.0.pdf) | [c15326ce](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/tree/c15326ce049324f722f5c9f00af665d57106d66e) | [DOI](https://doi.org/10.5281/zenodo.24565381) |
+| 2026-11-26 | [v1.1.0](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.1.0) · Cycle selection and the real zeros of excedance polynomials | [PDF](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.1.0/cycle-selection.pdf) | [b2a71ddf](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/tree/b2a71ddf1ecb9306cd010bb97bb91a8ba78e9381) | [DOI](https://doi.org/10.5281/zenodo.24558017) |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/tag/v1.0.0) · Nonreal averages of real-rooted cycle-restricted excedance polynomials | [PDF](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/releases/download/v1.0.0/mixed-cycle-profiles.pdf) | [ddc806ca](https://github.com/AlexZander-666/excedance-cycle-profile-mixtures/tree/ddc806cae0dfd85cb479c4cd3a6eeacc5020efdb) | [DOI](https://doi.org/10.5281/zenodo.24556513) |
+
+## 多边形面格的 Ehrhart 系数
+
+[polygon-ehrhart-signs](https://github.com/AlexZander-666/polygon-ehrhart-signs)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0) · The signs of all Ehrhart coefficients for face lattices of polygons | [PDF](https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/download/v1.0.0/main.pdf) | [ba40b145](https://github.com/AlexZander-666/polygon-ehrhart-signs/tree/ba40b14532de94008432ec5ce4f6245880f9a078) | [DOI](https://doi.org/10.5281/zenodo.24554683) |
+
+## 相同旗向量的反例
+
+[equal-flags-order-polytopes](https://github.com/AlexZander-666/equal-flags-order-polytopes)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0) · Equal flag vectors and different codimension-three face counts for polytopal order polytopes | [PDF](https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/download/v1.0.0/main.pdf) | [6efb88dd](https://github.com/AlexZander-666/equal-flags-order-polytopes/tree/6efb88ddd3b05db0670ec109da1bf62728d6feb7) | [DOI](https://doi.org/10.5281/zenodo.24557238) |
+
+## 完全图不交并的对数凹性
+
+[clique-union-mobius-log-concavity](https://github.com/AlexZander-666/clique-union-mobius-log-concavity)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0) · Log-concavity of the Möbius and h-polynomial difference for disjoint unions of cliques | [PDF](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/download/v1.0.0/cluster-graph-log-concavity.pdf) | [2dbedeca](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/tree/2dbedecaeaba6baec1c306af21af56bb9f8e03f3) | [DOI](https://doi.org/10.5281/zenodo.24557108) |
+
+## 半亏格、单部分 Hurwitz 行
+
+[half-genus-hurwitz-interlacing](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/tag/v1.0.0) · Half-genus monotone Hurwitz polynomials and differences of ultraspherical polynomials | [PDF](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/download/v1.0.0/half-genus-hurwitz-paper.pdf) | [c15fc827](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/tree/c15fc82794fc6ccc21bd97f9e7f6b349c17066d7) | [DOI](https://doi.org/10.5281/zenodo.24567411) |
+
+## 亏格二的两个分拆
+
+[hurwitz-two-profile-interlacing](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0) · Strict interlacing for two genus-two deformed monotone Hurwitz polynomials | [PDF](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/download/v1.0.0/hurwitz-two-profiles.pdf) | [d1275153](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/tree/d1275153429fd1b2d365f05c2ead483c2e3e432c) | [DOI](https://doi.org/10.5281/zenodo.24557177) |

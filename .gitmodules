@@ -1,0 +1,45 @@
+[submodule "projects/ordered-partition-large-blocks"]
+	path = projects/ordered-partition-large-blocks
+	url = https://github.com/AlexZander-666/ordered-partition-large-blocks.git
+[submodule "projects/ordered-partition-threshold-two"]
+	path = projects/ordered-partition-threshold-two
+	url = https://github.com/AlexZander-666/ordered-partition-threshold-two.git
+[submodule "projects/ordered-partition-threshold-three"]
+	path = projects/ordered-partition-threshold-three
+	url = https://github.com/AlexZander-666/ordered-partition-threshold-three.git
+[submodule "projects/ordered-partition-threshold-four"]
+	path = projects/ordered-partition-threshold-four
+	url = https://github.com/AlexZander-666/ordered-partition-threshold-four.git
+[submodule "projects/ordered-partition-extreme-roots"]
+	path = projects/ordered-partition-extreme-roots
+	url = https://github.com/AlexZander-666/ordered-partition-extreme-roots.git
+[submodule "projects/ordered-partition-inner-radii"]
+	path = projects/ordered-partition-inner-radii
+	url = https://github.com/AlexZander-666/ordered-partition-inner-radii.git
+[submodule "projects/cycle-minimum-descent-real-roots"]
+	path = projects/cycle-minimum-descent-real-roots
+	url = https://github.com/AlexZander-666/cycle-minimum-descent-real-roots.git
+[submodule "projects/long-cycle-excedance-interlacing"]
+	path = projects/long-cycle-excedance-interlacing
+	url = https://github.com/AlexZander-666/long-cycle-excedance-interlacing.git
+[submodule "projects/unrestricted-tail-excedance-counterexample"]
+	path = projects/unrestricted-tail-excedance-counterexample
+	url = https://github.com/AlexZander-666/unrestricted-tail-excedance-counterexample.git
+[submodule "projects/excedance-cycle-profile-mixtures"]
+	path = projects/excedance-cycle-profile-mixtures
+	url = https://github.com/AlexZander-666/excedance-cycle-profile-mixtures.git
+[submodule "projects/polygon-ehrhart-signs"]
+	path = projects/polygon-ehrhart-signs
+	url = https://github.com/AlexZander-666/polygon-ehrhart-signs.git
+[submodule "projects/equal-flags-order-polytopes"]
+	path = projects/equal-flags-order-polytopes
+	url = https://github.com/AlexZander-666/equal-flags-order-polytopes.git
+[submodule "projects/clique-union-mobius-log-concavity"]
+	path = projects/clique-union-mobius-log-concavity
+	url = https://github.com/AlexZander-666/clique-union-mobius-log-concavity.git
+[submodule "projects/half-genus-hurwitz-interlacing"]
+	path = projects/half-genus-hurwitz-interlacing
+	url = https://github.com/AlexZander-666/half-genus-hurwitz-interlacing.git
+[submodule "projects/hurwitz-two-profile-interlacing"]
+	path = projects/hurwitz-two-profile-interlacing
+	url = https://github.com/AlexZander-666/hurwitz-two-profile-interlacing.git

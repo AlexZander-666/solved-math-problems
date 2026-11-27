@@ -259,7 +259,11 @@
           "zenodo": "https://doi.org/10.5281/zenodo.24556200",
           "zenodo_type": "software"
         }
-      ]
+      ],
+      "external_reference": {
+        "url": "https://github.com/ProgramComputer/open-math-research/blob/7200ebfa302e8520b1967eca71ac77d865a6aeeb/topics/long-cycle-excedances/all-cutoffs/README.md",
+        "scope_zh": "在 Alexandersson 的原猜想中，ProgramComputer 的全阈值论证采用 Bowen Zuo 对阈值 4、5、6 的全规模证明，并列出双方各自给出的阈值 3 证明。阈值 ≥ 7 的部分归于 ProgramComputer。该汇总将覆盖全猜想的 Lean 验证标为部分完成。"
+      }
     },
     {
       "project": "unrestricted-tail-excedance-counterexample",

@@ -19,6 +19,8 @@
 
 ## 排列统计
 
+在 Alexandersson 的原猜想中，ProgramComputer 的全阈值论证采用 Bowen Zuo 对阈值 4、5、6 的全规模证明，并列出双方各自给出的阈值 3 证明。阈值 ≥ 7 的部分归于 ProgramComputer。该汇总将覆盖全猜想的 Lean 验证标为部分完成。[全阈值证明与贡献归属（固定版本）](https://github.com/ProgramComputer/open-math-research/blob/7200ebfa302e8520b1967eca71ac77d865a6aeeb/topics/long-cycle-excedances/all-cutoffs/README.md)
+
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
 | [普通下降数](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots) | 各最小循环长度的普通下降数行全部实根；同规模整行的非负非零组合也全部实根。后续版本给出共同的 Eulerian 根间隔。 | [v1.1.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0) |

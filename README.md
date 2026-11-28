@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 16 个数学项目、27 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 17 个数学项目、28 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -48,6 +48,12 @@
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
 | [含顶点四维锥的锐四次矩](https://github.com/AlexZander-666/vertex-cone-fourth-moment) | 确定含顶点四维椭圆锥（素数 p ≡ 3 mod 4）和分裂行列式锥（任意奇素数 p）的锐四次矩常数，并分类全部复值极值函数。 | [v1.0.0](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0) |
+
+## 几何多项式
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [导数渐近式的中点余项](https://github.com/AlexZander-666/geometric-derivative-midpoint) | 在 t = −1/2 和正的四倍数 n 上，定理 5 的归一化导数误差乘 n 后严格小于 −2，并沿该子序列趋于 −2。文中还给出以定理 4 为前提的双项修正式。 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) |
 
 ## 下载与引用
 

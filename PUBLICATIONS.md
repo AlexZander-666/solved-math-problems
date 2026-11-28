@@ -141,3 +141,11 @@
 | --- | --- | --- | --- | --- |
 | 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0) · Sharp fourth-moment extension for the elliptic cone with its vertex | [PDF](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/Cone.pdf) | [1d379503](https://github.com/AlexZander-666/vertex-cone-fourth-moment/tree/1d3795039334874f2a14a93025d747f3896c88aa) | — |
 | 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0) · Sharp fourth-moment extension on the split determinant cone with its vertex | [PDF](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/SplitCone.pdf) | [1d379503](https://github.com/AlexZander-666/vertex-cone-fourth-moment/tree/1d3795039334874f2a14a93025d747f3896c88aa) | — |
+
+## 导数渐近式的中点余项
+
+[geometric-derivative-midpoint](https://github.com/AlexZander-666/geometric-derivative-midpoint)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) · The derivative remainder for geometric polynomials in arXiv:2602.15718v2 | [PDF](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/download/v1.0.0/geometric-derivative-midpoint.pdf) | [5f0e69ef](https://github.com/AlexZander-666/geometric-derivative-midpoint/tree/5f0e69ef1d31f32ef7a56809c392b186b9a22c5c) | — |

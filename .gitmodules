@@ -46,3 +46,6 @@
 [submodule "projects/vertex-cone-fourth-moment"]
 	path = projects/vertex-cone-fourth-moment
 	url = https://github.com/AlexZander-666/vertex-cone-fourth-moment.git
+[submodule "projects/geometric-derivative-midpoint"]
+	path = projects/geometric-derivative-midpoint
+	url = https://github.com/AlexZander-666/geometric-derivative-midpoint.git

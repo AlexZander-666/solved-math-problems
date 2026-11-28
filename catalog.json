@@ -426,6 +426,34 @@
           "zenodo_type": "publication"
         }
       ]
+    },
+    {
+      "project": "vertex-cone-fourth-moment",
+      "topic": "有限域调和分析",
+      "scope_zh": "确定含顶点四维椭圆锥（素数 p ≡ 3 mod 4）和分裂行列式锥（任意奇素数 p）的锐四次矩常数，并分类全部复值极值函数。",
+      "repository": "https://github.com/AlexZander-666/vertex-cone-fourth-moment",
+      "pinned_commit": "1d3795039334874f2a14a93025d747f3896c88aa",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Sharp fourth-moment extension on four-dimensional cones with their vertex",
+          "published_at": "2026-11-28T13:39:03Z",
+          "release_url": "https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0",
+          "commit": "1d3795039334874f2a14a93025d747f3896c88aa",
+          "papers": [
+            {
+              "title": "Sharp fourth-moment extension for the elliptic cone with its vertex",
+              "paper_pdf": "https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/Cone.pdf",
+              "paper_sha256": "cd16f2bb87ea1c1ffb7348f975e631fcbce742916722ab7883d1b047aca5003e"
+            },
+            {
+              "title": "Sharp fourth-moment extension on the split determinant cone with its vertex",
+              "paper_pdf": "https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/SplitCone.pdf",
+              "paper_sha256": "0205551d0bf19d92bccdd7eaa5a0f724c9f014a491d75a2f9a46e6ab511eec1b"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

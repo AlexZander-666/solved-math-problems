@@ -132,3 +132,12 @@
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
 | 2026-11-26 | [v1.0.0](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0) · Strict interlacing for two genus-two deformed monotone Hurwitz polynomials | [PDF](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/download/v1.0.0/hurwitz-two-profiles.pdf) | [d1275153](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/tree/d1275153429fd1b2d365f05c2ead483c2e3e432c) | [文献 DOI](https://doi.org/10.5281/zenodo.24557177) |
+
+## 有限域调和分析 · 含顶点四维锥
+
+[vertex-cone-fourth-moment](https://github.com/AlexZander-666/vertex-cone-fourth-moment)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0) · Sharp fourth-moment extension for the elliptic cone with its vertex | [PDF](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/Cone.pdf) | [1d379503](https://github.com/AlexZander-666/vertex-cone-fourth-moment/tree/1d3795039334874f2a14a93025d747f3896c88aa) | — |
+| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/tag/v1.0.0) · Sharp fourth-moment extension on the split determinant cone with its vertex | [PDF](https://github.com/AlexZander-666/vertex-cone-fourth-moment/releases/download/v1.0.0/SplitCone.pdf) | [1d379503](https://github.com/AlexZander-666/vertex-cone-fourth-moment/tree/1d3795039334874f2a14a93025d747f3896c88aa) | — |

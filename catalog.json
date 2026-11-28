@@ -469,7 +469,9 @@
           "release_url": "https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0",
           "paper_pdf": "https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/download/v1.0.0/geometric-derivative-midpoint.pdf",
           "paper_sha256": "2a8aad4319a90bbea76beefa426050c169038757f986a9cea6c4cd64a790d861",
-          "commit": "5f0e69ef1d31f32ef7a56809c392b186b9a22c5c"
+          "commit": "5f0e69ef1d31f32ef7a56809c392b186b9a22c5c",
+          "zenodo": "https://doi.org/10.5281/zenodo.24630680",
+          "zenodo_type": "publication"
         }
       ]
     }

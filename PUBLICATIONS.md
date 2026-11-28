@@ -148,4 +148,4 @@
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) · The derivative remainder for geometric polynomials in arXiv:2602.15718v2 | [PDF](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/download/v1.0.0/geometric-derivative-midpoint.pdf) | [5f0e69ef](https://github.com/AlexZander-666/geometric-derivative-midpoint/tree/5f0e69ef1d31f32ef7a56809c392b186b9a22c5c) | — |
+| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) · The derivative remainder for geometric polynomials in arXiv:2602.15718v2 | [PDF](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/download/v1.0.0/geometric-derivative-midpoint.pdf) | [5f0e69ef](https://github.com/AlexZander-666/geometric-derivative-midpoint/tree/5f0e69ef1d31f32ef7a56809c392b186b9a22c5c) | [文献 DOI](https://doi.org/10.5281/zenodo.24630680) |

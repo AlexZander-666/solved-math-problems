@@ -149,3 +149,11 @@
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
 | 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) · The derivative remainder for geometric polynomials in arXiv:2602.15718v2 | [PDF](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/download/v1.0.0/geometric-derivative-midpoint.pdf) | [5f0e69ef](https://github.com/AlexZander-666/geometric-derivative-midpoint/tree/5f0e69ef1d31f32ef7a56809c392b186b9a22c5c) | [文献 DOI](https://doi.org/10.5281/zenodo.24630680) |
+
+## 亏格零的全部圈型
+
+[genus-zero-deformed-monotone-hurwitz](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/tag/v1.0.0) · Simple real zeros of genus-zero deformed monotone Hurwitz polynomials | [PDF](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/download/v1.0.0/genus-zero-deformed-monotone-hurwitz.pdf) | [54491e41](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/tree/54491e4117da24a57c1c47dfb70f079cd84a9c35) | — |

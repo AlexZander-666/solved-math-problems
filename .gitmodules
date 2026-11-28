@@ -49,3 +49,6 @@
 [submodule "projects/geometric-derivative-midpoint"]
 	path = projects/geometric-derivative-midpoint
 	url = https://github.com/AlexZander-666/geometric-derivative-midpoint.git
+[submodule "projects/genus-zero-deformed-monotone-hurwitz"]
+	path = projects/genus-zero-deformed-monotone-hurwitz
+	url = https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz.git

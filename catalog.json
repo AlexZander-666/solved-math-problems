@@ -476,6 +476,26 @@
           "zenodo_type": "publication"
         }
       ]
+    },
+    {
+      "project": "genus-zero-deformed-monotone-hurwitz",
+      "topic": "Hurwitz 多项式",
+      "scope_zh": "对于每个 d ≥ 2 的固定目标置换，亏格零变形单调 Hurwitz 多项式在零处有一个单根，另有 d − 2 个互异负根。d = 1 时多项式为 1。",
+      "repository": "https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz",
+      "pinned_commit": "54491e4117da24a57c1c47dfb70f079cd84a9c35",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Simple real zeros of genus-zero deformed monotone Hurwitz polynomials",
+          "published_at": "2026-11-28T16:35:53Z",
+          "release_url": "https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/download/v1.0.0/genus-zero-deformed-monotone-hurwitz.pdf",
+          "paper_sha256": "98af585d3475e69bf1356ef1dd780827c896dce812da15e7136d1e99382ed63a",
+          "commit": "54491e4117da24a57c1c47dfb70f079cd84a9c35",
+          "zenodo": null,
+          "zenodo_type": null
+        }
+      ]
     }
   ]
 }

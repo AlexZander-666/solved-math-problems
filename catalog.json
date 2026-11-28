@@ -492,8 +492,8 @@
           "paper_pdf": "https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/download/v1.0.0/genus-zero-deformed-monotone-hurwitz.pdf",
           "paper_sha256": "98af585d3475e69bf1356ef1dd780827c896dce812da15e7136d1e99382ed63a",
           "commit": "54491e4117da24a57c1c47dfb70f079cd84a9c35",
-          "zenodo": null,
-          "zenodo_type": null
+          "zenodo": "https://doi.org/10.5281/zenodo.24632400",
+          "zenodo_type": "publication"
         }
       ]
     }

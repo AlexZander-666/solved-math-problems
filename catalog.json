@@ -480,7 +480,7 @@
     {
       "project": "genus-zero-deformed-monotone-hurwitz",
       "topic": "Hurwitz 多项式",
-      "scope_zh": "对于每个 d ≥ 2 的固定目标置换，亏格零变形单调 Hurwitz 多项式在零处有一个单根，另有 d − 2 个互异负根。d = 1 时多项式为 1。",
+      "scope_zh": "对于每个 d ≥ 2 的固定目标置换，亏格零变形单调 Hurwitz 多项式在零处有一个单根，另有 d − 2 个互异负根。d = 1 时多项式为 1。这给出 Coulter、Do 和 Moskovsky 猜想 3.13 的亏格零情形。同一论文第 2 节证明，对任意两个正圈长，将其中一个加一，去掉共同零根后两行的负根严格交错，覆盖猜想 3.14 的亏格零双圈情形。",
       "repository": "https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz",
       "pinned_commit": "54491e4117da24a57c1c47dfb70f079cd84a9c35",
       "releases": [

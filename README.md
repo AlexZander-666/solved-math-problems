@@ -42,7 +42,7 @@
 | --- | --- | --- |
 | [半亏格、单部分 Hurwitz 行](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing) | 确定连通单部分半亏格单调 Hurwitz 行在所有非平凡规模的根数，并证明去掉共同零根后的连续严格交错。 | [v1.0.0](https://github.com/AlexZander-666/half-genus-hurwitz-interlacing/releases/tag/v1.0.0) |
 | [亏格二的两个分拆](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing) | 对分拆 (3,2) 与 (4,2)，在每个实参数 b ≠ −1 处非零根严格交替；b = −1 时两行恒为零。 | [v1.0.0](https://github.com/AlexZander-666/hurwitz-two-profile-interlacing/releases/tag/v1.0.0) |
-| [亏格零的全部圈型](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz) | 对于每个 d ≥ 2 的固定目标置换，亏格零变形单调 Hurwitz 多项式在零处有一个单根，另有 d − 2 个互异负根。d = 1 时多项式为 1。 | [v1.0.0](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/tag/v1.0.0) |
+| [亏格零的全部圈型](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz) | 对于每个 d ≥ 2 的固定目标置换，亏格零变形单调 Hurwitz 多项式在零处有一个单根，另有 d − 2 个互异负根。d = 1 时多项式为 1。这给出 Coulter、Do 和 Moskovsky 猜想 3.13 的亏格零情形。同一论文第 2 节证明，对任意两个正圈长，将其中一个加一，去掉共同零根后两行的负根严格交错，覆盖猜想 3.14 的亏格零双圈情形。 | [v1.0.0](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/tag/v1.0.0) |
 
 ## 有限域调和分析
 

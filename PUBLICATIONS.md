@@ -152,6 +152,8 @@
 
 ## 亏格零的全部圈型
 
+[在本仓库阅读已公开的七页论文](papers/genus-zero-deformed-monotone-hurwitz/v1.0.0/real-rootedness.pdf)。定理 1 给出任意圈型的单行实根性，第 2 节还证明了任一圈长增长时的双圈交错。
+
 [genus-zero-deformed-monotone-hurwitz](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz)
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |

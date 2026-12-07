@@ -4,7 +4,7 @@
 
 这里汇集 18 个数学项目、29 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
-**[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [机器可读目录](catalog.json) · [全部项目源码](projects)
+**[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
 ## 有序集合划分
 

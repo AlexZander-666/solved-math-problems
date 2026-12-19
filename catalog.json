@@ -512,8 +512,8 @@
           "paper_pdf": "https://github.com/AlexZander-666/boros-moll-interlacing/releases/download/v1.0.0/Boros-Moll-interlacing.pdf",
           "paper_sha256": "3c28c2089ed331229f86c1fcb53c8ed186b71ef3c1f4e51ac34fa1a3f4606b30",
           "commit": "f13e3b57912d2a4993739f3089658b2e15b122a1",
-          "zenodo": null,
-          "zenodo_type": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25418251",
+          "zenodo_type": "publication",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"

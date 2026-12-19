@@ -166,6 +166,6 @@
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-19 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [仓库内 PDF](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) | [f13e3b57912d](https://github.com/AlexZander-666/boros-moll-interlacing/tree/f13e3b57912d2a4993739f3089658b2e15b122a1) | 暂无 DOI |
+| 2026-12-19 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [仓库内 PDF](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) | [f13e3b57912d](https://github.com/AlexZander-666/boros-moll-interlacing/tree/f13e3b57912d2a4993739f3089658b2e15b122a1) | [10.5281/zenodo.25418251](https://doi.org/10.5281/zenodo.25418251) |
 
 [Lean 定理 BorosMoll.adjacent_strict](https://github.com/AlexZander-666/boros-moll-interlacing/blob/314bf7b6ee42d8a83c16498866d7ac573d0a31a5/verification/S/Final.lean) · [验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/6af7b5778aef148dcb5a307038499f404c4418ef/evidence/run.json)

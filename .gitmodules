@@ -52,3 +52,6 @@
 [submodule "projects/genus-zero-deformed-monotone-hurwitz"]
 	path = projects/genus-zero-deformed-monotone-hurwitz
 	url = https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz.git
+[submodule "projects/boros-moll-interlacing"]
+	path = projects/boros-moll-interlacing
+	url = https://github.com/AlexZander-666/boros-moll-interlacing.git

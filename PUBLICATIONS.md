@@ -159,3 +159,13 @@
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
 | 2026-11-28 | [v1.0.0](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/tag/v1.0.0) · Simple real zeros of genus-zero deformed monotone Hurwitz polynomials | [仓库内 PDF](papers/genus-zero-deformed-monotone-hurwitz/v1.0.0/real-rootedness.pdf) · [Release](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/releases/download/v1.0.0/genus-zero-deformed-monotone-hurwitz.pdf) | [54491e41](https://github.com/AlexZander-666/genus-zero-deformed-monotone-hurwitz/tree/54491e4117da24a57c1c47dfb70f079cd84a9c35) | [文献 DOI](https://doi.org/10.5281/zenodo.24632400) |
+
+## Boros–Moll 多项式第一 Turán 变换的相邻次数严格交错
+
+[boros-moll-interlacing](https://github.com/AlexZander-666/boros-moll-interlacing) · Bowen Zuo、Xiaojuan Luo（通讯作者） · [贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-19 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [仓库内 PDF](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) | [f13e3b57912d](https://github.com/AlexZander-666/boros-moll-interlacing/tree/f13e3b57912d2a4993739f3089658b2e15b122a1) | 暂无 DOI |
+
+[Lean 定理 BorosMoll.adjacent_strict](https://github.com/AlexZander-666/boros-moll-interlacing/blob/314bf7b6ee42d8a83c16498866d7ac573d0a31a5/verification/S/Final.lean) · [验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/6af7b5778aef148dcb5a307038499f404c4418ef/evidence/run.json)

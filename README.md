@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 18 个数学项目、29 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 19 个数学项目、30 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -55,6 +55,14 @@
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
 | [导数渐近式的中点余项](https://github.com/AlexZander-666/geometric-derivative-midpoint) | 在 t = −1/2 和正的四倍数 n 上，定理 5 的归一化导数误差乘 n 后严格小于 −2，并沿该子序列趋于 −2。文中还给出以定理 4 为前提的双项修正式。 | [v1.0.0](https://github.com/AlexZander-666/geometric-derivative-midpoint/releases/tag/v1.0.0) |
+
+## Boros–Moll 多项式的第一 Turán 变换
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [第一 Turán 变换的相邻次数严格交错](https://github.com/AlexZander-666/boros-moll-interlacing) | 对每个整数 n ≥ 1，Boros–Moll 系数的第一 Turán 变换多项式 Mₙ 有 n 个互异负实根。Mₙ₊₁ 的根与 Mₙ 的根严格交错，两端各多一根。 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) |
+
+Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) · [作者贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md)
 
 ## 下载与引用
 

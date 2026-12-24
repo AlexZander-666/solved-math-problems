@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 19 个数学项目、30 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 20 个数学项目、31 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -32,6 +32,7 @@
 
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
+| [棱柱切片的 Ehrhart 分子与单位拆分](https://github.com/AlexZander-666/prism-slice-interlacing) | 对任意整数层 k ≥ 2 和任意合法单位拆分，当坐标数 n ≥ Ck 时，两行的根均为简单负实根并严格交错。显式常数 C 与上界向量、标记和层数无关。结合 ProgramComputer 的反例，最坏情形阈值为 Θ(k)。 | [v1.0.0](https://github.com/AlexZander-666/prism-slice-interlacing/releases/tag/v1.0.0) · [DOI](https://doi.org/10.5281/zenodo.25594092) |
 | [多边形面格的 Ehrhart 系数](https://github.com/AlexZander-666/polygon-ehrhart-signs) | 对每个凸 n 边形，面格的序多胞体恰有 max(n−12, 0) 个负 Ehrhart 系数，并确定其全部次数。十三边形先例归于 Patel。 | [v1.0.0](https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0) |
 | [相同旗向量的反例](https://github.com/AlexZander-666/equal-flags-order-polytopes) | 两个三维多面体有相同的完整旗向量，其面格的序多胞体却分别有 35,946 和 35,944 个 25 维面。 | [v1.0.0](https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0) |
 | [完全图不交并的对数凹性](https://github.com/AlexZander-666/clique-union-mobius-log-concavity) | 对有限个完全图的不交并，带符号加权 bond Möbius 多项式与图拟结合多胞体 h 多项式之差的系数对数凹；论文还分类了等号。 | [v1.0.0](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0) |

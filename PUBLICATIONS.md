@@ -169,3 +169,13 @@
 | 2026-12-19 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [仓库内 PDF](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) | [f13e3b57912d](https://github.com/AlexZander-666/boros-moll-interlacing/tree/f13e3b57912d2a4993739f3089658b2e15b122a1) | [10.5281/zenodo.25418251](https://doi.org/10.5281/zenodo.25418251) |
 
 [Lean 定理 BorosMoll.adjacent_strict](https://github.com/AlexZander-666/boros-moll-interlacing/blob/314bf7b6ee42d8a83c16498866d7ac573d0a31a5/verification/S/Final.lean) · [验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/6af7b5778aef148dcb5a307038499f404c4418ef/evidence/run.json)
+
+## 棱柱切片的 Ehrhart 分子与单位拆分
+
+[prism-slice-interlacing](https://github.com/AlexZander-666/prism-slice-interlacing)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-24 | [v1.0.0](https://github.com/AlexZander-666/prism-slice-interlacing/releases/tag/v1.0.0) · An Order-Optimal Linear Dimension Threshold for Interlacing of Prism-Slice Ehrhart Numerators | [PDF](papers/prism-slice-interlacing/v1.0.0/paper.pdf) | [19fa6be2d](https://github.com/AlexZander-666/prism-slice-interlacing/tree/19fa6be2d8c12b83d2631e3d3cdc2d028621d743) | [预印本](https://doi.org/10.5281/zenodo.25594092) |
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。[Prism.geometric_unit_split](https://github.com/AlexZander-666/prism-slice-interlacing/blob/85875bca63a2575603472a0eefab4239c1887d86/formal/Prism/GeometricSplit.lean) 与[验证记录](https://github.com/AlexZander-666/prism-slice-interlacing/blob/bacd99267365deb03f70d7180c2676510d18e19a/evidence/run.json)覆盖线性上界。下界引用 [ProgramComputer 定理 1](https://doi.org/10.5281/zenodo.24552196)。AI 协助范围见论文第 18 页。

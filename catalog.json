@@ -522,6 +522,32 @@
           "ai_disclosure": "https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md"
         }
       ]
+    },
+    {
+      "project": "prism-slice-interlacing",
+      "topic": "棱柱切片的 Ehrhart 分子与单位拆分",
+      "scope_zh": "对任意整数层 k ≥ 2 和任意合法单位拆分，当坐标数 n ≥ Ck 时，两行的根均为简单负实根并严格交错。显式常数 C 与上界向量、标记和层数无关。结合 ProgramComputer 的反例，最坏情形阈值为 Θ(k)。",
+      "repository": "https://github.com/AlexZander-666/prism-slice-interlacing",
+      "pinned_commit": "19fa6be2d8c12b83d2631e3d3cdc2d028621d743",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "An Order-Optimal Linear Dimension Threshold for Interlacing of Prism-Slice Ehrhart Numerators",
+          "publication_date": "2026-12-24",
+          "release_url": "https://github.com/AlexZander-666/prism-slice-interlacing/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/prism-slice-interlacing/releases/download/v1.0.0/paper.pdf",
+          "paper_sha256": "7988e9acb9c8a0c3b420ac12ae38d2766b627910d6962ca3deea016334eb2fe9",
+          "commit": "19fa6be2d8c12b83d2631e3d3cdc2d028621d743",
+          "zenodo": "https://doi.org/10.5281/zenodo.25594092",
+          "zenodo_type": "publication",
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/prism-slice-interlacing/blob/19fa6be2d8c12b83d2631e3d3cdc2d028621d743/paper/assembly.tex"
+        }
+      ]
     }
   ]
 }

@@ -548,6 +548,31 @@
           "ai_disclosure": "https://github.com/AlexZander-666/prism-slice-interlacing/blob/19fa6be2d8c12b83d2631e3d3cdc2d028621d743/paper/assembly.tex"
         }
       ]
+    },
+    {
+      "project": "simple-permutation-gamma",
+      "topic": "简单排列的双侧 γ 非负性",
+      "scope_zh": "对每个正整数 n，长度 n 的简单排列的下降数与逆下降数联合多项式在双侧 γ 基下的全部系数都是非负整数。",
+      "repository": "https://github.com/AlexZander-666/simple-permutation-gamma",
+      "pinned_commit": "cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Two-sided gamma-positivity of the descent polynomial of simple permutations",
+          "publication_date": "2026-12-26",
+          "release_url": "https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/simple-permutation-gamma/releases/download/v1.0.0/paper.pdf",
+          "paper_sha256": "d1186e52d0d4523e656f95aa2f9f3ad2791c52ad1fcc1e380006e5b76b7ca28d",
+          "commit": "cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/simple-permutation-gamma/blob/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87/paper/paper.tex"
+        }
+      ]
     }
   ]
 }

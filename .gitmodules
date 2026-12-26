@@ -58,3 +58,6 @@
 [submodule "projects/prism-slice-interlacing"]
 	path = projects/prism-slice-interlacing
 	url = https://github.com/AlexZander-666/prism-slice-interlacing.git
+[submodule "projects/simple-permutation-gamma"]
+	path = projects/simple-permutation-gamma
+	url = https://github.com/AlexZander-666/simple-permutation-gamma.git

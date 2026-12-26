@@ -179,3 +179,13 @@
 | 2026-12-24 | [v1.0.0](https://github.com/AlexZander-666/prism-slice-interlacing/releases/tag/v1.0.0) · An Order-Optimal Linear Dimension Threshold for Interlacing of Prism-Slice Ehrhart Numerators | [PDF](papers/prism-slice-interlacing/v1.0.0/paper.pdf) | [19fa6be2d](https://github.com/AlexZander-666/prism-slice-interlacing/tree/19fa6be2d8c12b83d2631e3d3cdc2d028621d743) | [预印本](https://doi.org/10.5281/zenodo.25594092) |
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。[Prism.geometric_unit_split](https://github.com/AlexZander-666/prism-slice-interlacing/blob/85875bca63a2575603472a0eefab4239c1887d86/formal/Prism/GeometricSplit.lean) 与[验证记录](https://github.com/AlexZander-666/prism-slice-interlacing/blob/bacd99267365deb03f70d7180c2676510d18e19a/evidence/run.json)覆盖线性上界。下界引用 [ProgramComputer 定理 1](https://doi.org/10.5281/zenodo.24552196)。AI 协助范围见论文第 18 页。
+
+## 简单排列的双侧 γ 非负性
+
+[simple-permutation-gamma](https://github.com/AlexZander-666/simple-permutation-gamma)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-26 | [v1.0.0](https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0) · Two-sided gamma-positivity of the descent polynomial of simple permutations | [PDF](papers/simple-permutation-gamma/v1.0.0/paper.pdf) | [cdb7a485e](https://github.com/AlexZander-666/simple-permutation-gamma/tree/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87) | — |
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。对每个正整数 n，长度 n 的简单排列的下降数与逆下降数联合多项式在双侧 γ 基下的全部系数都是非负整数。见 [Adin 等的猜想 3](https://doi.org/10.37236/7472)、[SimpleTwoSided.simple_two_sided](https://github.com/AlexZander-666/simple-permutation-gamma/blob/8f24457bf6597119388571d3552ae8783dbb821c/formal/Theorem.lean) 和[验证记录](https://github.com/AlexZander-666/simple-permutation-gamma/blob/23fff8dd2d0d5ab0f48fa669e6738cec3ce91c13/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。具体分工见论文末页。

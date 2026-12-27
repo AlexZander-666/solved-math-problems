@@ -1,4 +1,5 @@
 {
+  "author_role": "catalogue maintainer",
   "author": "Bowen Zuo",
   "affiliation": "East China University of Science and Technology",
   "projects": [
@@ -564,13 +565,14 @@
           "paper_pdf": "https://github.com/AlexZander-666/simple-permutation-gamma/releases/download/v1.0.0/paper.pdf",
           "paper_sha256": "d1186e52d0d4523e656f95aa2f9f3ad2791c52ad1fcc1e380006e5b76b7ca28d",
           "commit": "cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25659480",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
           ],
           "corresponding_author": "Xiaojuan Luo",
-          "ai_disclosure": "https://github.com/AlexZander-666/simple-permutation-gamma/blob/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87/paper/paper.tex"
+          "ai_disclosure": "https://github.com/AlexZander-666/simple-permutation-gamma/blob/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87/paper/paper.tex",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -589,13 +591,14 @@
           "paper_pdf": "https://github.com/AlexZander-666/descent-top-wilf-classification/releases/download/v1.0.0/main.pdf",
           "paper_sha256": "4e64cc014d1ecc44edbf1896893cb119ba806868ddfc7272af5e81957218d16e",
           "commit": "2d984d42533128cf3d1d117cff7e32fad196952a",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25684381",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
           ],
           "corresponding_author": "Xiaojuan Luo",
-          "ai_disclosure": "https://github.com/AlexZander-666/descent-top-wilf-classification/blob/2d984d42533128cf3d1d117cff7e32fad196952a/paper/main.tex"
+          "ai_disclosure": "https://github.com/AlexZander-666/descent-top-wilf-classification/blob/2d984d42533128cf3d1d117cff7e32fad196952a/paper/main.tex",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -664,13 +667,14 @@
           "paper_pdf": "https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.pdf",
           "paper_sha256": "42e73b4392ba539456a7ce41a25639e6d1105f548929c13ff473610159fc57f1",
           "commit": "5b7bdd653fd8167c03d3902ce0a1f3f765c73407",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25688688",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
           ],
           "corresponding_author": "Xiaojuan Luo",
-          "ai_disclosure": "https://github.com/AlexZander-666/partial-hypercombs/blob/5b7bdd653fd8167c03d3902ce0a1f3f765c73407/paper/partial-hypercombs.tex"
+          "ai_disclosure": "https://github.com/AlexZander-666/partial-hypercombs/blob/5b7bdd653fd8167c03d3902ce0a1f3f765c73407/paper/partial-hypercombs.tex",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -746,6 +750,235 @@
           ],
           "corresponding_author": "Xiaojuan Luo",
           "ai_disclosure": "https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/paper/mixed-cycles.tex"
+        }
+      ]
+    },
+    {
+      "project": "invariant-spanning-tree-correction",
+      "topic": "图的结构与计数",
+      "scope_zh": "不变生成树最大数的对数修正",
+      "repository": "https://github.com/AlexZander-666/invariant-spanning-tree-correction",
+      "pinned_commit": "d5ecae3c1bdb9de1196908a6b25906a419f5f20b",
+      "releases": [],
+      "snapshot": {
+        "title": "A positive logarithmic correction for the maximum number of invariant spanning trees",
+        "paper_pdf": "https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/paper/p30.pdf",
+        "paper_sha256": "cc3104e01decc41bdabbb9637f423b4998d873f50bc0a1aba28921d7fdd53c43",
+        "commit": "d5ecae3c1bdb9de1196908a6b25906a419f5f20b",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "total-clique-isolation-threshold",
+      "topic": "图的结构与计数",
+      "scope_zh": "全团隔离数至少为三的最小阶数",
+      "repository": "https://github.com/AlexZander-666/total-clique-isolation-threshold",
+      "pinned_commit": "97e22a093cdc231dd12a4cd3c32f71d982fecd18",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T13:30:34Z",
+          "release_url": "https://github.com/AlexZander-666/total-clique-isolation-threshold/releases/tag/v1.0.0",
+          "title": "The first order with total clique isolation number at least three",
+          "paper_pdf": "https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/97e22a093cdc231dd12a4cd3c32f71d982fecd18/output/pdf/threshold.pdf",
+          "paper_sha256": "5f810259dfe8c2d2f1b32899e3ad77d4272a05ab76c248dfed5cfb09f78d285a",
+          "commit": "97e22a093cdc231dd12a4cd3c32f71d982fecd18",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "connected-sets-block-graphs",
+      "topic": "图的结构与计数",
+      "scope_zh": "固定块数的块图与连通集",
+      "repository": "https://github.com/AlexZander-666/connected-sets-block-graphs",
+      "pinned_commit": "63da72187a5380902018bdfffa7b1e2ac4ace150",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T14:20:47Z",
+          "release_url": "https://github.com/AlexZander-666/connected-sets-block-graphs/releases/tag/v1.0.0",
+          "title": "Connected sets in block graphs with a prescribed number of blocks",
+          "paper_pdf": "https://github.com/AlexZander-666/connected-sets-block-graphs/blob/63da72187a5380902018bdfffa7b1e2ac4ace150/paper/paper.pdf",
+          "paper_sha256": "dc175f45c779c67052a7db86c597d862d2167d448db6a1c9b536297859830e27",
+          "commit": "63da72187a5380902018bdfffa7b1e2ac4ace150",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "clique-free-diameter-spanning-trees",
+      "topic": "图的结构与计数",
+      "scope_zh": "指定直径与超额的禁团图生成树",
+      "repository": "https://github.com/AlexZander-666/clique-free-diameter-spanning-trees",
+      "pinned_commit": "3721e7c1029042d0f08a5b4cbfa91af07950722e",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T14:33:22Z",
+          "release_url": "https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/releases/tag/v1.0.0",
+          "title": "Spanning trees in clique-free graphs of prescribed diameter and excess",
+          "paper_pdf": "https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/3721e7c1029042d0f08a5b4cbfa91af07950722e/paper/main.pdf",
+          "paper_sha256": "090ae29d5bbba4099467f3148c4d802e2f2bcda536fce521dd3889f43a27d05e",
+          "commit": "3721e7c1029042d0f08a5b4cbfa91af07950722e",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "toroidal-grids-cat-pcg",
+      "topic": "图的结构与计数",
+      "scope_zh": "环面网格与无权毛毛虫树的成对相容图",
+      "repository": "https://github.com/AlexZander-666/toroidal-grids-cat-pcg",
+      "pinned_commit": "50c0104859ae4effc2f1becaa53f790b07110f54",
+      "releases": [],
+      "snapshot": {
+        "title": "Toroidal grids are not pairwise compatibility graphs of unweighted caterpillars",
+        "paper_pdf": "https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/paper/torus.pdf",
+        "paper_sha256": "d6dca8a3b9508087d79c6c4304fbe236cef432686f94229ec09a05174580e229",
+        "commit": "50c0104859ae4effc2f1becaa53f790b07110f54",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "perfect-matching-even-orders",
+      "topic": "图着色与匹配",
+      "scope_zh": "有完美匹配的树与独立集数的末端对数凹性",
+      "repository": "https://github.com/AlexZander-666/perfect-matching-even-orders",
+      "pinned_commit": "7ad61ef714bc94ba3c3b17c3950dae1225356fa3",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T10:48:46Z",
+          "release_url": "https://github.com/AlexZander-666/perfect-matching-even-orders/releases/tag/v1.0.0",
+          "title": "Failure of the last log-concavity inequality at every even order from 66",
+          "paper_pdf": "https://github.com/AlexZander-666/perfect-matching-even-orders/blob/7ad61ef714bc94ba3c3b17c3950dae1225356fa3/paper/proof.pdf",
+          "paper_sha256": "944d08c5035de7a41d89f2b0863b7d3deb1c5bbbbd16d2b8abafb4422b7f0d3e",
+          "commit": "7ad61ef714bc94ba3c3b17c3950dae1225356fa3",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "slow-coloring-2-trees",
+      "topic": "图着色与匹配",
+      "scope_zh": "非三角数偏移下二树的慢染色代价",
+      "repository": "https://github.com/AlexZander-666/slow-coloring-2-trees",
+      "pinned_commit": "991471686ec649658789c543f006fd6e6683eb36",
+      "releases": [],
+      "snapshot": {
+        "title": "Minimum slow-coloring cost of 2-trees at nontriangular offsets",
+        "paper_pdf": "https://github.com/AlexZander-666/slow-coloring-2-trees/blob/991471686ec649658789c543f006fd6e6683eb36/paper/main.pdf",
+        "paper_sha256": "3ba54e85aa8078cb207d2fe3bad84235102a9e1f9fc34724ef7bad7a2e63340a",
+        "commit": "991471686ec649658789c543f006fd6e6683eb36",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "graph-permutation-cycle-products",
+      "topic": "排列统计",
+      "scope_zh": "图支撑排列统计与圈乘积的恢复",
+      "repository": "https://github.com/AlexZander-666/graph-permutation-cycle-products",
+      "pinned_commit": "1efd6323dd60887a4edcaeb3e6c280e424074c42",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T14:11:44Z",
+          "release_url": "https://github.com/AlexZander-666/graph-permutation-cycle-products/releases/tag/v1.0.0",
+          "title": "Recovering cycle products from graph-supported permutation statistics",
+          "paper_pdf": "https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/1efd6323dd60887a4edcaeb3e6c280e424074c42/paper/main.pdf",
+          "paper_sha256": "dd5845035e9010b6bd7e62b5d688edc5eb67daffc14ea1c7234f63244131020b",
+          "commit": "1efd6323dd60887a4edcaeb3e6c280e424074c42",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "callan-word-growth",
+      "topic": "排列统计",
+      "scope_zh": "避开 23-1-4 的排列与 Callan 生长操作",
+      "repository": "https://github.com/AlexZander-666/callan-word-growth",
+      "pinned_commit": "73316398b60ddace34f7393517fbcebd8e87ee01",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-27T13:30:20Z",
+          "release_url": "https://github.com/AlexZander-666/callan-word-growth/releases/tag/v1.0.0",
+          "title": "A word rule for each Callan growth operation on 23-1-4 avoiders",
+          "paper_pdf": "https://github.com/AlexZander-666/callan-word-growth/blob/73316398b60ddace34f7393517fbcebd8e87ee01/paper/main.pdf",
+          "paper_sha256": "6b0ff524c40d058d87982ace941dea6b038ab2d1b237465f237d8b19582e338c",
+          "commit": "73316398b60ddace34f7393517fbcebd8e87ee01",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ]
+    },
+    {
+      "project": "interval-semigroup-power-sums",
+      "topic": "数值半群",
+      "scope_zh": "区间生成半群多项式的倒根幂和",
+      "repository": "https://github.com/AlexZander-666/interval-semigroup-power-sums",
+      "pinned_commit": "62b7718c637ba82a25fa01ec2935556889b681c0",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-23T02:22:32Z",
+          "release_url": "https://github.com/AlexZander-666/interval-semigroup-power-sums/releases/tag/v1.0.0",
+          "title": "A reciprocal-root power sum for numerical semigroups generated by an interval",
+          "paper_pdf": "https://github.com/AlexZander-666/interval-semigroup-power-sums/blob/62b7718c637ba82a25fa01ec2935556889b681c0/interval.pdf",
+          "paper_sha256": "169f3a22883770168d61dc293b2607c113b6499b74afa3ce877b66a94fe4e1be",
+          "commit": "62b7718c637ba82a25fa01ec2935556889b681c0",
+          "zenodo": "https://doi.org/10.5281/zenodo.25549571",
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "zenodo_type": "publication"
         }
       ]
     }

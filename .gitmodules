@@ -82,3 +82,33 @@
 [submodule "projects/solid-metric-cycles"]
 	path = projects/solid-metric-cycles
 	url = https://github.com/AlexZander-666/solid-metric-cycles.git
+[submodule "projects/clique-free-diameter-spanning-trees"]
+	path = projects/clique-free-diameter-spanning-trees
+	url = https://github.com/AlexZander-666/clique-free-diameter-spanning-trees.git
+[submodule "projects/connected-sets-block-graphs"]
+	path = projects/connected-sets-block-graphs
+	url = https://github.com/AlexZander-666/connected-sets-block-graphs.git
+[submodule "projects/graph-permutation-cycle-products"]
+	path = projects/graph-permutation-cycle-products
+	url = https://github.com/AlexZander-666/graph-permutation-cycle-products.git
+[submodule "projects/total-clique-isolation-threshold"]
+	path = projects/total-clique-isolation-threshold
+	url = https://github.com/AlexZander-666/total-clique-isolation-threshold.git
+[submodule "projects/callan-word-growth"]
+	path = projects/callan-word-growth
+	url = https://github.com/AlexZander-666/callan-word-growth.git
+[submodule "projects/slow-coloring-2-trees"]
+	path = projects/slow-coloring-2-trees
+	url = https://github.com/AlexZander-666/slow-coloring-2-trees.git
+[submodule "projects/toroidal-grids-cat-pcg"]
+	path = projects/toroidal-grids-cat-pcg
+	url = https://github.com/AlexZander-666/toroidal-grids-cat-pcg.git
+[submodule "projects/invariant-spanning-tree-correction"]
+	path = projects/invariant-spanning-tree-correction
+	url = https://github.com/AlexZander-666/invariant-spanning-tree-correction.git
+[submodule "projects/perfect-matching-even-orders"]
+	path = projects/perfect-matching-even-orders
+	url = https://github.com/AlexZander-666/perfect-matching-even-orders.git
+[submodule "projects/interval-semigroup-power-sums"]
+	path = projects/interval-semigroup-power-sums
+	url = https://github.com/AlexZander-666/interval-semigroup-power-sums.git

@@ -1,6 +1,6 @@
 # 公开版本与论文
 
-按项目列出全部已公开的 GitHub Release。每个版本均链接到该版 PDF 和固定提交。论文题名取自该版 PDF 首页。Zenodo 一栏注明对应 DOI 的存档类型。
+按项目列出 GitHub Release 和单独标记的仓库快照。快照按提交固定，发布日期留空。每个版本均链接到该版 PDF 和固定提交。论文题名取自该版 PDF 首页。Zenodo 一栏注明对应 DOI 的存档类型。
 
 ## 初始区间及有界比例
 
@@ -186,7 +186,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。[Prism.geometric_unit_split](https:
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-26 | [v1.0.0](https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0) · Two-sided gamma-positivity of the descent polynomial of simple permutations | [PDF](papers/simple-permutation-gamma/v1.0.0/paper.pdf) | [cdb7a485e](https://github.com/AlexZander-666/simple-permutation-gamma/tree/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87) | — |
+| 2026-12-26 | [v1.0.0](https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0) · Two-sided gamma-positivity of the descent polynomial of simple permutations | [PDF](papers/simple-permutation-gamma/v1.0.0/paper.pdf) | [cdb7a485e](https://github.com/AlexZander-666/simple-permutation-gamma/tree/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87) | [文献 DOI](https://doi.org/10.5281/zenodo.25659480) |
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。对每个正整数 n，长度 n 的简单排列的下降数与逆下降数联合多项式在双侧 γ 基下的全部系数都是非负整数。见 [Adin 等的猜想 3](https://doi.org/10.37236/7472)、[SimpleTwoSided.simple_two_sided](https://github.com/AlexZander-666/simple-permutation-gamma/blob/8f24457bf6597119388571d3552ae8783dbb821c/formal/Theorem.lean) 和[验证记录](https://github.com/AlexZander-666/simple-permutation-gamma/blob/23fff8dd2d0d5ab0f48fa669e6738cec3ce91c13/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。具体分工见论文末页。
 
@@ -196,7 +196,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。对每个正整数 n，长度 n 的
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/descent-top-wilf-classification/releases/tag/v1.0.0) · A formal proof of Burstein's descent-top classification for patterns of length four | [PDF](papers/descent-top-wilf-classification/v1.0.0/paper.pdf) | [2d984d425](https://github.com/AlexZander-666/descent-top-wilf-classification/tree/2d984d42533128cf3d1d117cff7e32fad196952a) | — |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/descent-top-wilf-classification/releases/tag/v1.0.0) · A formal proof of Burstein's descent-top classification for patterns of length four | [PDF](papers/descent-top-wilf-classification/v1.0.0/paper.pdf) | [2d984d425](https://github.com/AlexZander-666/descent-top-wilf-classification/tree/2d984d42533128cf3d1d117cff7e32fad196952a) | [文献 DOI](https://doi.org/10.5281/zenodo.25684381) |
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。按每个长度和每个下降顶值集合刻画全部四字经典模式的等价类。Lean 证明涵盖五个非单元素类和全部 266 对跨类分离，并给出 2314 与 3124 同时保持下降顶集、上升底集及末项的双射存在性。 本稿自足形式化复验 [Burstein 猜想 11](https://arxiv.org/pdf/2306.08065v6#page=13)。[Norris 的先行预稿](https://github.com/12fn/descent-tops-2314-3124/blob/da0b9401e13bc8c4e5bcde0f14cc1102d56be2e6/paper/paper.tex) 已给出更强的联合陈述并列出分类。见 [P8.wilf](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/3791efa65626db4e3d0debd3f479227a05c18915/formal/Results.lean) 和[验证记录](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/871cfdbd11fd1d5437a5492dda0d32b25b35ae6e/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。
 
@@ -234,7 +234,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/partial-hypercombs/releases/tag/v1.0.0) · Log-concavity for uniform linear hypercombs with missing teeth | [仓库内 PDF](papers/partial-hypercombs/v1.0.0/partial-hypercombs.pdf) · [Release](https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.pdf) | [5b7bdd653](https://github.com/AlexZander-666/partial-hypercombs/tree/5b7bdd653fd8167c03d3902ce0a1f3f765c73407) | — |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/partial-hypercombs/releases/tag/v1.0.0) · Log-concavity for uniform linear hypercombs with missing teeth | [仓库内 PDF](papers/partial-hypercombs/v1.0.0/partial-hypercombs.pdf) · [Release](https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.pdf) | [5b7bdd653](https://github.com/AlexZander-666/partial-hypercombs/tree/5b7bdd653fd8167c03d3902ce0a1f3f765c73407) | [文献 DOI](https://doi.org/10.5281/zenodo.25688688) |
 
 对任意 n ≥ 1、ℓ ≥ 3，在有 n 条脊边的 ℓ 元线性超梳中任意保留 k 个齿（0 ≤ k ≤ n+1）。强独立集按大小计数的正支撑恰为 0 至 n+k，序列在每个内点弱对数凹。
 
@@ -291,3 +291,107 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策
 Lean 证明见 [P48.solution_correct](https://github.com/AlexZander-666/solid-metric-cycles/blob/fa5368c051a26cda01799a881b6477f2759cf2ec/lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/validation/run.json)。复现附件为 [mixed-cycles.zip](https://github.com/AlexZander-666/solid-metric-cycles/releases/download/v1.0.0/mixed-cycles.zip)。
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/paper/mixed-cycles.tex)见论文第 4 页。
+
+## 图论、排列与数值半群补编
+
+以下十篇论文均由 Bowen Zuo 和 Xiaojuan Luo（通讯作者）署名，单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。论文及软件的许可分别见原项目。
+
+## 不变生成树最大数的对数修正
+
+[invariant-spanning-tree-correction](https://github.com/AlexZander-666/invariant-spanning-tree-correction)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) · A positive logarithmic correction for the maximum number of invariant spanning trees | [PDF](papers/invariant-spanning-tree-correction/d5ecae3c1bdb/paper.pdf) | [d5ecae3c1](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) | — |
+
+Lean 声明见 [`P30.logarithmic_correction`](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/72901942e6c4b5c93057416e22ecdcea233a40cf/lean/InvariantTrees.lean)、[`P30.explicit_bound`](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/72901942e6c4b5c93057416e22ecdcea233a40cf/lean/InvariantTrees.lean)。另见[验证记录](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/verification/run.json)。
+
+## 全团隔离数至少为三的最小阶数
+
+[total-clique-isolation-threshold](https://github.com/AlexZander-666/total-clique-isolation-threshold)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/total-clique-isolation-threshold/releases/tag/v1.0.0) · The first order with total clique isolation number at least three | [PDF](papers/total-clique-isolation-threshold/v1.0.0/paper.pdf) | [97e22a093](https://github.com/AlexZander-666/total-clique-isolation-threshold/tree/97e22a093cdc231dd12a4cd3c32f71d982fecd18) | — |
+
+Lean 声明见 [`Isolation43.Literal.pair`](https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/16c2318586ee0e054ce14df0eab945e6e865ed3e/lean/Contract43.lean)。另见[验证记录](https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/97e22a093cdc231dd12a4cd3c32f71d982fecd18/verification/run.json)。
+
+## 固定块数的块图与连通集
+
+[connected-sets-block-graphs](https://github.com/AlexZander-666/connected-sets-block-graphs)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/connected-sets-block-graphs/releases/tag/v1.0.0) · Connected sets in block graphs with a prescribed number of blocks | [PDF](papers/connected-sets-block-graphs/v1.0.0/paper.pdf) | [63da72187](https://github.com/AlexZander-666/connected-sets-block-graphs/tree/63da72187a5380902018bdfffa7b1e2ac4ace150) | — |
+
+Lean 声明见 [`Block20.certified`](https://github.com/AlexZander-666/connected-sets-block-graphs/blob/236a24aef4809f39b802cf9cdfcebc5cd7a6a6c8/lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/connected-sets-block-graphs/blob/d1fb3901de92045b1a6298e8d6d1cd607128b691/evidence/run.json)。
+
+## 指定直径与超额的禁团图生成树
+
+[clique-free-diameter-spanning-trees](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/releases/tag/v1.0.0) · Spanning trees in clique-free graphs of prescribed diameter and excess | [PDF](papers/clique-free-diameter-spanning-trees/v1.0.0/paper.pdf) | [3721e7c10](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/tree/3721e7c1029042d0f08a5b4cbfa91af07950722e) | — |
+
+Lean 声明见 [`Publication.classification`](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/9ef0d51e787dc9c1ca193555c765381cbc9fed37/Lean/Publication.lean)、[`Publication.compare`](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/9ef0d51e787dc9c1ca193555c765381cbc9fed37/Lean/Publication.lean)、[`Publication.general`](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/9ef0d51e787dc9c1ca193555c765381cbc9fed37/Lean/Publication.lean)、[`Publication.three`](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/9ef0d51e787dc9c1ca193555c765381cbc9fed37/Lean/Publication.lean)。另见[验证记录](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/blob/3721e7c1029042d0f08a5b4cbfa91af07950722e/verification/run.json)。
+
+## 环面网格与无权毛毛虫树的成对相容图
+
+[toroidal-grids-cat-pcg](https://github.com/AlexZander-666/toroidal-grids-cat-pcg)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) · Toroidal grids are not pairwise compatibility graphs of unweighted caterpillars | [PDF](papers/toroidal-grids-cat-pcg/50c0104859ae/paper.pdf) | [50c010485](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) | — |
+
+Lean 声明见 [`Torus51.cat_iff_difference`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Build.lean)、[`Torus51.classification`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Main.lean)、[`Torus51.original`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Main.lean)。另见[验证记录](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/verification/run.json)。
+
+## 有完美匹配的树与独立集数的末端对数凹性
+
+[perfect-matching-even-orders](https://github.com/AlexZander-666/perfect-matching-even-orders)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/perfect-matching-even-orders/releases/tag/v1.0.0) · Failure of the last log-concavity inequality at every even order from 66 | [PDF](papers/perfect-matching-even-orders/v1.0.0/paper.pdf) | [7ad61ef71](https://github.com/AlexZander-666/perfect-matching-even-orders/tree/7ad61ef714bc94ba3c3b17c3950dae1225356fa3) | — |
+
+Lean 声明见 [`Tail41.all_orders`](https://github.com/AlexZander-666/perfect-matching-even-orders/blob/883dfad1a5db5da46d1da455086a610701a0dde9/proof/Main.lean)、[`Tail41.all_orders_explicit`](https://github.com/AlexZander-666/perfect-matching-even-orders/blob/883dfad1a5db5da46d1da455086a610701a0dde9/proof/Main.lean)。另见[验证记录](https://github.com/AlexZander-666/perfect-matching-even-orders/blob/7ad61ef714bc94ba3c3b17c3950dae1225356fa3/evidence/run.json)。
+
+## 非三角数偏移下二树的慢染色代价
+
+[slow-coloring-2-trees](https://github.com/AlexZander-666/slow-coloring-2-trees)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) · Minimum slow-coloring cost of 2-trees at nontriangular offsets | [PDF](papers/slow-coloring-2-trees/991471686ec6/paper.pdf) | [991471686](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) | — |
+
+Lean 声明见 [`Slow39.star_baseline`](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/ee6f1170bda27021dac0345a5a90e114241019c4/formal/Slow39/Join.lean)、[`Slow39.ireland_second`](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/ee6f1170bda27021dac0345a5a90e114241019c4/formal/Slow39/Finish.lean)。另见[验证记录](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/3f8c7c52ca48cb15729b1a347cc57c5dcfe72f95/evidence/run.json)。
+
+## 图支撑排列统计与圈乘积的恢复
+
+[graph-permutation-cycle-products](https://github.com/AlexZander-666/graph-permutation-cycle-products)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/graph-permutation-cycle-products/releases/tag/v1.0.0) · Recovering cycle products from graph-supported permutation statistics | [PDF](papers/graph-permutation-cycle-products/v1.0.0/paper.pdf) | [1efd6323d](https://github.com/AlexZander-666/graph-permutation-cycle-products/tree/1efd6323dd60887a4edcaeb3e6c280e424074c42) | — |
+
+Lean 声明见 [`P18.classification`](https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/4939f36cfd6891b9a05a926ba3607ab4e44dffda/P18-Lean/Question84.lean)、[`P18.classification_layers`](https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/4939f36cfd6891b9a05a926ba3607ab4e44dffda/P18-Lean/Question84.lean)、[`P18.classification_stable`](https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/4939f36cfd6891b9a05a926ba3607ab4e44dffda/P18-Lean/Question84.lean)、[`P18.number`](https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/4939f36cfd6891b9a05a926ba3607ab4e44dffda/P18-Lean/Question84.lean)。另见[验证记录](https://github.com/AlexZander-666/graph-permutation-cycle-products/blob/156381615e791bd7f4543ed34113650dbed42504/verification/run.json)。
+
+## 避开 23-1-4 的排列与 Callan 生长操作
+
+[callan-word-growth](https://github.com/AlexZander-666/callan-word-growth)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/callan-word-growth/releases/tag/v1.0.0) · A word rule for each Callan growth operation on 23-1-4 avoiders | [PDF](papers/callan-word-growth/v1.0.0/paper.pdf) | [73316398b](https://github.com/AlexZander-666/callan-word-growth/tree/73316398b60ddace34f7393517fbcebd8e87ee01) | — |
+
+Lean 声明见 [`P32.word_rule`](https://github.com/AlexZander-666/callan-word-growth/blob/0716623b25a5d719d73764d85b6781df7d00d6c4/lean/Canonical.lean)。另见[验证记录](https://github.com/AlexZander-666/callan-word-growth/blob/73316398b60ddace34f7393517fbcebd8e87ee01/evidence/run.json)。
+
+## 区间生成半群多项式的倒根幂和
+
+[interval-semigroup-power-sums](https://github.com/AlexZander-666/interval-semigroup-power-sums)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-23 | [v1.0.0](https://github.com/AlexZander-666/interval-semigroup-power-sums/releases/tag/v1.0.0) · A reciprocal-root power sum for numerical semigroups generated by an interval | [PDF](papers/interval-semigroup-power-sums/v1.0.0/paper.pdf) | [62b7718c6](https://github.com/AlexZander-666/interval-semigroup-power-sums/tree/62b7718c637ba82a25fa01ec2935556889b681c0) | [文献 DOI](https://doi.org/10.5281/zenodo.25549571) |
+
+Lean 声明见 [`IntervalBridge.all_widths`](https://github.com/AlexZander-666/interval-semigroup-power-sums/blob/6e3fdbfe23f85b5dd2725525b42f4dd4f7b052d8/formal/IntervalBridge.lean)、[`IntervalBridge.high_width`](https://github.com/AlexZander-666/interval-semigroup-power-sums/blob/6e3fdbfe23f85b5dd2725525b42f4dd4f7b052d8/formal/IntervalBridge.lean)。另见[验证记录](https://github.com/AlexZander-666/interval-semigroup-power-sums/blob/fd375ba46365a91ad21a27320020dd91a3fcb640/evidence/run.json)。

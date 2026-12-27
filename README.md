@@ -1,8 +1,10 @@
 # 已公开的数学成果
 
-**Bowen Zuo · East China University of Science and Technology**
+**索引维护者 Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 28 个数学项目、39 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+引用论文时，请按各版本题名页列出全部作者。
+
+这里汇集 38 个数学项目，含 46 个 GitHub Release 和 3 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -83,6 +85,23 @@
 
 Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) · [作者贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md)
 
+## 图论、排列与数值半群补编
+
+| 主题 | 项目 | 论文 | 版本 |
+| --- | --- | --- | --- |
+| 图的结构与计数 | [不变生成树最大数的对数修正](https://github.com/AlexZander-666/invariant-spanning-tree-correction) | [PDF](papers/invariant-spanning-tree-correction/d5ecae3c1bdb/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) |
+| 图的结构与计数 | [全团隔离数至少为三的最小阶数](https://github.com/AlexZander-666/total-clique-isolation-threshold) | [PDF](papers/total-clique-isolation-threshold/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/total-clique-isolation-threshold/releases/tag/v1.0.0) |
+| 图的结构与计数 | [固定块数的块图与连通集](https://github.com/AlexZander-666/connected-sets-block-graphs) | [PDF](papers/connected-sets-block-graphs/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/connected-sets-block-graphs/releases/tag/v1.0.0) |
+| 图的结构与计数 | [指定直径与超额的禁团图生成树](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees) | [PDF](papers/clique-free-diameter-spanning-trees/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/clique-free-diameter-spanning-trees/releases/tag/v1.0.0) |
+| 图的结构与计数 | [环面网格与无权毛毛虫树的成对相容图](https://github.com/AlexZander-666/toroidal-grids-cat-pcg) | [PDF](papers/toroidal-grids-cat-pcg/50c0104859ae/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) |
+| 图着色与匹配 | [有完美匹配的树与独立集数的末端对数凹性](https://github.com/AlexZander-666/perfect-matching-even-orders) | [PDF](papers/perfect-matching-even-orders/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/perfect-matching-even-orders/releases/tag/v1.0.0) |
+| 图着色与匹配 | [非三角数偏移下二树的慢染色代价](https://github.com/AlexZander-666/slow-coloring-2-trees) | [PDF](papers/slow-coloring-2-trees/991471686ec6/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) |
+| 排列统计 | [图支撑排列统计与圈乘积的恢复](https://github.com/AlexZander-666/graph-permutation-cycle-products) | [PDF](papers/graph-permutation-cycle-products/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/graph-permutation-cycle-products/releases/tag/v1.0.0) |
+| 排列统计 | [避开 23-1-4 的排列与 Callan 生长操作](https://github.com/AlexZander-666/callan-word-growth) | [PDF](papers/callan-word-growth/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/callan-word-growth/releases/tag/v1.0.0) |
+| 数值半群 | [区间生成半群多项式的倒根幂和](https://github.com/AlexZander-666/interval-semigroup-power-sums) | [PDF](papers/interval-semigroup-power-sums/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/interval-semigroup-power-sums/releases/tag/v1.0.0) |
+
+仓库快照固定到公开提交，未计入 Release。各篇的 Lean 声明、验证记录和引用信息见[版本清单](PUBLICATIONS.md#图论排列与数值半群补编)。
+
 ## 下载与引用
 
 浏览单项结果可直接点击项目名。要下载每个项目当前固定的源码，可运行以下命令。历史版本见[版本表](PUBLICATIONS.md)中的固定提交。
@@ -91,4 +110,4 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 git clone --recurse-submodules https://github.com/AlexZander-666/solved-math-problems.git
 ```
 
-子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用论文时请采用 PDF 上的作者和题名；引用复现材料时，有软件 DOI 的版本请采用相应 DOI，其余请注明仓库、版本和固定提交。源码、论文及第三方材料各自沿用原项目的许可。
+子模块固定到索引所列版本或快照的提交。大型证书和独立重建材料可从对应 Release 下载。引用论文时请采用 PDF 上的作者和题名；引用复现材料时，有软件 DOI 的版本请采用相应 DOI，其余请注明仓库、版本和固定提交。源码、论文及第三方材料各自沿用原项目的许可。

@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 22 个数学项目、33 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 24 个数学项目、35 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -38,6 +38,13 @@
 | [多边形面格的 Ehrhart 系数](https://github.com/AlexZander-666/polygon-ehrhart-signs) | 对每个凸 n 边形，面格的序多胞体恰有 max(n−12, 0) 个负 Ehrhart 系数，并确定其全部次数。十三边形先例归于 Patel。 | [v1.0.0](https://github.com/AlexZander-666/polygon-ehrhart-signs/releases/tag/v1.0.0) |
 | [相同旗向量的反例](https://github.com/AlexZander-666/equal-flags-order-polytopes) | 两个三维多面体有相同的完整旗向量，其面格的序多胞体却分别有 35,946 和 35,944 个 25 维面。 | [v1.0.0](https://github.com/AlexZander-666/equal-flags-order-polytopes/releases/tag/v1.0.0) |
 | [完全图不交并的对数凹性](https://github.com/AlexZander-666/clique-union-mobius-log-concavity) | 对有限个完全图的不交并，带符号加权 bond Möbius 多项式与图拟结合多胞体 h 多项式之差的系数对数凹；论文还分类了等号。 | [v1.0.0](https://github.com/AlexZander-666/clique-union-mobius-log-concavity/releases/tag/v1.0.0) |
+
+## 图着色与匹配
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [二行梯图的线性着色数与树深](https://github.com/AlexZander-666/linear-colouring-ladders) | 对每个整数 n ≥ 1，梯图 P₂ □ Pₙ 的线性着色数与树深相等。共同值满足 U(1) = 2、U(2) = 3，n ≥ 3 时 U(n) = 2 + U(⌊(n−1)/2⌋)。 | [v1.0.0](https://github.com/AlexZander-666/linear-colouring-ladders/releases/tag/v1.0.0) |
+| [6k 阶极小 k-可扩展二部图的极值例](https://github.com/AlexZander-666/extremal-bipartite-6k) | 对每个整数 k ≥ 3，6k 阶极小 k-可扩展二部图中，至少有两个互不同构的图达到边数上界 2k(2k+1)。 | [v1.0.0](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/tag/v1.0.0) |
 
 ## Hurwitz 多项式
 

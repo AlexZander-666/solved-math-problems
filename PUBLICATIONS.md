@@ -199,3 +199,31 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。对每个正整数 n，长度 n 的
 | 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/descent-top-wilf-classification/releases/tag/v1.0.0) · A formal proof of Burstein's descent-top classification for patterns of length four | [PDF](papers/descent-top-wilf-classification/v1.0.0/paper.pdf) | [2d984d425](https://github.com/AlexZander-666/descent-top-wilf-classification/tree/2d984d42533128cf3d1d117cff7e32fad196952a) | — |
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。按每个长度和每个下降顶值集合刻画全部四字经典模式的等价类。Lean 证明涵盖五个非单元素类和全部 266 对跨类分离，并给出 2314 与 3124 同时保持下降顶集、上升底集及末项的双射存在性。 本稿自足形式化复验 [Burstein 猜想 11](https://arxiv.org/pdf/2306.08065v6#page=13)。[Norris 的先行预稿](https://github.com/12fn/descent-tops-2314-3124/blob/da0b9401e13bc8c4e5bcde0f14cc1102d56be2e6/paper/paper.tex) 已给出更强的联合陈述并列出分类。见 [P8.wilf](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/3791efa65626db4e3d0debd3f479227a05c18915/formal/Results.lean) 和[验证记录](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/871cfdbd11fd1d5437a5492dda0d32b25b35ae6e/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。
+
+## 二行梯图的线性着色数与树深
+
+[linear-colouring-ladders](https://github.com/AlexZander-666/linear-colouring-ladders)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/linear-colouring-ladders/releases/tag/v1.0.0) · Linear colouring and treedepth of ladders | [PDF](papers/linear-colouring-ladders/v1.0.0/paper.pdf) | [62a9ae2eb](https://github.com/AlexZander-666/linear-colouring-ladders/tree/62a9ae2eb59124898b40f368f8b117e030a86093) | — |
+
+对每个整数 n ≥ 1，梯图 P₂ □ Pₙ 的线性着色数与树深相等。共同值满足 U(1) = 2、U(2) = 3，n ≥ 3 时 U(n) = 2 + U(⌊(n−1)/2⌋)。这给出[矩形网格问题 1](https://arxiv.org/pdf/2612.31388v1#page=18)的二行情形。[Chang、Kuo 和 Lin](https://doi.org/10.1016/j.ipl.2010.05.025) 已研究梯图的顶点排名数。当 n ≥ 3 时，取两端各宽 ⌊(n−1)/2⌋ 的子梯图。若全图的线性着色共用 q 种颜色，则其中一个子梯图至多用 q−2 种颜色。
+
+Lean 证明见 [Ladder.productValues](https://github.com/AlexZander-666/linear-colouring-ladders/blob/cd9f8665785d8592c7cfc360ccf74d1582ff26de/lean/LadderGrid.lean)、[Ladder.grid_equality](https://github.com/AlexZander-666/linear-colouring-ladders/blob/cd9f8665785d8592c7cfc360ccf74d1582ff26de/lean/LadderGrid.lean)。另见[验证记录](https://github.com/AlexZander-666/linear-colouring-ladders/blob/62a9ae2eb59124898b40f368f8b117e030a86093/verification/run.json)和[复现附件](https://github.com/AlexZander-666/linear-colouring-ladders/releases/download/v1.0.0/ladder-v1.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/linear-colouring-ladders/blob/cd9f8665785d8592c7cfc360ccf74d1582ff26de/paper/ladder.tex)见论文第 4 页。
+
+## 6k 阶极小 k-可扩展二部图的极值例
+
+[extremal-bipartite-6k](https://github.com/AlexZander-666/extremal-bipartite-6k)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/tag/v1.0.0) · Two extremal minimal k-extendable bipartite graphs at order 6k | [PDF](papers/extremal-bipartite-6k/v1.0.0/paper.pdf) | [2f85bc4f1](https://github.com/AlexZander-666/extremal-bipartite-6k/tree/2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea) | — |
+
+对每个整数 k ≥ 3，6k 阶极小 k-可扩展二部图中，至少有两个互不同构的图达到边数上界 2k(2k+1)。边数上界见 [He 的定理 1.4](https://arxiv.org/abs/2611.29504v1)。标准构造来自 [Mallik、Diwan 和 Kothari 的定理 8.25(ii)](https://arxiv.org/pdf/2404.06445v3#page=37)，对每个偶数阶 2m ≥ 6k 都达到上界 (2k+1)(m−k)。另一构造沿用 He 第 4 节的边型，在 6k 阶给出非唯一性，未判定更大阶的唯一性。
+
+标准构造和非同构反例的 Lean 证明见 [Problem45.checked](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/formal/Contract45.lean)。另见[验证记录](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea/evidence/run.json)和[复现附件](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/download/v1.0.0/extremal-bipartite-6k.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.tex)见论文第 3 页。

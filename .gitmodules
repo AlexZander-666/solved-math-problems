@@ -64,3 +64,9 @@
 [submodule "projects/descent-top-wilf-classification"]
 	path = projects/descent-top-wilf-classification
 	url = https://github.com/AlexZander-666/descent-top-wilf-classification.git
+[submodule "projects/linear-colouring-ladders"]
+	path = projects/linear-colouring-ladders
+	url = https://github.com/AlexZander-666/linear-colouring-ladders.git
+[submodule "projects/extremal-bipartite-6k"]
+	path = projects/extremal-bipartite-6k
+	url = https://github.com/AlexZander-666/extremal-bipartite-6k.git

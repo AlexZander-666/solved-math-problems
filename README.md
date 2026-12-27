@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 24 个数学项目、35 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 28 个数学项目、39 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -46,6 +46,15 @@
 | [二行梯图的线性着色数与树深](https://github.com/AlexZander-666/linear-colouring-ladders) | 对每个整数 n ≥ 1，梯图 P₂ □ Pₙ 的线性着色数与树深相等。共同值满足 U(1) = 2、U(2) = 3，n ≥ 3 时 U(n) = 2 + U(⌊(n−1)/2⌋)。 | [v1.0.0](https://github.com/AlexZander-666/linear-colouring-ladders/releases/tag/v1.0.0) |
 | [6k 阶极小 k-可扩展二部图的极值例](https://github.com/AlexZander-666/extremal-bipartite-6k) | 对每个整数 k ≥ 3，6k 阶极小 k-可扩展二部图中，至少有两个互不同构的图达到边数上界 2k(2k+1)。 | [v1.0.0](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/tag/v1.0.0) |
 
+## 超梳、Ramsey 数与图的结构
+
+| 项目 | 已公开结果的范围 | 最新版本 |
+| --- | --- | --- |
+| [任意缺齿的均匀线性超梳](https://github.com/AlexZander-666/partial-hypercombs) | 对任意 n ≥ 1、ℓ ≥ 3，在有 n 条脊边的 ℓ 元线性超梳中任意保留 k 个齿（0 ≤ k ≤ n+1）。强独立集按大小计数的正支撑恰为 0 至 n+k，序列在每个内点弱对数凹。 | [v1.0.0](https://github.com/AlexZander-666/partial-hypercombs/releases/tag/v1.0.0) |
+| [星、匹配与挂边三角的三色 Ramsey 数](https://github.com/AlexZander-666/star-matching-paw) | 对所有整数 t ≥ 4、m ≥ 3，红色 t 叶星、绿色 m 边匹配和蓝色挂边三角的三色 Ramsey 数为 max(2m+t, 2t+m)。均按非诱导子图计。 | [v1.0.0](https://github.com/AlexZander-666/star-matching-paw/releases/tag/v1.0.0) |
+| [恰有四个简单圈的连通图](https://github.com/AlexZander-666/connected-sets-four-cycles) | 恰有四个简单圈的 n 阶连通简单图存在当且仅当 n ≥ 6。非空连通诱导点集数的最大值为 2^(n−1)+n+3，并给出全部取等图。 | [v1.0.0](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/tag/v1.0.0) |
+| [底图为圈的有向图的 solid-metric 维数](https://github.com/AlexZander-666/solid-metric-cycles) | 对每个底图为简单圈 Cₙ（n ≥ 3）的无自环有向图，每条边可取任一方向或双向。定理 2 构造最小 solid-resolving 集并给出其大小。 | [v1.0.0](https://github.com/AlexZander-666/solid-metric-cycles/releases/tag/v1.0.0) |
+
 ## Hurwitz 多项式
 
 | 项目 | 已公开结果的范围 | 最新版本 |
@@ -76,10 +85,10 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 
 ## 下载与引用
 
-浏览单项结果可直接点击项目名。从一个入口下载所有固定版本的源码可运行：
+浏览单项结果可直接点击项目名。要下载每个项目当前固定的源码，可运行以下命令。历史版本见[版本表](PUBLICATIONS.md)中的固定提交。
 
 ```bash
 git clone --recurse-submodules https://github.com/AlexZander-666/solved-math-problems.git
 ```
 
-子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用论文时请采用 PDF 上的作者和题名；引用复现材料时请采用所用版本的软件 DOI。源码、论文及第三方材料各自沿用原项目的许可。
+子模块固定到索引所列发布提交。大型证书和独立重建材料可从对应 Release 下载。引用论文时请采用 PDF 上的作者和题名；引用复现材料时，有软件 DOI 的版本请采用相应 DOI，其余请注明仓库、版本和固定提交。源码、论文及第三方材料各自沿用原项目的许可。

@@ -227,3 +227,67 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策
 标准构造和非同构反例的 Lean 证明见 [Problem45.checked](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/formal/Contract45.lean)。另见[验证记录](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea/evidence/run.json)和[复现附件](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/download/v1.0.0/extremal-bipartite-6k.zip)。
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.tex)见论文第 3 页。
+
+## 任意缺齿的均匀线性超梳
+
+[partial-hypercombs](https://github.com/AlexZander-666/partial-hypercombs)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/partial-hypercombs/releases/tag/v1.0.0) · Log-concavity for uniform linear hypercombs with missing teeth | [仓库内 PDF](papers/partial-hypercombs/v1.0.0/partial-hypercombs.pdf) · [Release](https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.pdf) | [5b7bdd653](https://github.com/AlexZander-666/partial-hypercombs/tree/5b7bdd653fd8167c03d3902ce0a1f3f765c73407) | — |
+
+对任意 n ≥ 1、ℓ ≥ 3，在有 n 条脊边的 ℓ 元线性超梳中任意保留 k 个齿（0 ≤ k ≤ n+1）。强独立集按大小计数的正支撑恰为 0 至 n+k，序列在每个内点弱对数凹。
+
+每个保留的齿只与脊共享一个节，其余顶点都是私有点。删齿时也删去该齿的私有点。强独立集与每条边至多交于一点。证明按末节是否入选分成两行，对每个前缀（包括长度零）和每个整数下标，证明两行的对数凹差及混合差均非负。满齿情形及非均匀挂边的计数公式已有研究，见论文第 1–2 页和 [Baylar 的第 7 节](https://arxiv.org/pdf/2612.40931v1#page=17)。
+
+Lean 证明见 [PartialComb.task26](https://github.com/AlexZander-666/partial-hypercombs/blob/2422e7fd20bda6a970a35b4214c315524512ca10/src/CombSolution.lean)、[PartialComb.all_signs](https://github.com/AlexZander-666/partial-hypercombs/blob/2422e7fd20bda6a970a35b4214c315524512ca10/src/CombSolution.lean)、[PartialComb.count_support](https://github.com/AlexZander-666/partial-hypercombs/blob/2422e7fd20bda6a970a35b4214c315524512ca10/src/CombSupport.lean)。另见[验证记录](https://github.com/AlexZander-666/partial-hypercombs/blob/32731e7892991e2075f1f4c6112995760de1ed49/validation/run.json)。复现附件为 [partial-hypercombs.zip](https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/partial-hypercombs/blob/5b7bdd653fd8167c03d3902ce0a1f3f765c73407/paper/partial-hypercombs.tex)见论文第 4 页。
+
+## 星、匹配与挂边三角的三色 Ramsey 数
+
+[star-matching-paw](https://github.com/AlexZander-666/star-matching-paw)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/star-matching-paw/releases/tag/v1.0.0) · A four-component proof for stars, matchings and the pendant triangle | [仓库内 PDF](papers/star-matching-paw/v1.0.0/paper.pdf) · [Release](https://github.com/AlexZander-666/star-matching-paw/releases/download/v1.0.0/paper.pdf) | [62dcced74](https://github.com/AlexZander-666/star-matching-paw/tree/62dcced74c719755992a12afae8ee71f3bb84535) | — |
+
+对所有整数 t ≥ 4、m ≥ 3，红色 t 叶星、绿色 m 边匹配和蓝色挂边三角的三色 Ramsey 数为 max(2m+t, 2t+m)。均按非诱导子图计。
+
+[Guo 和 Zhang](https://arxiv.org/abs/2612.29928v1) 给出了下界构造。此前的[公开声明及更正](https://github.com/the-omega-institute/trureturing/issues/46284#issuecomment-7912173379)已列出覆盖上述范围的公式。本文用同一个极值删点集和四分量引理给出证明及 Lean 形式化。
+
+Lean 证明见 [Proof37.statement](https://github.com/AlexZander-666/star-matching-paw/blob/d72c334f3b5a4b2c83bec5a984ab551900d4a5af/src/Proof37/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/star-matching-paw/blob/db2b00d426b6cf9138bb17b5499075e88a3a52ff/verification/run.json)。复现附件为 [star-matching-paw.zip](https://github.com/AlexZander-666/star-matching-paw/releases/download/v1.0.0/star-matching-paw.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/star-matching-paw/blob/62dcced74c719755992a12afae8ee71f3bb84535/paper/paper.tex)见论文第 3 页。
+
+## 恰有四个简单圈的连通图
+
+[connected-sets-four-cycles](https://github.com/AlexZander-666/connected-sets-four-cycles)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/tag/v1.0.0) · Maximum number of connected sets in graphs with exactly four cycles | [仓库内 PDF](papers/connected-sets-four-cycles/v1.0.0/four-cycles.pdf) · [Release](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/download/v1.0.0/four-cycles.pdf) | [21f2e56a4](https://github.com/AlexZander-666/connected-sets-four-cycles/tree/21f2e56a486aa614578b9403b1292e98851115b5) | — |
+
+恰有四个简单圈的 n 阶连通简单图存在当且仅当 n ≥ 6。非空连通诱导点集数的最大值为 2^(n−1)+n+3，并给出全部取等图。
+
+圈按旋转和反向等同，允许有弦。取等图的各部分只在公共根相交。所有 n ≥ 6 均可取钻石图（K₄ 去一边）、一个三角形和 n−6 条悬挂边，根在钻石图中度为三。n = 7 时另有以 K₂,₃ 的三度点为根再接一个三角形的图。n ≥ 9 时另有四个三角形和 n−9 条悬挂边组成的仙人掌图。问题及仙人掌情形见 [Dossou-Olory、Alghafri 和 Gnonlonfoun 的第 5.3 节与定理 2](https://arxiv.org/pdf/2612.02504v1#page=17)。本文只处理实际圈数为四的最大值问题。
+
+Lean 证明见 [Article.verified](https://github.com/AlexZander-666/connected-sets-four-cycles/blob/9afa38ee90c459ab1d08a4b62e3fce64177a2520/source/formal/Release.lean)。另见[验证记录](https://github.com/AlexZander-666/connected-sets-four-cycles/blob/21f2e56a486aa614578b9403b1292e98851115b5/validation/run.json)。复现附件为 [four-cycles.tex](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/download/v1.0.0/four-cycles.tex)、[S.zip](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/download/v1.0.0/S.zip)、[V.zip](https://github.com/AlexZander-666/connected-sets-four-cycles/releases/download/v1.0.0/V.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/connected-sets-four-cycles/blob/21f2e56a486aa614578b9403b1292e98851115b5/four-cycles.tex)见论文第 4 页。
+
+## 底图为圈的有向图的 solid-metric 维数
+
+[solid-metric-cycles](https://github.com/AlexZander-666/solid-metric-cycles)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/solid-metric-cycles/releases/tag/v1.0.0) · The solid-metric dimension of digraphs on a cycle | [仓库内 PDF](papers/solid-metric-cycles/v1.0.0/mixed-cycles.pdf) · [Release](https://github.com/AlexZander-666/solid-metric-cycles/releases/download/v1.0.0/mixed-cycles.pdf) | [a9d301a04](https://github.com/AlexZander-666/solid-metric-cycles/tree/a9d301a043950824a3e36a511ce80222504ca699) | — |
+
+对每个底图为简单圈 Cₙ（n ≥ 3）的无自环有向图，每条边可取任一方向或双向。定理 2 构造最小 solid-resolving 集并给出其大小。
+
+距离沿有向弧计算，不可达时取无穷大。对每个顶点 v 和每个不同于 {v} 的非空顶点集 X，所选集合中须有一点到 v 的距离不同于它到 X 的最短距离。纯定向及全双向情形已有结果，见论文第 1 页。混合方向问题见 [Hakanen 和 Pavan 的第 7 节](https://arxiv.org/pdf/2610.35041v1#page=22)。Lean 声明覆盖数学构造及最优性，Python 实现与复杂度分析另列。
+
+Lean 证明见 [P48.solution_correct](https://github.com/AlexZander-666/solid-metric-cycles/blob/fa5368c051a26cda01799a881b6477f2759cf2ec/lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/validation/run.json)。复现附件为 [mixed-cycles.zip](https://github.com/AlexZander-666/solid-metric-cycles/releases/download/v1.0.0/mixed-cycles.zip)。
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。[贡献与披露](https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/paper/mixed-cycles.tex)见论文第 4 页。

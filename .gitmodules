@@ -70,3 +70,15 @@
 [submodule "projects/extremal-bipartite-6k"]
 	path = projects/extremal-bipartite-6k
 	url = https://github.com/AlexZander-666/extremal-bipartite-6k.git
+[submodule "projects/partial-hypercombs"]
+	path = projects/partial-hypercombs
+	url = https://github.com/AlexZander-666/partial-hypercombs.git
+[submodule "projects/star-matching-paw"]
+	path = projects/star-matching-paw
+	url = https://github.com/AlexZander-666/star-matching-paw.git
+[submodule "projects/connected-sets-four-cycles"]
+	path = projects/connected-sets-four-cycles
+	url = https://github.com/AlexZander-666/connected-sets-four-cycles.git
+[submodule "projects/solid-metric-cycles"]
+	path = projects/solid-metric-cycles
+	url = https://github.com/AlexZander-666/solid-metric-cycles.git

@@ -648,6 +648,106 @@
           "ai_disclosure": "https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.tex"
         }
       ]
+    },
+    {
+      "project": "partial-hypercombs",
+      "topic": "任意缺齿的均匀线性超梳",
+      "scope_zh": "对任意 n ≥ 1、ℓ ≥ 3，在有 n 条脊边的 ℓ 元线性超梳中任意保留 k 个齿（0 ≤ k ≤ n+1）。强独立集按大小计数的正支撑恰为 0 至 n+k，序列在每个内点弱对数凹。",
+      "repository": "https://github.com/AlexZander-666/partial-hypercombs",
+      "pinned_commit": "5b7bdd653fd8167c03d3902ce0a1f3f765c73407",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Log-concavity for uniform linear hypercombs with missing teeth",
+          "publication_date": "2026-12-27",
+          "release_url": "https://github.com/AlexZander-666/partial-hypercombs/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/partial-hypercombs/releases/download/v1.0.0/partial-hypercombs.pdf",
+          "paper_sha256": "42e73b4392ba539456a7ce41a25639e6d1105f548929c13ff473610159fc57f1",
+          "commit": "5b7bdd653fd8167c03d3902ce0a1f3f765c73407",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/partial-hypercombs/blob/5b7bdd653fd8167c03d3902ce0a1f3f765c73407/paper/partial-hypercombs.tex"
+        }
+      ]
+    },
+    {
+      "project": "star-matching-paw",
+      "topic": "星、匹配与挂边三角的三色 Ramsey 数",
+      "scope_zh": "对所有整数 t ≥ 4、m ≥ 3，红色 t 叶星、绿色 m 边匹配和蓝色挂边三角的三色 Ramsey 数为 max(2m+t, 2t+m)。均按非诱导子图计。",
+      "repository": "https://github.com/AlexZander-666/star-matching-paw",
+      "pinned_commit": "62dcced74c719755992a12afae8ee71f3bb84535",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "A four-component proof for stars, matchings and the pendant triangle",
+          "publication_date": "2026-12-27",
+          "release_url": "https://github.com/AlexZander-666/star-matching-paw/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/star-matching-paw/releases/download/v1.0.0/paper.pdf",
+          "paper_sha256": "fbea573b9ee3777fe8daf54f5bfe1aadb877a7be7b5a3ae85f849e01cf435acf",
+          "commit": "62dcced74c719755992a12afae8ee71f3bb84535",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/star-matching-paw/blob/62dcced74c719755992a12afae8ee71f3bb84535/paper/paper.tex"
+        }
+      ]
+    },
+    {
+      "project": "connected-sets-four-cycles",
+      "topic": "恰有四个简单圈的连通图",
+      "scope_zh": "恰有四个简单圈的 n 阶连通简单图存在当且仅当 n ≥ 6。非空连通诱导点集数的最大值为 2^(n−1)+n+3，并给出全部取等图。",
+      "repository": "https://github.com/AlexZander-666/connected-sets-four-cycles",
+      "pinned_commit": "21f2e56a486aa614578b9403b1292e98851115b5",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "Maximum number of connected sets in graphs with exactly four cycles",
+          "publication_date": "2026-12-27",
+          "release_url": "https://github.com/AlexZander-666/connected-sets-four-cycles/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/connected-sets-four-cycles/releases/download/v1.0.0/four-cycles.pdf",
+          "paper_sha256": "96c00bd7618142683a4a953c24dade9176d545aa6fa932e56dcda022bfdf6879",
+          "commit": "21f2e56a486aa614578b9403b1292e98851115b5",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/connected-sets-four-cycles/blob/21f2e56a486aa614578b9403b1292e98851115b5/four-cycles.tex"
+        }
+      ]
+    },
+    {
+      "project": "solid-metric-cycles",
+      "topic": "底图为圈的有向图的 solid-metric 维数",
+      "scope_zh": "对每个底图为简单圈 Cₙ（n ≥ 3）的无自环有向图，每条边可取任一方向或双向。定理 2 构造最小 solid-resolving 集并给出其大小。",
+      "repository": "https://github.com/AlexZander-666/solid-metric-cycles",
+      "pinned_commit": "a9d301a043950824a3e36a511ce80222504ca699",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "title": "The solid-metric dimension of digraphs on a cycle",
+          "publication_date": "2026-12-27",
+          "release_url": "https://github.com/AlexZander-666/solid-metric-cycles/releases/tag/v1.0.0",
+          "paper_pdf": "https://github.com/AlexZander-666/solid-metric-cycles/releases/download/v1.0.0/mixed-cycles.pdf",
+          "paper_sha256": "97dbf141205981c12970e163a5b740edc7c2c633daae6377ae16ec7232e043db",
+          "commit": "a9d301a043950824a3e36a511ce80222504ca699",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "ai_disclosure": "https://github.com/AlexZander-666/solid-metric-cycles/blob/a9d301a043950824a3e36a511ce80222504ca699/paper/mixed-cycles.tex"
+        }
+      ]
     }
   ]
 }

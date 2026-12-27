@@ -2,7 +2,7 @@
 
 **Bowen Zuo · East China University of Science and Technology**
 
-这里汇集 21 个数学项目、32 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 22 个数学项目、33 个公开版本。下表按数学问题列出已证明的范围；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -23,6 +23,7 @@
 
 | 项目 | 已公开结果的范围 | 最新版本 |
 | --- | --- | --- |
+| [四字模式的下降顶集分类](https://github.com/AlexZander-666/descent-top-wilf-classification) | 按每个长度和每个下降顶值集合刻画全部四字经典模式的等价类。Lean 证明涵盖五个非单元素类和全部 266 对跨类分离，并给出 2314 与 3124 同时保持下降顶集、上升底集及末项的双射存在性。 | [v1.0.0](https://github.com/AlexZander-666/descent-top-wilf-classification/releases/tag/v1.0.0) |
 | [简单排列的双侧 γ 非负性](https://github.com/AlexZander-666/simple-permutation-gamma) | 对每个正整数 n，长度 n 的简单排列的下降数与逆下降数联合多项式在双侧 γ 基下的全部系数都是非负整数。 | [v1.0.0](https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0) |
 | [普通下降数](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots) | 各最小循环长度的普通下降数行全部实根；同规模整行的非负非零组合也全部实根。后续版本给出共同的 Eulerian 根间隔。 | [v1.1.0](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/releases/tag/v1.1.0) |
 | [长循环严格超越数](https://github.com/AlexZander-666/long-cycle-excedance-interlacing) | 硬阈值 3 至 7 的非退化相邻行去掉共同单零根后严格交错。阈值七版本另证五个独立短循环权重下，上行规模 n ≥ 96 即充分，并注明硬阈值七的独立先行工作。 | [v1.3.0](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/releases/tag/v1.3.0) |

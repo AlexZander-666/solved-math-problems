@@ -189,3 +189,13 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。[Prism.geometric_unit_split](https:
 | 2026-12-26 | [v1.0.0](https://github.com/AlexZander-666/simple-permutation-gamma/releases/tag/v1.0.0) · Two-sided gamma-positivity of the descent polynomial of simple permutations | [PDF](papers/simple-permutation-gamma/v1.0.0/paper.pdf) | [cdb7a485e](https://github.com/AlexZander-666/simple-permutation-gamma/tree/cdb7a485ef4e4ed39c7d2b293e1c4cfc60f5de87) | — |
 
 Bowen Zuo、Xiaojuan Luo（通讯作者）。对每个正整数 n，长度 n 的简单排列的下降数与逆下降数联合多项式在双侧 γ 基下的全部系数都是非负整数。见 [Adin 等的猜想 3](https://doi.org/10.37236/7472)、[SimpleTwoSided.simple_two_sided](https://github.com/AlexZander-666/simple-permutation-gamma/blob/8f24457bf6597119388571d3552ae8783dbb821c/formal/Theorem.lean) 和[验证记录](https://github.com/AlexZander-666/simple-permutation-gamma/blob/23fff8dd2d0d5ab0f48fa669e6738cec3ce91c13/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。具体分工见论文末页。
+
+## 四字模式的下降顶集分类
+
+[descent-top-wilf-classification](https://github.com/AlexZander-666/descent-top-wilf-classification)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/descent-top-wilf-classification/releases/tag/v1.0.0) · A formal proof of Burstein's descent-top classification for patterns of length four | [PDF](papers/descent-top-wilf-classification/v1.0.0/paper.pdf) | [2d984d425](https://github.com/AlexZander-666/descent-top-wilf-classification/tree/2d984d42533128cf3d1d117cff7e32fad196952a) | — |
+
+Bowen Zuo、Xiaojuan Luo（通讯作者）。按每个长度和每个下降顶值集合刻画全部四字经典模式的等价类。Lean 证明涵盖五个非单元素类和全部 266 对跨类分离，并给出 2314 与 3124 同时保持下降顶集、上升底集及末项的双射存在性。 本稿自足形式化复验 [Burstein 猜想 11](https://arxiv.org/pdf/2306.08065v6#page=13)。[Norris 的先行预稿](https://github.com/12fn/descent-tops-2314-3124/blob/da0b9401e13bc8c4e5bcde0f14cc1102d56be2e6/paper/paper.tex) 已给出更强的联合陈述并列出分类。见 [P8.wilf](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/3791efa65626db4e3d0debd3f479227a05c18915/formal/Results.lean) 和[验证记录](https://github.com/AlexZander-666/descent-top-wilf-classification/blob/871cfdbd11fd1d5437a5492dda0d32b25b35ae6e/evidence/run.json)。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。

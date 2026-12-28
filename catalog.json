@@ -981,6 +981,66 @@
           "zenodo_type": "publication"
         }
       ]
+    },
+    {
+      "project": "gp3-perfect-three-colourings",
+      "topic": "图着色与匹配",
+      "scope_zh": "广义 Petersen 图 GP(n,3) 的完美三着色与标号计数",
+      "repository": "https://github.com/AlexZander-666/gp3-perfect-three-colourings",
+      "pinned_commit": "bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3",
+      "releases": [],
+      "snapshot": {
+        "title": "Perfect three-colourings of GP(n,3) - Periods and labelled counts",
+        "paper_pdf": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/blob/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3/paper/gp3.pdf",
+        "paper_sha256": "9d897861d9d47ce0c60e82f7546a45660e7cfd9c0427fb0501b1f62fcf06835c",
+        "commit": "bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "fort-join-power-domination",
+      "topic": "图的结构与计数",
+      "scope_zh": "图的联结与 P₄ 稀疏图上的容错电力支配",
+      "repository": "https://github.com/AlexZander-666/fort-join-power-domination",
+      "pinned_commit": "cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29",
+      "releases": [],
+      "snapshot": {
+        "title": "Fault-tolerant power domination on joins and P4-sparse graphs",
+        "paper_pdf": "https://github.com/AlexZander-666/fort-join-power-domination/blob/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29/paper/paper.pdf",
+        "paper_sha256": "ac185c8882754839deda64c8cc623f8129e74b1d23ac51facb3f9656fdd21f2a",
+        "commit": "cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "nontriangular-locally-irregular-graphs",
+      "topic": "图的结构与计数",
+      "scope_zh": "非三角数阶局部不规则图的极值构造与同构类计数",
+      "repository": "https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs",
+      "pinned_commit": "40213ba4046eadafec11915eaf5dd93e2e362cd2",
+      "releases": [],
+      "snapshot": {
+        "title": "Maximum locally irregular graphs of nontriangular order",
+        "paper_pdf": "https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/blob/40213ba4046eadafec11915eaf5dd93e2e362cd2/paper/main.pdf",
+        "paper_sha256": "f53f20109bbcfff115f4b5a73b7aae008b8f54e65b0e22f84abdabdb0afec0e7",
+        "commit": "40213ba4046eadafec11915eaf5dd93e2e362cd2",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
     }
   ]
 }

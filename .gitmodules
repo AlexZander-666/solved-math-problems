@@ -112,3 +112,12 @@
 [submodule "projects/interval-semigroup-power-sums"]
 	path = projects/interval-semigroup-power-sums
 	url = https://github.com/AlexZander-666/interval-semigroup-power-sums.git
+[submodule "projects/gp3-perfect-three-colourings"]
+	path = projects/gp3-perfect-three-colourings
+	url = https://github.com/AlexZander-666/gp3-perfect-three-colourings.git
+[submodule "projects/fort-join-power-domination"]
+	path = projects/fort-join-power-domination
+	url = https://github.com/AlexZander-666/fort-join-power-domination.git
+[submodule "projects/nontriangular-locally-irregular-graphs"]
+	path = projects/nontriangular-locally-irregular-graphs
+	url = https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs.git

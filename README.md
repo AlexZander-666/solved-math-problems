@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 38 个数学项目，含 46 个 GitHub Release 和 3 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 41 个数学项目，含 46 个 GitHub Release 和 6 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -101,6 +101,16 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 数值半群 | [区间生成半群多项式的倒根幂和](https://github.com/AlexZander-666/interval-semigroup-power-sums) | [PDF](papers/interval-semigroup-power-sums/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/interval-semigroup-power-sums/releases/tag/v1.0.0) |
 
 仓库快照固定到公开提交，未计入 Release。各篇的 Lean 声明、验证记录和引用信息见[版本清单](PUBLICATIONS.md#图论排列与数值半群补编)。
+
+## 图论仓库快照
+
+| 主题 | 项目 | 论文 | 固定提交 |
+| --- | --- | --- | --- |
+| 图着色与匹配 | [广义 Petersen 图 GP(n,3) 的完美三着色与标号计数](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) | [PDF](papers/gp3-perfect-three-colourings/bb0e8c72b303/paper.pdf) | [bb0e8c72b](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) |
+| 图的结构与计数 | [图的联结与 P₄ 稀疏图上的容错电力支配](https://github.com/AlexZander-666/fort-join-power-domination/tree/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29) | [PDF](papers/fort-join-power-domination/cd91d8e5399a/paper.pdf) | [cd91d8e53](https://github.com/AlexZander-666/fort-join-power-domination/tree/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29) |
+| 图的结构与计数 | [非三角数阶局部不规则图的极值构造与同构类计数](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) | [PDF](papers/nontriangular-locally-irregular-graphs/40213ba4046e/paper.pdf) | [40213ba40](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) |
+
+[版本清单](PUBLICATIONS.md#图论仓库快照)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
 
 ## 下载与引用
 

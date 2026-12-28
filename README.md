@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 41 个数学项目，含 46 个 GitHub Release 和 6 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 43 个数学项目，含 46 个 GitHub Release 和 8 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -111,6 +111,15 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 图的结构与计数 | [非三角数阶局部不规则图的极值构造与同构类计数](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) | [PDF](papers/nontriangular-locally-irregular-graphs/40213ba4046e/paper.pdf) | [40213ba40](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) |
 
 [版本清单](PUBLICATIONS.md#图论仓库快照)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
+
+## 整数分拆与双令牌图
+
+| 主题 | 项目 | 论文 | 固定提交 |
+| --- | --- | --- | --- |
+| 整数分拆 | [分拆图稳定性与边数的 Lean 验证](https://github.com/AlexZander-666/partition-graph-ferrers-lean/tree/2f52db4cf8718b169236aa72d6a8a61a490d4e6e) | [PDF](papers/partition-graph-ferrers-lean/2f52db4cf871/paper.pdf) | [2f52db4cf](https://github.com/AlexZander-666/partition-graph-ferrers-lean/tree/2f52db4cf8718b169236aa72d6a8a61a490d4e6e) |
+| 图的结构与计数 | [圈的双令牌图中固定亏量的独立集计数](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) | [PDF](papers/cycle-two-token-deficit/216fdc10d225/paper.pdf) | [216fdc10d](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) |
+
+[版本清单](PUBLICATIONS.md#整数分拆与双令牌图)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
 
 ## 下载与引用
 

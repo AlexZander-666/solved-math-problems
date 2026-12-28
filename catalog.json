@@ -1041,6 +1041,46 @@
         ],
         "corresponding_author": "Xiaojuan Luo"
       }
+    },
+    {
+      "project": "partition-graph-ferrers-lean",
+      "topic": "整数分拆",
+      "scope_zh": "分拆图稳定性与边数的 Lean 验证",
+      "repository": "https://github.com/AlexZander-666/partition-graph-ferrers-lean",
+      "pinned_commit": "2f52db4cf8718b169236aa72d6a8a61a490d4e6e",
+      "releases": [],
+      "snapshot": {
+        "title": "A Lean verification of stability and edge counts for partition graphs",
+        "paper_pdf": "https://github.com/AlexZander-666/partition-graph-ferrers-lean/blob/2f52db4cf8718b169236aa72d6a8a61a490d4e6e/edition/main.pdf",
+        "paper_sha256": "4adc53d59cf8da3c9987e2bc05ff53acabc30966214fee933e4d57ce8fdcb51b",
+        "commit": "2f52db4cf8718b169236aa72d6a8a61a490d4e6e",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "cycle-two-token-deficit",
+      "topic": "图的结构与计数",
+      "scope_zh": "圈的双令牌图中固定亏量的独立集计数",
+      "repository": "https://github.com/AlexZander-666/cycle-two-token-deficit",
+      "pinned_commit": "216fdc10d225872b3fcfee552d1ffddbf4fdcad8",
+      "releases": [],
+      "snapshot": {
+        "title": "Counting independent sets at fixed deficit in the two-token graph of a cycle",
+        "paper_pdf": "https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/paper/main.pdf",
+        "paper_sha256": "b3aa177cf0673a5bda469443f9ab5a95cd6cee2605e99c82cc7f9d3112165f4b",
+        "commit": "216fdc10d225872b3fcfee552d1ffddbf4fdcad8",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
     }
   ]
 }

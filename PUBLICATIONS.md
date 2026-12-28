@@ -435,3 +435,31 @@ Lean 声明见 [`Placement.every_run`](https://github.com/AlexZander-666/fort-jo
 对不是三角数的 n ≥ 3，给出所有边数最大的 n 阶局部不规则简单图的可逆构造、普通图同构判定及同构类计数公式。极值与割恒等式归于 Ethan Z. Y. Luo。Lean 验证数学结论，Python 实现另作有限测试。
 
 Lean 声明见 [`P29.Profiles.extended_result`](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/blob/22b7afeccef6cbab6d3d8d2074031cce3898f443/lean/Supplement.lean)。另见[验证记录](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/blob/40213ba4046eadafec11915eaf5dd93e2e362cd2/verification/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/blob/40213ba4046eadafec11915eaf5dd93e2e362cd2/README.md)。
+
+## 整数分拆与双令牌图
+
+以下两篇论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。两项均按公开提交收录，未计入 GitHub Release。各项目的原创代码采用 Apache-2.0，论文许可分列如下。
+
+### 分拆图稳定性与边数的 Lean 验证
+
+[partition-graph-ferrers-lean](https://github.com/AlexZander-666/partition-graph-ferrers-lean)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/partition-graph-ferrers-lean/tree/2f52db4cf8718b169236aa72d6a8a61a490d4e6e) · A Lean verification of stability and edge counts for partition graphs | [PDF](papers/partition-graph-ferrers-lean/2f52db4cf871/paper.pdf) | [2f52db4cf](https://github.com/AlexZander-666/partition-graph-ferrers-lean/tree/2f52db4cf8718b169236aa72d6a8a61a490d4e6e) | — |
+
+用 Mathlib 的杨图及其交与并，独立验证 Lyudogovskiy 猜想 6.1 的两项稳定性结论和两项边数公式。Stone 和 Eucaristo 已分别证明四项结论，He 描述了固定轮廓下的图结构，JuryBu 已在原始分拆上用 Lean 证明全部四项结论。本文不主张首证或首次形式化。
+
+Lean 声明见 [`Readback.original`](https://github.com/AlexZander-666/partition-graph-ferrers-lean/blob/4de7964b19a8a5b9bb4bdc24d600cf58ad46479f/formal/Readback.lean)。另见[验证记录](https://github.com/AlexZander-666/partition-graph-ferrers-lean/blob/fb773303900cb6965bba542908fdf654dd115b1c/evidence/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/partition-graph-ferrers-lean/blob/2f52db4cf8718b169236aa72d6a8a61a490d4e6e/edition/INDEX.md)。
+
+### 圈的双令牌图中固定亏量的独立集计数
+
+[cycle-two-token-deficit](https://github.com/AlexZander-666/cycle-two-token-deficit)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) · Counting independent sets at fixed deficit in the two-token graph of a cycle | [PDF](papers/cycle-two-token-deficit/216fdc10d225/paper.pdf) | [216fdc10d](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) | — |
+
+对 n ≥ 3 的标号圈，令 k = ⌊n/2⌋，α = ⌊nk/2⌋。对每个非负整数 d，计算双令牌图中大小为 α − d 的独立集个数，保留顶点标号。d = α 时计空集一次，d > α 时为零。固定 d 后，当 n ≥ 4d + 4 时，按 n 模 4 的四个余类分别用次数至多 4d + 2 的有理系数多项式计数。构造同时给出此前各值和全部例外。这里不主张周期或起点最小。独立数 α 由 de Alba 等人给出，Rivera 已对最大独立集作出分类。
+
+Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/5c1e80b8ce7305cb759c636e73a59dbb36587efc/lean/Solution.lean)。另见[验证记录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/dd25e0b3e5992034c79f1bcb9d62fccb7ce8e568/evidence/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/README.md)。

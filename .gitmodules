@@ -121,3 +121,9 @@
 [submodule "projects/nontriangular-locally-irregular-graphs"]
 	path = projects/nontriangular-locally-irregular-graphs
 	url = https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs.git
+[submodule "projects/partition-graph-ferrers-lean"]
+	path = projects/partition-graph-ferrers-lean
+	url = https://github.com/AlexZander-666/partition-graph-ferrers-lean.git
+[submodule "projects/cycle-two-token-deficit"]
+	path = projects/cycle-two-token-deficit
+	url = https://github.com/AlexZander-666/cycle-two-token-deficit.git

@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 43 个数学项目，含 46 个 GitHub Release 和 8 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 55 个数学项目，含 49 个 GitHub Release 和 17 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -120,6 +120,25 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 图的结构与计数 | [圈的双令牌图中固定亏量的独立集计数](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) | [PDF](papers/cycle-two-token-deficit/216fdc10d225/paper.pdf) | [216fdc10d](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) |
 
 [版本清单](PUBLICATIONS.md#整数分拆与双令牌图)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
+
+## 停车函数、整数分拆与图论
+
+| 主题 | 项目 | 论文 | 版本 |
+| --- | --- | --- | --- |
+| 排列统计 | [指定幸运车集合的停车结果下降分布](https://github.com/AlexZander-666/parking-outcome-descents) | [PDF](papers/parking-outcome-descents/8109afaa8d58/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/parking-outcome-descents/tree/8109afaa8d5867078bb1831f97c7f64139214056) |
+| 图与超图 | [完全二部图 K₃,ₘ 的三棋子图支配数](https://github.com/AlexZander-666/three-token-domination-k3m) | [PDF](papers/three-token-domination-k3m/8021599f99cf/main.pdf) | [仓库快照](https://github.com/AlexZander-666/three-token-domination-k3m/tree/8021599f99cfbfe3b6242e5ca2a077cc57959833) |
+| 图与超图 | [锦标赛最小 solid-metric dimension 的对数阶](https://github.com/AlexZander-666/tournament-solid-metric-dimension) | [PDF](papers/tournament-solid-metric-dimension/d9c59204592a/tournament.pdf) | [仓库快照](https://github.com/AlexZander-666/tournament-solid-metric-dimension/tree/d9c59204592acedb92d4c418b0805abb3c6a4b8b) |
+| 图与超图 | [Cat-PCG 区间差标号类的极小禁图](https://github.com/AlexZander-666/cat-pcg-obstructions) | [PDF](papers/cat-pcg-obstructions/d011c9e32fcb/main.pdf) | [v1.0.0](https://github.com/AlexZander-666/cat-pcg-obstructions/releases/tag/v1.0.0) |
+| 排列统计 | [停车与 Foata 第二基本变换的交换条件](https://github.com/AlexZander-666/foata-parking-layers) | [PDF](papers/foata-parking-layers/37b530053853/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) |
+| 图与超图 | [六点度单调路径饱和数的两个余类](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation) | [PDF](papers/six-vertex-degree-monotone-saturation/8e765d059656/six.pdf) | [仓库快照](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) |
+| 图与超图 | [单圈图全 {k} 支配数与同时取等判据](https://github.com/AlexZander-666/unicyclic-total-k-domination) | [PDF](papers/unicyclic-total-k-domination/5cfb34eaebe5/main.pdf) | [v1.0.0](https://github.com/AlexZander-666/unicyclic-total-k-domination/releases/tag/v1.0.0) |
+| 图与超图 | [给定边数的连通图最大线性排列与全部取等情形](https://github.com/AlexZander-666/connected-maximum-linear-arrangements) | [PDF](papers/connected-maximum-linear-arrangements/749c5e933372/main.pdf) | [仓库快照](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/tree/749c5e9333722a8be1fd4c65060a3d6f10f0edca) |
+| 整数分拆 | [由折叠高度方阵恢复全部分拆](https://github.com/AlexZander-666/inverse-folded-heights) | [PDF](papers/inverse-folded-heights/c358006a4b74/fibres.pdf) | [仓库快照](https://github.com/AlexZander-666/inverse-folded-heights/tree/c358006a4b743bb01f7f2a2e9987d4083c3e54c1) |
+| 图与超图 | [有向圈幂的容错分辨多项式](https://github.com/AlexZander-666/directed-cycle-power-resolving) | [PDF](papers/directed-cycle-power-resolving/ba30a5588e0c/main.pdf) | [仓库快照](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) |
+| 图与超图 | [6 × 7 网格上无彩虹等距三元组的反例](https://github.com/AlexZander-666/rainbow-free-path-boxes) | [PDF](papers/rainbow-free-path-boxes/9bad651e496a/note.pdf) | [v1.0.0](https://github.com/AlexZander-666/rainbow-free-path-boxes/releases/tag/v1.0.0) |
+| 图与超图 | [极小四点双覆盖的三次缺口](https://github.com/AlexZander-666/cubic-gap-double-covers) | [PDF](papers/cubic-gap-double-covers/93596a25c15b/cubic-gap.pdf) | [仓库快照](https://github.com/AlexZander-666/cubic-gap-double-covers/tree/93596a25c15bec4a36e790bf1d53bb85e357fae0) |
+
+[版本清单](PUBLICATIONS.md#停车函数整数分拆与图论)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
 
 ## 下载与引用
 

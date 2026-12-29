@@ -127,3 +127,39 @@
 [submodule "projects/cycle-two-token-deficit"]
 	path = projects/cycle-two-token-deficit
 	url = https://github.com/AlexZander-666/cycle-two-token-deficit.git
+[submodule "projects/parking-outcome-descents"]
+	path = projects/parking-outcome-descents
+	url = https://github.com/AlexZander-666/parking-outcome-descents.git
+[submodule "projects/three-token-domination-k3m"]
+	path = projects/three-token-domination-k3m
+	url = https://github.com/AlexZander-666/three-token-domination-k3m.git
+[submodule "projects/tournament-solid-metric-dimension"]
+	path = projects/tournament-solid-metric-dimension
+	url = https://github.com/AlexZander-666/tournament-solid-metric-dimension.git
+[submodule "projects/cat-pcg-obstructions"]
+	path = projects/cat-pcg-obstructions
+	url = https://github.com/AlexZander-666/cat-pcg-obstructions.git
+[submodule "projects/foata-parking-layers"]
+	path = projects/foata-parking-layers
+	url = https://github.com/AlexZander-666/foata-parking-layers.git
+[submodule "projects/six-vertex-degree-monotone-saturation"]
+	path = projects/six-vertex-degree-monotone-saturation
+	url = https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation.git
+[submodule "projects/unicyclic-total-k-domination"]
+	path = projects/unicyclic-total-k-domination
+	url = https://github.com/AlexZander-666/unicyclic-total-k-domination.git
+[submodule "projects/connected-maximum-linear-arrangements"]
+	path = projects/connected-maximum-linear-arrangements
+	url = https://github.com/AlexZander-666/connected-maximum-linear-arrangements.git
+[submodule "projects/inverse-folded-heights"]
+	path = projects/inverse-folded-heights
+	url = https://github.com/AlexZander-666/inverse-folded-heights.git
+[submodule "projects/directed-cycle-power-resolving"]
+	path = projects/directed-cycle-power-resolving
+	url = https://github.com/AlexZander-666/directed-cycle-power-resolving.git
+[submodule "projects/rainbow-free-path-boxes"]
+	path = projects/rainbow-free-path-boxes
+	url = https://github.com/AlexZander-666/rainbow-free-path-boxes.git
+[submodule "projects/cubic-gap-double-covers"]
+	path = projects/cubic-gap-double-covers
+	url = https://github.com/AlexZander-666/cubic-gap-double-covers.git

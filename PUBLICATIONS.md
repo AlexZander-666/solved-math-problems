@@ -463,3 +463,151 @@ Lean 声明见 [`Readback.original`](https://github.com/AlexZander-666/partition
 对 n ≥ 3 的标号圈，令 k = ⌊n/2⌋，α = ⌊nk/2⌋。对每个非负整数 d，计算双令牌图中大小为 α − d 的独立集个数，保留顶点标号。d = α 时计空集一次，d > α 时为零。固定 d 后，当 n ≥ 4d + 4 时，按 n 模 4 的四个余类分别用次数至多 4d + 2 的有理系数多项式计数。构造同时给出此前各值和全部例外。这里不主张周期或起点最小。独立数 α 由 de Alba 等人给出，Rivera 已对最大独立集作出分类。
 
 Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/5c1e80b8ce7305cb759c636e73a59dbb36587efc/lean/Solution.lean)。另见[验证记录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/dd25e0b3e5992034c79f1bcb9d62fccb7ce8e568/evidence/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/README.md)。
+
+## 停车函数、整数分拆与图论
+
+本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。三项按 GitHub Release 收录，九项按仓库快照收录。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
+
+### 指定幸运车集合的停车结果下降分布
+
+[parking-outcome-descents](https://github.com/AlexZander-666/parking-outcome-descents)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/parking-outcome-descents/tree/8109afaa8d5867078bb1831f97c7f64139214056) · Descent distributions of parking outcomes with a prescribed lucky set | [仓库内 PDF](papers/parking-outcome-descents/8109afaa8d58/paper.pdf) · [原文](https://github.com/AlexZander-666/parking-outcome-descents/blob/8109afaa8d5867078bb1831f97c7f64139214056/paper/paper.pdf) | [8109afaa8](https://github.com/AlexZander-666/parking-outcome-descents/tree/8109afaa8d5867078bb1831f97c7f64139214056) | — |
+
+对每个 n ≥ 1 和任意指定的幸运车集合，分别对六种长度为三的经典模式，按下降数 0 到 n − 1 计数避开该模式的不同成功停车结果。能实现同一结果的偏好序列有多少个，都只计该结果一次。论文参考文献 [4] 已有任意幸运集的避模计数递推。本版细分下降数，并在顺序扫描模型下给出多项式位时间和空间界。
+
+Lean 声明见 [`Lucky46.verified`](https://github.com/AlexZander-666/parking-outcome-descents/blob/75bfe4d7ed46d68d3dcf90fcb3750d7277fe44d7/formal/Lucky46/Edition.lean)。另见[验证记录](https://github.com/AlexZander-666/parking-outcome-descents/blob/8109afaa8d5867078bb1831f97c7f64139214056/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/parking-outcome-descents/blob/8109afaa8d5867078bb1831f97c7f64139214056/README.md)。
+
+### 完全二部图 K₃,ₘ 的三棋子图支配数
+
+[three-token-domination-k3m](https://github.com/AlexZander-666/three-token-domination-k3m)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/three-token-domination-k3m/tree/8021599f99cfbfe3b6242e5ca2a077cc57959833) · Domination in the three-token graph of K3,m | [仓库内 PDF](papers/three-token-domination-k3m/8021599f99cf/main.pdf) · [原文](https://github.com/AlexZander-666/three-token-domination-k3m/blob/8021599f99cfbfe3b6242e5ca2a077cc57959833/paper/main.pdf) | [8021599f9](https://github.com/AlexZander-666/three-token-domination-k3m/tree/8021599f99cfbfe3b6242e5ca2a077cc57959833) | — |
+
+对 m ≥ 3，棋局是 K₃,ₘ 顶点的无序三元子集。一步沿边把一枚棋子移到空位。支配数在 m = 3、4、5 时分别为 2、5、8，在 m ≥ 6 时为 ⌊(m + 1)²/4⌋。m = 3 的结果已见 Benítez-Bobadilla 等人的备注 3.8。
+
+Lean 声明见 [`Token47.minimum`](https://github.com/AlexZander-666/three-token-domination-k3m/blob/03cdea181f7aa9cbe49e9ec66a1345534c6a2564/formal/Token47/Statement.lean)。另见[验证记录](https://github.com/AlexZander-666/three-token-domination-k3m/blob/b2020895c9f1a1aead82b1e63f105c2dce0bcbf7/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/three-token-domination-k3m/blob/8021599f99cfbfe3b6242e5ca2a077cc57959833/paper/README.md)。
+
+### 锦标赛最小 solid-metric dimension 的对数阶
+
+[tournament-solid-metric-dimension](https://github.com/AlexZander-666/tournament-solid-metric-dimension)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/tournament-solid-metric-dimension/tree/d9c59204592acedb92d4c418b0805abb3c6a4b8b) · The minimum solid-metric dimension of tournaments grows logarithmically | [仓库内 PDF](papers/tournament-solid-metric-dimension/d9c59204592a/tournament.pdf) · [原文](https://github.com/AlexZander-666/tournament-solid-metric-dimension/blob/d9c59204592acedb92d4c418b0805abb3c6a4b8b/tournament.pdf) | [d9c592045](https://github.com/AlexZander-666/tournament-solid-metric-dimension/tree/d9c59204592acedb92d4c418b0805abb3c6a4b8b) | — |
+
+对 n ≥ 3，令 m(n) 为所有 n 点锦标赛的 solid-metric dimension 的最小值。用从地标出发的有向距离区分每个单点与其他非空点集，不可达距离为无穷。本版证明 log₂(n)/log₂(9) ≤ m(n) ≤ min(n, 2⌈log₂ n⌉ + 3) ≤ 4log₂ n，故 m(n) 为对数阶。Hakanen 和 Pavan P D 的先行判据已蕴含更强的下界 log₂ n，该加强不在本版 Lean 声明内。
+
+Lean 声明见 [`Solid.result`](https://github.com/AlexZander-666/tournament-solid-metric-dimension/blob/7463717b31d55526ea8df31be8c2112646bc1e30/lean/Theorem.lean)、[`Solid.growth`](https://github.com/AlexZander-666/tournament-solid-metric-dimension/blob/7463717b31d55526ea8df31be8c2112646bc1e30/lean/Theorem.lean)。另见[验证记录](https://github.com/AlexZander-666/tournament-solid-metric-dimension/blob/b443f8270904a9c9d0b0ccc4d81617838bbb5b6d/evidence/run.json)。[作者保留论文版权，允许公开阅读和下载](https://github.com/AlexZander-666/tournament-solid-metric-dimension/blob/d9c59204592acedb92d4c418b0805abb3c6a4b8b/RIGHTS.md)。
+
+### Cat-PCG 区间差标号类的极小禁图
+
+[cat-pcg-obstructions](https://github.com/AlexZander-666/cat-pcg-obstructions)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [v1.0.0](https://github.com/AlexZander-666/cat-pcg-obstructions/releases/tag/v1.0.0) · Minimal forbidden induced subgraphs for Cat-PCG | [仓库内 PDF](papers/cat-pcg-obstructions/d011c9e32fcb/main.pdf) · [原文](https://github.com/AlexZander-666/cat-pcg-obstructions/blob/d011c9e32fcb41242b47e245febcf822e534c1bd/paper/main.pdf) | [d011c9e32](https://github.com/AlexZander-666/cat-pcg-obstructions/tree/d011c9e32fcb41242b47e245febcf822e534c1bd) | — |
+
+在由同一区间判定顶点标号绝对差是否成边的遗传类中，对每个 n ≥ 6，K₄ 与 Cₙ 的不交并都是极小禁诱导子图，故不存在有限的禁诱导子图刻画。Antony 等人已给出 n = 6 的非成员例。n = 5 时可用区间 [5,15]。若严格要求树叶的度为一，单点图是例外，该类不再遗传。
+
+Lean 声明见 [`Cat52.answer`](https://github.com/AlexZander-666/cat-pcg-obstructions/blob/393194355634374555141f33cb6393fd8d527db0/formal/Cat52.lean)、[`Cat52.verified`](https://github.com/AlexZander-666/cat-pcg-obstructions/blob/393194355634374555141f33cb6393fd8d527db0/formal/Cat52.lean)。另见[验证记录](https://github.com/AlexZander-666/cat-pcg-obstructions/blob/da849850995e3caedc603c9e107e8e6ddabcb466/verification/run.json)。[论文采用 CC BY 4.0](https://github.com/AlexZander-666/cat-pcg-obstructions/blob/d011c9e32fcb41242b47e245febcf822e534c1bd/NOTICE)。
+
+### 停车与 Foata 第二基本变换的交换条件
+
+[foata-parking-layers](https://github.com/AlexZander-666/foata-parking-layers)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) · Parking functions that commute with Foata’s transformation | [仓库内 PDF](papers/foata-parking-layers/37b530053853/paper.pdf) · [原文](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/paper.pdf) | [37b530053](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) | — |
+
+对每个正长度，用停车结果排列与偏好词的稳定秩排列分层。任给一对排列，有界整数链刻画停车与 Foata 第二基本变换交换的全部偏好词。该刻画给出可行性判定、无重生成与逐层计数递推。对有序排列对求和得到总数。Sombhatta 已证明停车结果等于稳定秩排列时的充分性。
+
+Lean 声明见 [`Parking53.classification`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)、[`Parking53.forward_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)、[`Parking53.total_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)。另见[验证记录](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/README.md)。
+
+### 六点度单调路径饱和数的两个余类
+
+[six-vertex-degree-monotone-saturation](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) · Six-vertex degree-monotone path saturation in two residue classes | [仓库内 PDF](papers/six-vertex-degree-monotone-saturation/8e765d059656/six.pdf) · [原文](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/paper/six.pdf) | [8e765d059](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) | — |
+
+在有限简单图中，禁止沿六个不同顶点的路径出现非递减的全图度数，并要求每加一条缺边后都出现这样的路径。加边后重算端点度数，见证路径可以避开新边。最少边数为 h(12m + 4, 6) = 15m + 6（m ≥ 1）和 h(12m + 8, 6) = 15m + 12（m ≥ 0）。He 已给出各阶的有界表达式及大阶的十二步递推。本版给出这两个余类的显式值，尤其排除第二族中 4e − 5n = 4 的情形。
+
+Lean 声明见 [`Original54.solution`](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/843463ff7ca3bb3705a68ec11bbea0afd0c929c3/Lean/Sat54.lean)、[`Sat54.main`](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/843463ff7ca3bb3705a68ec11bbea0afd0c929c3/Lean/Sat54.lean)。另见[验证记录](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/README.md)。
+
+### 单圈图全 {k} 支配数与同时取等判据
+
+[unicyclic-total-k-domination](https://github.com/AlexZander-666/unicyclic-total-k-domination)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [v1.0.0](https://github.com/AlexZander-666/unicyclic-total-k-domination/releases/tag/v1.0.0) · Total {k}-domination on unicyclic graphs for all integer demands | [仓库内 PDF](papers/unicyclic-total-k-domination/5cfb34eaebe5/main.pdf) · [原文](https://github.com/AlexZander-666/unicyclic-total-k-domination/blob/5cfb34eaebe522fe7776b29a6a82ea78e20b35f1/paper/main.pdf) | [5cfb34eae](https://github.com/AlexZander-666/unicyclic-total-k-domination/tree/5cfb34eaebe522fe7776b29a6a82ea78e20b35f1) | — |
+
+对任意有限简单连通单圈图和正整数 k，用同一组 0 到 k 的整数标号使每个开邻域的标号和至少为 k，记最小总权为 γ(k)。固定顶点顺序后，一次与 k 无关的消元给出 q ∈ {0,1,2}，使 kγ(1) − γ(k) = q⌊k/2⌋。所有正整数 k 同时取等当且仅当 k = 2 时取等，等价于圈长被 4 整除或消元后无剩余列。
+
+Lean 声明见 [`Uni61.unicyclic`](https://github.com/AlexZander-666/unicyclic-total-k-domination/blob/6e89c51780732cfc7c9f0aec795af038aeb1eb14/lean/Final61.lean)。另见[验证记录](https://github.com/AlexZander-666/unicyclic-total-k-domination/blob/da0bb89adb05440ad553b63c056ce7b93d984154/evidence/run.json)。[论文采用 CC BY 4.0](https://github.com/AlexZander-666/unicyclic-total-k-domination/blob/5cfb34eaebe522fe7776b29a6a82ea78e20b35f1/NOTICE)。
+
+### 给定边数的连通图最大线性排列与全部取等情形
+
+[connected-maximum-linear-arrangements](https://github.com/AlexZander-666/connected-maximum-linear-arrangements)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/tree/749c5e9333722a8be1fd4c65060a3d6f10f0edca) · Maximum linear arrangements of connected graphs with a prescribed number of edges | [仓库内 PDF](papers/connected-maximum-linear-arrangements/749c5e933372/main.pdf) · [原文](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/paper/main.pdf) | [749c5e933](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/tree/749c5e9333722a8be1fd4c65060a3d6f10f0edca) | — |
+
+对 n ≥ 2、n − 1 ≤ m ≤ n(n − 1)/2，让连通简单图与到位置 1 至 n 的双射同时变化。给出边长总和的最大值、全部取等边集及其在固定位置上的计数，互为反射的不同边集分别计算。对任意必选边集 F 和允许边集 W，若 F ⊆ W，逐层判据决定是否存在介于二者之间的最优边集。论文另列树与单圈图上的先行结果。
+
+Lean 声明见 [`P71.labels_checked`](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/4471f03ef71bbb48c77b18d4e8378b4ebbe1cbe7/formal/Contracts.lean)、[`P71.main_checked`](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/4471f03ef71bbb48c77b18d4e8378b4ebbe1cbe7/formal/Contracts.lean)、[`P71.extension_checked`](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/4471f03ef71bbb48c77b18d4e8378b4ebbe1cbe7/formal/Contracts.lean)。另见[验证记录](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/evidence/run.json)。[论文采用 CC BY 4.0](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/README.md)。
+
+### 由折叠高度方阵恢复全部分拆
+
+[inverse-folded-heights](https://github.com/AlexZander-666/inverse-folded-heights)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/inverse-folded-heights/tree/c358006a4b743bb01f7f2a2e9987d4083c3e54c1) · Recovering partitions from folded heights | [仓库内 PDF](papers/inverse-folded-heights/c358006a4b74/fibres.pdf) · [原文](https://github.com/AlexZander-666/inverse-folded-heights/blob/c358006a4b743bb01f7f2a2e9987d4083c3e54c1/paper/fibres.pdf) | [c358006a4](https://github.com/AlexZander-666/inverse-folded-heights/tree/c358006a4b743bb01f7f2a2e9987d4083c3e54c1) | — |
+
+对任意 d ≥ 1 和显式给出的 d 阶二进制正整数方阵，不要求行列单调。以多项式大小的记录一一表示折叠高度为该矩阵的全部分拆。按论文第 5、7 节中以位宽计费的索引存储模型，可在多项式时间内判空、判唯一，以多项式空间和多项式延迟无重枚举，延迟包括初始化和终止。折叠定义沿用 Schneider 和 Tasnim 的工作。
+
+Lean 声明见 [`Fold72.verifiedFibre`](https://github.com/AlexZander-666/inverse-folded-heights/blob/7d95ca7a2d6067fd26ab6d9b573b4f9fc05dd8c9/lean/VerifiedFibre.lean)。另见[验证记录](https://github.com/AlexZander-666/inverse-folded-heights/blob/c0c41aee6a727e994d635458af1a2ab638216bc3/verification/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/inverse-folded-heights/blob/c358006a4b743bb01f7f2a2e9987d4083c3e54c1/README.md)。
+
+### 有向圈幂的容错分辨多项式
+
+[directed-cycle-power-resolving](https://github.com/AlexZander-666/directed-cycle-power-resolving)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) · Counting fault-tolerant resolving sets in directed cycle powers | [仓库内 PDF](papers/directed-cycle-power-resolving/ba30a5588e0c/main.pdf) · [原文](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/paper/main.pdf) | [ba30a5588](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) | — |
+
+令 n = ts + 1，t ≥ 2、s ≥ 1 均为整数，允许向前走 1 至 s 步。对任意整数 f ≥ 0，至多 f 个地标失效，所有顶点仍是目标。将标号乘 t 后模 n，每个长度为 t + 1 的循环窗口至少含 f + 1 个入选位置，当且仅当原地标集满足容错分辨条件。按大小计数的多项式由转移矩阵的 n 次幂取迹得到。f > t 时无解，否则可行大小从 ⌈n(f + 1)/(t + 1)⌉ 到 n 连续取遍。输出系数表、最小值及最优集数的多项式位复杂度界以 t 固定为前提。
+
+Lean 声明见 [`P73.boundaries`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.geometry`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.run_correct`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.solution`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.tableColumns_le`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/8a11c4ca367d9ac806b66664ed177ebdaabb05d7/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/README.md)。
+
+### 6 × 7 网格上无彩虹等距三元组的反例
+
+[rainbow-free-path-boxes](https://github.com/AlexZander-666/rainbow-free-path-boxes)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [v1.0.0](https://github.com/AlexZander-666/rainbow-free-path-boxes/releases/tag/v1.0.0) · A rainbow-free coloring with two blue layers on a product of paths | [仓库内 PDF](papers/rainbow-free-path-boxes/9bad651e496a/note.pdf) · [原文](https://github.com/AlexZander-666/rainbow-free-path-boxes/blob/9bad651e496a6ae17aaaedb18367e031aa07096d/paper/note.pdf) | [9bad651e4](https://github.com/AlexZander-666/rainbow-free-path-boxes/tree/9bad651e496a6ae17aaaedb18367e031aa07096d) | — |
+
+在 0 ≤ i ≤ 5、0 ≤ j ≤ 6 的整数网格上，把 i + j 为 0 或 2 的点涂蓝，(5,6) 涂绿，其余涂红。三色均出现，且不存在颜色各异、满足 d(x,y) = d(y,z) 的三点，距离取曼哈顿距离。该例否定了本文自行提出的双单层刻画，即每种此类着色经置换颜色后都有两个色类分别是以相对角为中心的单个球面。本文只给反例，不作一般分类。
+
+Lean 声明见 [`Box85.refutation`](https://github.com/AlexZander-666/rainbow-free-path-boxes/blob/05d35107abb179e054e0038a52496b7917d97759/lean/Box85.lean)、[`Box85.witness`](https://github.com/AlexZander-666/rainbow-free-path-boxes/blob/05d35107abb179e054e0038a52496b7917d97759/lean/Box85.lean)。另见[验证记录](https://github.com/AlexZander-666/rainbow-free-path-boxes/blob/096a52a8465fd0eec6fac2fc7ce094d6e3a3ee48/evidence/run.json)。[作者保留论文版权，允许署名分发原文](https://github.com/AlexZander-666/rainbow-free-path-boxes/blob/9bad651e496a6ae17aaaedb18367e031aa07096d/README.md)。
+
+### 极小四点双覆盖的三次缺口
+
+[cubic-gap-double-covers](https://github.com/AlexZander-666/cubic-gap-double-covers)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/cubic-gap-double-covers/tree/93596a25c15bec4a36e790bf1d53bb85e357fae0) · A cubic gap for minimal four-point double covers | [仓库内 PDF](papers/cubic-gap-double-covers/93596a25c15b/cubic-gap.pdf) · [原文](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/paper/cubic-gap.pdf) | [93596a25c](https://github.com/AlexZander-666/cubic-gap-double-covers/tree/93596a25c15bec4a36e790bf1d53bb85e357fae0) | — |
+
+对每个 k ≥ 3，考察由互异 k 元集构成的非空有限族，底集大小不限。只排除恰由两个不交 k 元集组成的族。令 M(k) 为满足包含极小性的四点双覆盖数的最大值，每个双覆盖与每条边至少交于两点。Bai 等人给出的无限制最大值为 B(k) = C(k,2)²。本版证明 C(k,3) ≤ B(k) − M(k) ≤ (k − 1)³，其中 C 表示二项式系数。
+
+Lean 声明见 [`P94.cubicGap`](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/4c0cd9772cabc5f42d651c7ce7f75b5d1df2a14d/Lean/Contract94.lean)。另见[验证记录](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/verification/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/README.md)。

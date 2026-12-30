@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 55 个数学项目，含 49 个 GitHub Release 和 17 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 56 个数学项目，含 50 个 GitHub Release 和 17 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -129,7 +129,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 图与超图 | [完全二部图 K₃,ₘ 的三棋子图支配数](https://github.com/AlexZander-666/three-token-domination-k3m) | [PDF](papers/three-token-domination-k3m/8021599f99cf/main.pdf) | [仓库快照](https://github.com/AlexZander-666/three-token-domination-k3m/tree/8021599f99cfbfe3b6242e5ca2a077cc57959833) |
 | 图与超图 | [锦标赛最小 solid-metric dimension 的对数阶](https://github.com/AlexZander-666/tournament-solid-metric-dimension) | [PDF](papers/tournament-solid-metric-dimension/d9c59204592a/tournament.pdf) | [仓库快照](https://github.com/AlexZander-666/tournament-solid-metric-dimension/tree/d9c59204592acedb92d4c418b0805abb3c6a4b8b) |
 | 图与超图 | [Cat-PCG 区间差标号类的极小禁图](https://github.com/AlexZander-666/cat-pcg-obstructions) | [PDF](papers/cat-pcg-obstructions/d011c9e32fcb/main.pdf) | [v1.0.0](https://github.com/AlexZander-666/cat-pcg-obstructions/releases/tag/v1.0.0) |
-| 排列统计 | [停车与 Foata 第二基本变换的交换条件](https://github.com/AlexZander-666/foata-parking-layers) | [PDF](papers/foata-parking-layers/37b530053853/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) |
+| 排列统计 | [停车与 Foata 第二基本变换的交换条件](https://github.com/AlexZander-666/foata-parking-layers) | [PDF](papers/foata-parking-layers/v1.1.0/paper.pdf) | [v1.1.0](https://github.com/AlexZander-666/foata-parking-layers/releases/tag/v1.1.0) |
 | 图与超图 | [六点度单调路径饱和数的两个余类](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation) | [PDF](papers/six-vertex-degree-monotone-saturation/8e765d059656/six.pdf) | [仓库快照](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) |
 | 图与超图 | [单圈图全 {k} 支配数与同时取等判据](https://github.com/AlexZander-666/unicyclic-total-k-domination) | [PDF](papers/unicyclic-total-k-domination/5cfb34eaebe5/main.pdf) | [v1.0.0](https://github.com/AlexZander-666/unicyclic-total-k-domination/releases/tag/v1.0.0) |
 | 图与超图 | [给定边数的连通图最大线性排列与全部取等情形](https://github.com/AlexZander-666/connected-maximum-linear-arrangements) | [PDF](papers/connected-maximum-linear-arrangements/749c5e933372/main.pdf) | [仓库快照](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/tree/749c5e9333722a8be1fd4c65060a3d6f10f0edca) |
@@ -139,6 +139,12 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 图与超图 | [极小四点双覆盖的三次缺口](https://github.com/AlexZander-666/cubic-gap-double-covers) | [PDF](papers/cubic-gap-double-covers/93596a25c15b/cubic-gap.pdf) | [仓库快照](https://github.com/AlexZander-666/cubic-gap-double-covers/tree/93596a25c15bec4a36e790bf1d53bb85e357fae0) |
 
 [版本清单](PUBLICATIONS.md#停车函数整数分拆与图论)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
+
+## 极值集合论与偏序集
+
+| 项目 | 适用范围 | 论文 | 版本 |
+| --- | --- | --- | --- |
+| [秩至多三的极大反链的最小 LYM 权与取等分类](https://github.com/AlexZander-666/rank-three-lym-minimum) | n ≥ 10000，在整个布尔格中检验极大性 | [PDF](papers/rank-three-lym-minimum/78f38112b5b7/main.pdf) | [仓库快照](https://github.com/AlexZander-666/rank-three-lym-minimum/tree/78f38112b5b7f914e9dcac3757262d7dce99c697) |
 
 ## 下载与引用
 

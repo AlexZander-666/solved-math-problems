@@ -163,3 +163,6 @@
 [submodule "projects/cubic-gap-double-covers"]
 	path = projects/cubic-gap-double-covers
 	url = https://github.com/AlexZander-666/cubic-gap-double-covers.git
+[submodule "projects/rank-three-lym-minimum"]
+	path = projects/rank-three-lym-minimum
+	url = https://github.com/AlexZander-666/rank-three-lym-minimum.git

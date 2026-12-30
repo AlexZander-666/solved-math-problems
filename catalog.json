@@ -1171,8 +1171,25 @@
       "topic": "排列统计",
       "scope_zh": "停车与 Foata 第二基本变换的交换条件",
       "repository": "https://github.com/AlexZander-666/foata-parking-layers",
-      "pinned_commit": "37b530053853e3dbab49141f5aed5da5e487e08a",
-      "releases": [],
+      "pinned_commit": "126e34ab82a431a33f63ea11d711f3e9e4aad2a8",
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "title": "Parking functions that commute with Foata’s transformation",
+          "published_at": "2026-12-30T09:08:30Z",
+          "release_url": "https://github.com/AlexZander-666/foata-parking-layers/releases/tag/v1.1.0",
+          "paper_pdf": "https://github.com/AlexZander-666/foata-parking-layers/blob/126e34ab82a431a33f63ea11d711f3e9e4aad2a8/paper.pdf",
+          "paper_sha256": "6e6d11f442d4a08cd11bebb395d64fd7431aff4d1b4965ff548e14851e6adf71",
+          "commit": "126e34ab82a431a33f63ea11d711f3e9e4aad2a8",
+          "zenodo": "https://doi.org/10.5281/zenodo.25786523",
+          "zenodo_type": "publication",
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo"
+        }
+      ],
       "snapshot": {
         "title": "Parking functions that commute with Foata’s transformation",
         "paper_pdf": "https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/paper.pdf",
@@ -1326,6 +1343,26 @@
         "paper_pdf": "https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/paper/cubic-gap.pdf",
         "paper_sha256": "2e3eea3ce812e3fd83691b5fe1abd07a912e57ca44c6f7f5037bfe0b637e2e3f",
         "commit": "93596a25c15bec4a36e790bf1d53bb85e357fae0",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "rank-three-lym-minimum",
+      "topic": "极值集合论与偏序集",
+      "scope_zh": "当 n ≥ 10000 时，布尔格中秩至多三的极大反链的最小 LYM 权及全部取等族。",
+      "repository": "https://github.com/AlexZander-666/rank-three-lym-minimum",
+      "pinned_commit": "78f38112b5b7f914e9dcac3757262d7dce99c697",
+      "releases": [],
+      "snapshot": {
+        "title": "Minimum LYM weight of maximal antichains of rank at most three",
+        "paper_pdf": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.pdf",
+        "paper_sha256": "4a29cedfb63e9ca2a3251bd785b7da4aeb98a9f955a48e0dbff9dce1b13d73a4",
+        "commit": "78f38112b5b7f914e9dcac3757262d7dce99c697",
         "zenodo": null,
         "authors": [
           "Bowen Zuo",

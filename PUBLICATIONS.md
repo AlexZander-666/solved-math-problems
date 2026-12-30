@@ -466,7 +466,7 @@ Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-toke
 
 ## 停车函数、整数分拆与图论
 
-本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。三项按 GitHub Release 收录，九项按仓库快照收录。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
+本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。四个项目已有 GitHub Release，另八个项目仅收录仓库快照。停车与 Foata 第二基本变换一项还保留了早期快照。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
 
 ### 指定幸运车集合的停车结果下降分布
 
@@ -522,9 +522,14 @@ Lean 声明见 [`Cat52.answer`](https://github.com/AlexZander-666/cat-pcg-obstru
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.1.0](https://github.com/AlexZander-666/foata-parking-layers/releases/tag/v1.1.0) · Parking functions that commute with Foata’s transformation | [仓库内 PDF](papers/foata-parking-layers/v1.1.0/paper.pdf) · [原文](https://github.com/AlexZander-666/foata-parking-layers/blob/126e34ab82a431a33f63ea11d711f3e9e4aad2a8/paper.pdf) | [126e34ab8](https://github.com/AlexZander-666/foata-parking-layers/tree/126e34ab82a431a33f63ea11d711f3e9e4aad2a8) | [文献 DOI](https://doi.org/10.5281/zenodo.25786523) |
 | — | [仓库快照](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) · Parking functions that commute with Foata’s transformation | [仓库内 PDF](papers/foata-parking-layers/37b530053853/paper.pdf) · [原文](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/paper.pdf) | [37b530053](https://github.com/AlexZander-666/foata-parking-layers/tree/37b530053853e3dbab49141f5aed5da5e487e08a) | — |
 
-对每个正长度，用停车结果排列与偏好词的稳定秩排列分层。任给一对排列，有界整数链刻画停车与 Foata 第二基本变换交换的全部偏好词。该刻画给出可行性判定、无重生成与逐层计数递推。对有序排列对求和得到总数。Sombhatta 已证明停车结果等于稳定秩排列时的充分性。
+v1.1.0 新增两节。第 4 节给出按原车检验交换条件的方法，说明不同层的排序序列为何可以重叠。第 5 节用贪心判据筛选首轮停车可达的排列对。叶数上界不代表总运行时间上界。
+
+本版 Lean 声明见 [`Parking53.classification`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)、[`Parking53.forward_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)、[`Parking53.total_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)、[`Parking53.coordinate_description`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)、[`Parking53.attainable_paths`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)、[`Parking53.attainable_counts`](https://github.com/AlexZander-666/foata-parking-layers/blob/167e87d16501eb9fc3b5b1adb9be279e1d7262d0/Formal/P53.lean)。另见[验证记录](https://github.com/AlexZander-666/foata-parking-layers/blob/bc23fdef2422166aa8a9f205328124e1b10cb0a6/evidence/run.json)和[文稿版权说明](https://github.com/AlexZander-666/foata-parking-layers/blob/126e34ab82a431a33f63ea11d711f3e9e4aad2a8/REPRODUCE.md)。
+
+早期快照的结果如下。对每个正长度，用停车结果排列与偏好词的稳定秩排列分层。任给一对排列，有界整数链刻画停车与 Foata 第二基本变换交换的全部偏好词。该刻画给出可行性判定、无重生成与逐层计数递推。对有序排列对求和得到总数。Sombhatta 已证明停车结果等于稳定秩排列时的充分性。
 
 Lean 声明见 [`Parking53.classification`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)、[`Parking53.forward_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)、[`Parking53.total_count`](https://github.com/AlexZander-666/foata-parking-layers/blob/f23dd876a06de8f4916ebc7ab0a2f1b75206170b/Formal/P53.lean)。另见[验证记录](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/foata-parking-layers/blob/37b530053853e3dbab49141f5aed5da5e487e08a/README.md)。
 
@@ -611,3 +616,19 @@ Lean 声明见 [`Box85.refutation`](https://github.com/AlexZander-666/rainbow-fr
 对每个 k ≥ 3，考察由互异 k 元集构成的非空有限族，底集大小不限。只排除恰由两个不交 k 元集组成的族。令 M(k) 为满足包含极小性的四点双覆盖数的最大值，每个双覆盖与每条边至少交于两点。Bai 等人给出的无限制最大值为 B(k) = C(k,2)²。本版证明 C(k,3) ≤ B(k) − M(k) ≤ (k − 1)³，其中 C 表示二项式系数。
 
 Lean 声明见 [`P94.cubicGap`](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/4c0cd9772cabc5f42d651c7ce7f75b5d1df2a14d/Lean/Contract94.lean)。另见[验证记录](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/verification/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/README.md)。
+
+## 极值集合论与偏序集
+
+### 秩至多三的极大反链的最小 LYM 权与取等分类
+
+[rank-three-lym-minimum](https://github.com/AlexZander-666/rank-three-lym-minimum)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/rank-three-lym-minimum/tree/78f38112b5b7f914e9dcac3757262d7dce99c697) · Minimum LYM weight of maximal antichains of rank at most three | [仓库内 PDF](papers/rank-three-lym-minimum/78f38112b5b7/main.pdf) · [原文](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.pdf) | [78f38112b](https://github.com/AlexZander-666/rank-three-lym-minimum/tree/78f38112b5b7f914e9dcac3757262d7dce99c697) | — |
+
+在 n 元集的布尔格中，反链的每个成员大小至多为 3，允许空集。极大性须对所有大小的子集检验。秩上限为 3 时，最小 LYM 权趋于 1/2 的结论已有证明。本文给出每个整数 n ≥ 10000 时的精确最小值和全部取等族。按底集元素重新标号，n 除以 4 余 0 或 1 时各有一类，余 2 或 3 时各有两类。
+
+Lean 声明 [`RankThree95.exact95`](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/7a5fd3267f06db7b8d649dee1b73ff69ab72fad5/lean/Main95.lean) 证明 [`RankThree95.Exact95`](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/7a5fd3267f06db7b8d649dee1b73ff69ab72fad5/lean/Target95.lean)。另见[验证记录](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/8c26d2c7c7e6091b4ae589277b9348205438f4cb/evidence/run.json)。
+
+作者为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），均来自 East China University of Science and Technology。Bowen Zuo 统筹研究，Xiaojuan Luo 把关整体方向。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作，亦协助准备文稿。[论文采用 CC BY 4.0，原创证明代码和脚本采用 MIT 许可](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/README.md)。

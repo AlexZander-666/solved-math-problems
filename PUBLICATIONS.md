@@ -220,7 +220,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/tag/v1.0.0) · Two extremal minimal k-extendable bipartite graphs at order 6k | [PDF](papers/extremal-bipartite-6k/v1.0.0/paper.pdf) | [2f85bc4f1](https://github.com/AlexZander-666/extremal-bipartite-6k/tree/2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea) | — |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/extremal-bipartite-6k/releases/tag/v1.0.0) · Two extremal minimal k-extendable bipartite graphs at order 6k | [PDF](papers/extremal-bipartite-6k/v1.0.0/paper.pdf) | [2f85bc4f1](https://github.com/AlexZander-666/extremal-bipartite-6k/tree/2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea) | [软件 DOI](https://doi.org/10.5281/zenodo.25742805) |
 
 对每个整数 k ≥ 3，6k 阶极小 k-可扩展二部图中，至少有两个互不同构的图达到边数上界 2k(2k+1)。边数上界见 [He 的定理 1.4](https://arxiv.org/abs/2611.29504v1)。标准构造来自 [Mallik、Diwan 和 Kothari 的定理 8.25(ii)](https://arxiv.org/pdf/2404.06445v3#page=37)，对每个偶数阶 2m ≥ 6k 都达到上界 (2k+1)(m−k)。另一构造沿用 He 第 4 节的边型，在 6k 阶给出非唯一性，未判定更大阶的唯一性。
 
@@ -312,7 +312,7 @@ Lean 声明见 [`P30.logarithmic_correction`](https://github.com/AlexZander-666/
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/total-clique-isolation-threshold/releases/tag/v1.0.0) · The first order with total clique isolation number at least three | [PDF](papers/total-clique-isolation-threshold/v1.0.0/paper.pdf) | [97e22a093](https://github.com/AlexZander-666/total-clique-isolation-threshold/tree/97e22a093cdc231dd12a4cd3c32f71d982fecd18) | — |
+| 2026-12-27 | [v1.0.0](https://github.com/AlexZander-666/total-clique-isolation-threshold/releases/tag/v1.0.0) · The first order with total clique isolation number at least three | [PDF](papers/total-clique-isolation-threshold/v1.0.0/paper.pdf) | [97e22a093](https://github.com/AlexZander-666/total-clique-isolation-threshold/tree/97e22a093cdc231dd12a4cd3c32f71d982fecd18) | [预印本 DOI](https://doi.org/10.5281/zenodo.25740910) |
 
 Lean 声明见 [`Isolation43.Literal.pair`](https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/16c2318586ee0e054ce14df0eab945e6e865ed3e/lean/Contract43.lean)。另见[验证记录](https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/97e22a093cdc231dd12a4cd3c32f71d982fecd18/verification/run.json)。
 
@@ -398,7 +398,7 @@ Lean 声明见 [`IntervalBridge.all_widths`](https://github.com/AlexZander-666/i
 
 ## 图论仓库快照
 
-以下三篇论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。三项均按公开提交收录，未计入 GitHub Release。各项目的原创代码采用 Apache-2.0，论文许可分列如下。
+以下三篇论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。三项均保留早期快照，其中容错电力支配另收录修订版。各项目的原创代码采用 Apache-2.0，论文许可分列如下。
 
 ### 广义 Petersen 图 GP(n,3) 的完美三着色与标号计数
 
@@ -418,7 +418,12 @@ Lean 声明见 [`GP.classification`](https://github.com/AlexZander-666/gp3-perfe
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.0.1](https://github.com/AlexZander-666/fort-join-power-domination/releases/tag/v1.0.1) · Fault-tolerant power domination on joins and P4-sparse graphs | [PDF](papers/fort-join-power-domination/v1.0.1/paper.pdf) | [de423c4e5](https://github.com/AlexZander-666/fort-join-power-domination/tree/de423c4e510d99cf7b3a9dfde3e408c2d0181973) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/fort-join-power-domination/tree/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29) · Fault-tolerant power domination on joins and P4-sparse graphs | [PDF](papers/fort-join-power-domination/cd91d8e5399a/paper.pdf) | [cd91d8e53](https://github.com/AlexZander-666/fort-join-power-domination/tree/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29) | — |
+
+v1.0.1 的 Lean 声明见 [`Placement.every_run`](https://github.com/AlexZander-666/fort-join-power-domination/blob/edcc87e79df49f1aaba4ac195ca3b6cbd9a98951/lean/Release.lean)、[`Placement.join_claim`](https://github.com/AlexZander-666/fort-join-power-domination/blob/edcc87e79df49f1aaba4ac195ca3b6cbd9a98951/lean/Release.lean)、[`Placement.tree_claim`](https://github.com/AlexZander-666/fort-join-power-domination/blob/edcc87e79df49f1aaba4ac195ca3b6cbd9a98951/lean/Release.lean)。另见[验证记录](https://github.com/AlexZander-666/fort-join-power-domination/blob/ba275226fe7c65b5d7d1cfcc65409e4d2f1ef82f/evidence/run.json)。 论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/fort-join-power-domination/blob/de423c4e510d99cf7b3a9dfde3e408c2d0181973/README.md)。
+
+以下说明对应原仓库快照。
 
 给定两个非空有限简单图的精确布点表，判定两图联结上每种布点规模的可行性。给定有效的非空 P₄ 稀疏图分解树和二进制故障预算，算法返回一个最优布点方案或判定无解。时间和空间界适用于文中规定的抽象计费模型。Digrazia、Lucci 和 Tolomei 已给出 fort 判据及 k = 0, 1 等情形的结果。
 
@@ -438,7 +443,7 @@ Lean 声明见 [`P29.Profiles.extended_result`](https://github.com/AlexZander-66
 
 ## 整数分拆与双令牌图
 
-以下两篇论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。两项均按公开提交收录，未计入 GitHub Release。各项目的原创代码采用 Apache-2.0，论文许可分列如下。
+以下两篇论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。两项均保留快照，双令牌图另列同一提交的正式发行。各项目的原创代码采用 Apache-2.0，论文许可分列如下。
 
 ### 分拆图稳定性与边数的 Lean 验证
 
@@ -458,15 +463,16 @@ Lean 声明见 [`Readback.original`](https://github.com/AlexZander-666/partition
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.0.0](https://github.com/AlexZander-666/cycle-two-token-deficit/releases/tag/v1.0.0) · Counting independent sets at fixed deficit in the two-token graph of a cycle | [PDF](papers/cycle-two-token-deficit/v1.0.0/paper.pdf) | [216fdc10d](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) · Counting independent sets at fixed deficit in the two-token graph of a cycle | [PDF](papers/cycle-two-token-deficit/216fdc10d225/paper.pdf) | [216fdc10d](https://github.com/AlexZander-666/cycle-two-token-deficit/tree/216fdc10d225872b3fcfee552d1ffddbf4fdcad8) | — |
 
 对 n ≥ 3 的标号圈，令 k = ⌊n/2⌋，α = ⌊nk/2⌋。对每个非负整数 d，计算双令牌图中大小为 α − d 的独立集个数，保留顶点标号。d = α 时计空集一次，d > α 时为零。固定 d 后，当 n ≥ 4d + 4 时，按 n 模 4 的四个余类分别用次数至多 4d + 2 的有理系数多项式计数。构造同时给出此前各值和全部例外。这里不主张周期或起点最小。独立数 α 由 de Alba 等人给出，Rivera 已对最大独立集作出分类。
 
-Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/5c1e80b8ce7305cb759c636e73a59dbb36587efc/lean/Solution.lean)。另见[验证记录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/dd25e0b3e5992034c79f1bcb9d62fccb7ce8e568/evidence/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/README.md)。
+Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/5c1e80b8ce7305cb759c636e73a59dbb36587efc/lean/Solution.lean)。另见[验证记录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/dd25e0b3e5992034c79f1bcb9d62fccb7ce8e568/evidence/run.json)。[论文版权归两位作者所有，经作者许可收录](https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/README.md)。原创代码采用 Apache-2.0 许可。
 
 ## 停车函数、整数分拆与图论
 
-本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。四个项目已有 GitHub Release，另八个项目仅收录仓库快照。停车与 Foata 第二基本变换一项还保留了早期快照。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
+本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。六个项目已有 GitHub Release，另六个项目仅收录仓库快照。停车函数、折叠高度和有向圈幂三项同时保留快照。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
 
 ### 指定幸运车集合的停车结果下降分布
 
@@ -575,7 +581,14 @@ Lean 声明见 [`P71.labels_checked`](https://github.com/AlexZander-666/connecte
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | [v1.0.1](https://github.com/AlexZander-666/inverse-folded-heights/releases/tag/v1.0.1) · Recovering partitions from folded heights | [PDF](papers/inverse-folded-heights/v1.0.1/paper.pdf) | [fa53f0b54](https://github.com/AlexZander-666/inverse-folded-heights/tree/fa53f0b549d178cfc7cc175426d22f4c252dcc18) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/inverse-folded-heights/tree/c358006a4b743bb01f7f2a2e9987d4083c3e54c1) · Recovering partitions from folded heights | [仓库内 PDF](papers/inverse-folded-heights/c358006a4b74/fibres.pdf) · [原文](https://github.com/AlexZander-666/inverse-folded-heights/blob/c358006a4b743bb01f7f2a2e9987d4083c3e54c1/paper/fibres.pdf) | [c358006a4](https://github.com/AlexZander-666/inverse-folded-heights/tree/c358006a4b743bb01f7f2a2e9987d4083c3e54c1) | — |
+
+修订版澄清了问题出处和输入编码。输入为显式给出的正整数方阵，维数可变，元素按二进制编码，无须行列单调。算法判定逆像是否为空或唯一，并以多项式延迟无重复枚举所有解。
+
+v1.0.1 的 Lean 声明见 [`Fold72.verifiedFibre`](https://github.com/AlexZander-666/inverse-folded-heights/blob/255ca4b3035545bce612d4e9adb9ec8ad30994c8/lean/VerifiedFibre.lean)。另见[验证记录](https://github.com/AlexZander-666/inverse-folded-heights/blob/e2849103ff6048b239b0c3a9687a71488257846c/verification/run.json)。 论文由作者保留权利。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/inverse-folded-heights/blob/fa53f0b549d178cfc7cc175426d22f4c252dcc18/README.md)。
+
+以下说明对应原仓库快照。
 
 对任意 d ≥ 1 和显式给出的 d 阶二进制正整数方阵，不要求行列单调。以多项式大小的记录一一表示折叠高度为该矩阵的全部分拆。按论文第 5、7 节中以位宽计费的索引存储模型，可在多项式时间内判空、判唯一，以多项式空间和多项式延迟无重枚举，延迟包括初始化和终止。折叠定义沿用 Schneider 和 Tasnim 的工作。
 
@@ -587,11 +600,12 @@ Lean 声明见 [`Fold72.verifiedFibre`](https://github.com/AlexZander-666/invers
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.0.0](https://github.com/AlexZander-666/directed-cycle-power-resolving/releases/tag/v1.0.0) · Counting fault-tolerant resolving sets in directed cycle powers | [PDF](papers/directed-cycle-power-resolving/v1.0.0/paper.pdf) | [ba30a5588](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) | [软件 DOI](https://doi.org/10.5281/zenodo.25857949) |
 | — | [仓库快照](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) · Counting fault-tolerant resolving sets in directed cycle powers | [仓库内 PDF](papers/directed-cycle-power-resolving/ba30a5588e0c/main.pdf) · [原文](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/paper/main.pdf) | [ba30a5588](https://github.com/AlexZander-666/directed-cycle-power-resolving/tree/ba30a5588e0c7852f4004ba0218f76082204a2d9) | — |
 
 令 n = ts + 1，t ≥ 2、s ≥ 1 均为整数，允许向前走 1 至 s 步。对任意整数 f ≥ 0，至多 f 个地标失效，所有顶点仍是目标。将标号乘 t 后模 n，每个长度为 t + 1 的循环窗口至少含 f + 1 个入选位置，当且仅当原地标集满足容错分辨条件。按大小计数的多项式由转移矩阵的 n 次幂取迹得到。f > t 时无解，否则可行大小从 ⌈n(f + 1)/(t + 1)⌉ 到 n 连续取遍。输出系数表、最小值及最优集数的多项式位复杂度界以 t 固定为前提。
 
-Lean 声明见 [`P73.boundaries`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.geometry`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.run_correct`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.solution`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.tableColumns_le`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/8a11c4ca367d9ac806b66664ed177ebdaabb05d7/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/README.md)。
+Lean 声明见 [`P73.boundaries`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.geometry`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.run_correct`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.solution`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)、[`P73.tableColumns_le`](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/27968d0e8189df51c264c6f2b93d1e52db33378a/Lean/Contract.lean)。另见[验证记录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/8a11c4ca367d9ac806b66664ed177ebdaabb05d7/evidence/run.json)。[论文版权归作者所有，经许可收录](https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/README.md)。 Zenodo 仅存档软件源码及测试，Apache-2.0 许可仅适用于软件。
 
 ### 6 × 7 网格上无彩虹等距三元组的反例
 
@@ -632,3 +646,97 @@ Lean 声明见 [`P94.cubicGap`](https://github.com/AlexZander-666/cubic-gap-doub
 Lean 声明 [`RankThree95.exact95`](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/7a5fd3267f06db7b8d649dee1b73ff69ab72fad5/lean/Main95.lean) 证明 [`RankThree95.Exact95`](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/7a5fd3267f06db7b8d649dee1b73ff69ab72fad5/lean/Target95.lean)。另见[验证记录](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/8c26d2c7c7e6091b4ae589277b9348205438f4cb/evidence/run.json)。
 
 作者为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），均来自 East China University of Science and Technology。Bowen Zuo 统筹研究，Xiaojuan Luo 把关整体方向。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作，亦协助准备文稿。[论文采用 CC BY 4.0，原创证明代码和脚本采用 MIT 许可](https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/README.md)。
+
+## 图论、几何、组合与不等式
+
+本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。
+
+### 大直径单圈图的连通诱导点集极值
+
+[unicyclic-diameter-connected-sets](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/tree/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8) · Sharp order thresholds for connected sets in unicyclic graphs of large diameter | [PDF](papers/unicyclic-diameter-connected-sets/1f3ca7776a16/paper.pdf) | [1f3ca7776](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/tree/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8) | — |
+
+取直径 d ≥ 25、阶数 n ≥ d + 2 的连通简单单圈图，记 m = n − d。文中给出非空连通诱导顶点集数的最大值及全部取等图，单点集计入总数。新增比较覆盖 m ≥ 3，奇直径且 m = 5 时有两个非同构的极值图。边界 m = 2 见 [Dossou-Olory、Alghafri 与 Atindehou 的定理 7](https://arxiv.org/abs/2612.35778v1)。
+
+[定理 Diameter102.Graph.verified](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/7d9da0ddf1fb2c4e8f8952ce11a41b2788b35528/lean/Claim.lean) 给出形式化证明。Lean 声明见 [`Diameter102.Graph.verified`](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/7d9da0ddf1fb2c4e8f8952ce11a41b2788b35528/lean/Claim.lean)。另见[验证记录](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/5c75bfa9a9f5b84af53b8382998cb42f841036ce/verification/run.json)。 论文由作者保留权利，原创软件采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8/README.md)。
+
+### 周长 Winternitz 猜想的反例
+
+[perimeter-winternitz-counterexample](https://github.com/AlexZander-666/perimeter-winternitz-counterexample)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/tree/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e) · A counterexample to the Perimeter Winternitz Conjecture | [PDF](papers/perimeter-winternitz-counterexample/e5357cb3e42a/paper.pdf) | [e5357cb3e](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/tree/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e) | — |
+
+文中给出一条过三角形面积重心的中线，截得的原周长比例小于 3/10。Lean 仅覆盖论文第 1 节，第 2、3 节为纸面论证。
+
+Lean 声明见 [`Winternitz.counterexample`](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/2852bd855d16bcd734001d83307686ae4dd909cc/formal/Winternitz.lean)、[`Winternitz.witness`](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/2852bd855d16bcd734001d83307686ae4dd909cc/formal/Winternitz.lean)。另见[验证记录](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/2f01198e47f94135de130eef39820c9877ddc829/verification/run.json)。 论文由作者保留权利。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e/README.md)。
+
+### 以调和平均为参照的幂平均差之比的最优界
+
+[harmonic-power-mean-ratio](https://github.com/AlexZander-666/harmonic-power-mean-ratio)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/harmonic-power-mean-ratio/tree/cfc1e3f54a43a7adf261e5984bc6550d8b520435) · Sharp bounds for a ratio of power mean differences with harmonic reference | [PDF](papers/harmonic-power-mean-ratio/cfc1e3f54a43/paper.pdf) | [cfc1e3f54](https://github.com/AlexZander-666/harmonic-power-mean-ratio/tree/cfc1e3f54a43a7adf261e5984bc6550d8b520435) | — |
+
+Lean 声明见 [`Ratio132.sharp_all`](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/c6fd4bcf1da85bf49306c479e67ee1e037d731fe/lean/Sharp132.lean)。另见[验证记录](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/62372a6bdd169d171f542417c6e267bb79d27b66/evidence/run.json)。 论文由作者保留权利。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/cfc1e3f54a43a7adf261e5984bc6550d8b520435/README.md)。
+
+### 齿长相差至多一的耙树的闭球覆盖
+
+[rake-burning-two-heights](https://github.com/AlexZander-666/rake-burning-two-heights)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.0.0](https://github.com/AlexZander-666/rake-burning-two-heights/releases/tag/v1.0.0) · 齿长相差至多一的耙树的闭球覆盖 | [PDF](papers/rake-burning-two-heights/v1.0.0/paper.pdf) | [6cb4adc4c](https://github.com/AlexZander-666/rake-burning-two-heights/tree/6cb4adc4c5de0eedf82b6b09b1e5dfce3ba65b50) | — |
+
+设整数 0 ≤ a ≤ b ≤ c，n、m ≥ 1。在主干路径上取 n 个门，相邻门之间各有 c 个内点，两端分别余 a 和 b 个点。任取长度为 n 的二进制串 ε，在第 i 个门接一条含 m−1+εᵢ 个新顶点的路径。若总阶 N = a+b+(n−1)c+nm+Σεᵢ ≤ (10^87−1)²，则可在树的顶点中选取球心，用半径从 0 至 ⌈√N⌉−1 的闭球各一个同时覆盖全树。[Eichhorn、Zhang 和 Zhukova 的定理 2.2](https://arxiv.org/abs/2612.17645v1) 处理了等长齿情形，本文允许两种相邻齿长任意排列。
+
+[坐标证明及图上证明](https://github.com/AlexZander-666/rake-burning-two-heights/blob/4670d9ed82ac97a5d73e74e0a52b712676aff715/lean/Rake.lean) 对应 Rake.original 和 Rake.graph_original。Lean 声明见 [`Rake.graph_original`](https://github.com/AlexZander-666/rake-burning-two-heights/blob/4670d9ed82ac97a5d73e74e0a52b712676aff715/lean/Rake.lean)、[`Rake.original`](https://github.com/AlexZander-666/rake-burning-two-heights/blob/4670d9ed82ac97a5d73e74e0a52b712676aff715/lean/Rake.lean)。另见[验证记录](https://github.com/AlexZander-666/rake-burning-two-heights/blob/24c606769cd90287aa36519ea980bebb98bbd324/verification/run.json)。 论文由作者保留权利，原创软件采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/rake-burning-two-heights/blob/6cb4adc4c5de0eedf82b6b09b1e5dfce3ba65b50/README.md)。
+
+### 六行网格中最长诱导路径的转弯计数
+
+[six-row-grid-snakes](https://github.com/AlexZander-666/six-row-grid-snakes)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/six-row-grid-snakes/tree/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf) · Counting longest induced paths by turns in six-row grids | [PDF](papers/six-row-grid-snakes/e6991a289340/paper.pdf) | [e6991a289](https://github.com/AlexZander-666/six-row-grid-snakes/tree/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf) | — |
+
+在六行网格中按宽度和转弯数统计最长诱导路径。面积上界沿用前作。
+
+Lean 声明见 [`Six.area`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)、[`Six.asymptotics`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)、[`Six.complete`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)、[`Six.distribution`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)、[`Six.exactCounts`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)、[`Six.exponential`](https://github.com/AlexZander-666/six-row-grid-snakes/blob/b4ac902426d5e95da45cc81eb183beb126d83e1d/Lean/SixSnakes.lean)。另见[验证记录](https://github.com/AlexZander-666/six-row-grid-snakes/blob/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf/verification/run.json)。 论文由作者保留权利。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/six-row-grid-snakes/blob/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf/README.md)。
+
+### 稀疏随机二部图中的同色峰
+
+[sparse-bipartite-peaks](https://github.com/AlexZander-666/sparse-bipartite-peaks)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/sparse-bipartite-peaks/tree/d5db36273026e29f3ce2669031c262e1c3218a4d) · Monochromatic peaks in sparse random bipartite graphs | [PDF](papers/sparse-bipartite-peaks/d5db36273026/paper.pdf) | [d5db36273](https://github.com/AlexZander-666/sparse-bipartite-peaks/tree/d5db36273026e29f3ce2669031c262e1c3218a4d) | — |
+
+颜色数为固定正整数，两侧顶点数确定且极限比例均为正，边概率满足 p → 0 且 np → ∞。
+
+Lean 声明见 [`Peaks281.sparse_bipartite_peaks`](https://github.com/AlexZander-666/sparse-bipartite-peaks/blob/93ae4b634fd9c49f4249b0c6d3c5b1f2079eee2d/lean/Peaks.lean)。另见[验证记录](https://github.com/AlexZander-666/sparse-bipartite-peaks/blob/d5db36273026e29f3ce2669031c262e1c3218a4d/verification/run.json)。 论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/sparse-bipartite-peaks/blob/d5db36273026e29f3ce2669031c262e1c3218a4d/README.md)。
+
+### 树中最大广义 5-独立集计数
+
+[maximum-generalized-five-independent-sets](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/tree/4ac7c0eef4be0e64144d48324853a4dd24226cef) · Counting maximum generalized 5-independent sets in trees | [PDF](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/paper.pdf) · [TeX](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/tree5.tex) | [4ac7c0eef](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/tree/4ac7c0eef4be0e64144d48324853a4dd24226cef) | — |
+
+Lean 声明见 [`Tree298.witness`](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/203d86bdd63fdfff507df8f08a409935cfde2283/lean/Report.lean)、[`Tree298.extremal`](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/203d86bdd63fdfff507df8f08a409935cfde2283/lean/Extremal.lean)、[`Tree298.formulas`](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/203d86bdd63fdfff507df8f08a409935cfde2283/lean/Report.lean)。另见[验证记录](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json)。 Bowen Zuo 和 Xiaojuan Luo 的[论文原文](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/paper/tree5.pdf)与 [LaTeX 源文件](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/203d86bdd63fdfff507df8f08a409935cfde2283/paper/tree5.tex) 均按原字节收录，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/README.md)。
+
+### di-sk 树上八个初始段的联合极限
+
+[di-sk-joint-limit](https://github.com/AlexZander-666/di-sk-joint-limit)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) · A joint limit for eight initial runs on di-sk trees | [PDF](papers/di-sk-joint-limit/bbdc9bbdd475/paper.pdf) | [bbdc9bbdd](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) | — |
+
+Lean 声明见 [`P306.joint_limit`](https://github.com/AlexZander-666/di-sk-joint-limit/blob/aa210d5fc5874031200945307cf9c7df7a8a56ff/Lean/Theorem.lean)。另见[验证记录](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/verification/run.json)。 作者许可本目录收录论文。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/README.md)。

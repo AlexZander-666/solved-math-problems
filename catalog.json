@@ -642,13 +642,14 @@
           "paper_pdf": "https://raw.githubusercontent.com/AlexZander-666/extremal-bipartite-6k/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.pdf",
           "paper_sha256": "b5c726fa3f33bbb18d3929df65cb28047fd0b44acb5d1b420f642196730036b4",
           "commit": "2f85bc4f1cdfe93b0f32554cfc044ee7370b6aea",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25742805",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
           ],
           "corresponding_author": "Xiaojuan Luo",
-          "ai_disclosure": "https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.tex"
+          "ai_disclosure": "https://github.com/AlexZander-666/extremal-bipartite-6k/blob/25ab9711cbfcec82bf84d1959440f2fc8c8d1890/paper/note.tex",
+          "zenodo_type": "software"
         }
       ]
     },
@@ -788,12 +789,13 @@
           "paper_pdf": "https://github.com/AlexZander-666/total-clique-isolation-threshold/blob/97e22a093cdc231dd12a4cd3c32f71d982fecd18/output/pdf/threshold.pdf",
           "paper_sha256": "5f810259dfe8c2d2f1b32899e3ad77d4272a05ab76c248dfed5cfb09f78d285a",
           "commit": "97e22a093cdc231dd12a4cd3c32f71d982fecd18",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25740910",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
           ],
-          "corresponding_author": "Xiaojuan Luo"
+          "corresponding_author": "Xiaojuan Luo",
+          "zenodo_type": "publication"
         }
       ]
     },
@@ -1007,8 +1009,25 @@
       "topic": "图的结构与计数",
       "scope_zh": "图的联结与 P₄ 稀疏图上的容错电力支配",
       "repository": "https://github.com/AlexZander-666/fort-join-power-domination",
-      "pinned_commit": "cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29",
-      "releases": [],
+      "pinned_commit": "de423c4e510d99cf7b3a9dfde3e408c2d0181973",
+      "releases": [
+        {
+          "title": "Fault-tolerant power domination on joins and P4-sparse graphs",
+          "paper_pdf": "https://github.com/AlexZander-666/fort-join-power-domination/blob/de423c4e510d99cf7b3a9dfde3e408c2d0181973/paper/paper.pdf",
+          "paper_sha256": "0359b7102d482ff5ac1002422a725d6ee5cf13fe0731a162e038ca68e68eec96",
+          "commit": "de423c4e510d99cf7b3a9dfde3e408c2d0181973",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.1",
+          "release_url": "https://github.com/AlexZander-666/fort-join-power-domination/releases/tag/v1.0.1",
+          "published_at": "2026-12-30T08:04:11Z",
+          "zenodo_type": null
+        }
+      ],
       "snapshot": {
         "title": "Fault-tolerant power domination on joins and P4-sparse graphs",
         "paper_pdf": "https://github.com/AlexZander-666/fort-join-power-domination/blob/cd91d8e5399aa3ca621ac13d7d1d89d6d7b6bb29/paper/paper.pdf",
@@ -1068,7 +1087,24 @@
       "scope_zh": "圈的双令牌图中固定亏量的独立集计数",
       "repository": "https://github.com/AlexZander-666/cycle-two-token-deficit",
       "pinned_commit": "216fdc10d225872b3fcfee552d1ffddbf4fdcad8",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Counting independent sets at fixed deficit in the two-token graph of a cycle",
+          "paper_pdf": "https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/paper/main.pdf",
+          "paper_sha256": "b3aa177cf0673a5bda469443f9ab5a95cd6cee2605e99c82cc7f9d3112165f4b",
+          "commit": "216fdc10d225872b3fcfee552d1ffddbf4fdcad8",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/cycle-two-token-deficit/releases/tag/v1.0.0",
+          "published_at": "2026-12-30T06:59:42Z",
+          "zenodo_type": null
+        }
+      ],
       "snapshot": {
         "title": "Counting independent sets at fixed deficit in the two-token graph of a cycle",
         "paper_pdf": "https://github.com/AlexZander-666/cycle-two-token-deficit/blob/216fdc10d225872b3fcfee552d1ffddbf4fdcad8/paper/main.pdf",
@@ -1272,8 +1308,25 @@
       "topic": "整数分拆",
       "scope_zh": "由折叠高度方阵恢复全部分拆",
       "repository": "https://github.com/AlexZander-666/inverse-folded-heights",
-      "pinned_commit": "c358006a4b743bb01f7f2a2e9987d4083c3e54c1",
-      "releases": [],
+      "pinned_commit": "fa53f0b549d178cfc7cc175426d22f4c252dcc18",
+      "releases": [
+        {
+          "title": "Recovering partitions from folded heights",
+          "paper_pdf": "https://github.com/AlexZander-666/inverse-folded-heights/blob/fa53f0b549d178cfc7cc175426d22f4c252dcc18/paper/fibres.pdf",
+          "paper_sha256": "f9c03b127d4019e4bddb3ccab0ed84e11efebd06600213c1402550d9a11b8ec3",
+          "commit": "fa53f0b549d178cfc7cc175426d22f4c252dcc18",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.1",
+          "release_url": "https://github.com/AlexZander-666/inverse-folded-heights/releases/tag/v1.0.1",
+          "published_at": "2026-12-29T06:00:09Z",
+          "zenodo_type": null
+        }
+      ],
       "snapshot": {
         "title": "Recovering partitions from folded heights",
         "paper_pdf": "https://github.com/AlexZander-666/inverse-folded-heights/blob/c358006a4b743bb01f7f2a2e9987d4083c3e54c1/paper/fibres.pdf",
@@ -1293,7 +1346,24 @@
       "scope_zh": "有向圈幂的容错分辨多项式",
       "repository": "https://github.com/AlexZander-666/directed-cycle-power-resolving",
       "pinned_commit": "ba30a5588e0c7852f4004ba0218f76082204a2d9",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Counting fault-tolerant resolving sets in directed cycle powers",
+          "paper_pdf": "https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/paper/main.pdf",
+          "paper_sha256": "9d30be88e1f700d5fecce35a28f04b5ee45f72074e635480c5f34a37e8b70840",
+          "commit": "ba30a5588e0c7852f4004ba0218f76082204a2d9",
+          "zenodo": "https://doi.org/10.5281/zenodo.25857949",
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/directed-cycle-power-resolving/releases/tag/v1.0.0",
+          "published_at": "2026-12-30T06:57:31Z",
+          "zenodo_type": "software"
+        }
+      ],
       "snapshot": {
         "title": "Counting fault-tolerant resolving sets in directed cycle powers",
         "paper_pdf": "https://github.com/AlexZander-666/directed-cycle-power-resolving/blob/ba30a5588e0c7852f4004ba0218f76082204a2d9/paper/main.pdf",
@@ -1363,6 +1433,174 @@
         "paper_pdf": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.pdf",
         "paper_sha256": "4a29cedfb63e9ca2a3251bd785b7da4aeb98a9f955a48e0dbff9dce1b13d73a4",
         "commit": "78f38112b5b7f914e9dcac3757262d7dce99c697",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "unicyclic-diameter-connected-sets",
+      "topic": "图的结构与计数",
+      "scope_zh": "取直径 d ≥ 25、阶数 n ≥ d + 2 的连通简单单圈图，记 m = n − d。文中给出非空连通诱导顶点集数的最大值及全部取等图，单点集计入总数。新增比较覆盖 m ≥ 3，奇直径且 m = 5 时有两个非同构的极值图。边界 m = 2 见 Dossou-Olory、Alghafri 与 Atindehou 的定理 7。",
+      "repository": "https://github.com/AlexZander-666/unicyclic-diameter-connected-sets",
+      "pinned_commit": "1f3ca7776a1685f1f7e97906b8b08f29e4d05de8",
+      "releases": [],
+      "snapshot": {
+        "title": "Sharp order thresholds for connected sets in unicyclic graphs of large diameter",
+        "paper_pdf": "https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8/paper/main.pdf",
+        "paper_sha256": "a2884ffbc0d37e823ff63af952fbb14357156575ec985fd69d0ed6a8686514e4",
+        "commit": "1f3ca7776a1685f1f7e97906b8b08f29e4d05de8",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "perimeter-winternitz-counterexample",
+      "topic": "凸几何",
+      "scope_zh": "周长 Winternitz 猜想的反例",
+      "repository": "https://github.com/AlexZander-666/perimeter-winternitz-counterexample",
+      "pinned_commit": "e5357cb3e42ada81e7398b31c0e51f69c6a1b81e",
+      "releases": [],
+      "snapshot": {
+        "title": "A counterexample to the Perimeter Winternitz Conjecture",
+        "paper_pdf": "https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e/note.pdf",
+        "paper_sha256": "3117564336962d1862f85f54d2135b5d6ac5509727a0f3ee19489654d5999b6d",
+        "commit": "e5357cb3e42ada81e7398b31c0e51f69c6a1b81e",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "harmonic-power-mean-ratio",
+      "topic": "不等式",
+      "scope_zh": "以调和平均为参照的幂平均差之比的最优界",
+      "repository": "https://github.com/AlexZander-666/harmonic-power-mean-ratio",
+      "pinned_commit": "cfc1e3f54a43a7adf261e5984bc6550d8b520435",
+      "releases": [],
+      "snapshot": {
+        "title": "Sharp bounds for a ratio of power mean differences with harmonic reference",
+        "paper_pdf": "https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/cfc1e3f54a43a7adf261e5984bc6550d8b520435/paper/main.pdf",
+        "paper_sha256": "67209441e55afd579d3e76b04fcebacfa27f9154f64607a6b94f355761604f87",
+        "commit": "cfc1e3f54a43a7adf261e5984bc6550d8b520435",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "rake-burning-two-heights",
+      "topic": "图的结构与计数",
+      "scope_zh": "设整数 0 ≤ a ≤ b ≤ c，n、m ≥ 1。在主干路径上取 n 个门，相邻门之间各有 c 个内点，两端分别余 a 和 b 个点。任取长度为 n 的二进制串 ε，在第 i 个门接一条含 m−1+εᵢ 个新顶点的路径。若总阶 N = a+b+(n−1)c+nm+Σεᵢ ≤ (10^87−1)²，则可在树的顶点中选取球心，用半径从 0 至 ⌈√N⌉−1 的闭球各一个同时覆盖全树。Eichhorn、Zhang 和 Zhukova 的定理 2.2 处理了等长齿情形，本文允许两种相邻齿长任意排列。",
+      "repository": "https://github.com/AlexZander-666/rake-burning-two-heights",
+      "pinned_commit": "6cb4adc4c5de0eedf82b6b09b1e5dfce3ba65b50",
+      "releases": [
+        {
+          "title": "齿长相差至多一的耙树的闭球覆盖",
+          "paper_pdf": "https://github.com/AlexZander-666/rake-burning-two-heights/blob/6cb4adc4c5de0eedf82b6b09b1e5dfce3ba65b50/paper/Rakes.pdf",
+          "paper_sha256": "126ca369d358f786bd435a09d0979917100c1f2f416ee033110f7821384486bf",
+          "commit": "6cb4adc4c5de0eedf82b6b09b1e5dfce3ba65b50",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/rake-burning-two-heights/releases/tag/v1.0.0",
+          "published_at": "2026-12-30T07:07:19Z",
+          "zenodo_type": null
+        }
+      ]
+    },
+    {
+      "project": "six-row-grid-snakes",
+      "topic": "图的结构与计数",
+      "scope_zh": "六行网格中最长诱导路径的转弯计数",
+      "repository": "https://github.com/AlexZander-666/six-row-grid-snakes",
+      "pinned_commit": "e6991a2893400c8df20f6ed475dcfd8a5a56ddcf",
+      "releases": [],
+      "snapshot": {
+        "title": "Counting longest induced paths by turns in six-row grids",
+        "paper_pdf": "https://github.com/AlexZander-666/six-row-grid-snakes/blob/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf/paper/article.pdf",
+        "paper_sha256": "b68fe4a0b408b1e88cbbe5fba5d2e71d3dad0df2a072126256dbfdcf8e90d9e3",
+        "commit": "e6991a2893400c8df20f6ed475dcfd8a5a56ddcf",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "sparse-bipartite-peaks",
+      "topic": "随机图",
+      "scope_zh": "稀疏随机二部图中的同色峰",
+      "repository": "https://github.com/AlexZander-666/sparse-bipartite-peaks",
+      "pinned_commit": "d5db36273026e29f3ce2669031c262e1c3218a4d",
+      "releases": [],
+      "snapshot": {
+        "title": "Monochromatic peaks in sparse random bipartite graphs",
+        "paper_pdf": "https://github.com/AlexZander-666/sparse-bipartite-peaks/blob/d5db36273026e29f3ce2669031c262e1c3218a4d/paper/peaks.pdf",
+        "paper_sha256": "e15c583097114930c4f612077d9d88e76bc69b79cc0465c5cf626fd31d49bb4b",
+        "commit": "d5db36273026e29f3ce2669031c262e1c3218a4d",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo"
+      }
+    },
+    {
+      "project": "maximum-generalized-five-independent-sets",
+      "topic": "图的结构与计数",
+      "scope_zh": "树中最大广义 5-独立集计数",
+      "repository": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets",
+      "pinned_commit": "4ac7c0eef4be0e64144d48324853a4dd24226cef",
+      "releases": [],
+      "snapshot": {
+        "title": "Counting maximum generalized 5-independent sets in trees",
+        "paper_pdf": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/paper/tree5.pdf",
+        "paper_sha256": "308dedab39075347cd39dbfac62321577a48dbf90b82cd18d01afda6d3c208ec",
+        "commit": "4ac7c0eef4be0e64144d48324853a4dd24226cef",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo",
+        "paper_tex": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/203d86bdd63fdfff507df8f08a409935cfde2283/paper/tree5.tex",
+        "paper_tex_sha256": "cbf4350b449f333f9fb17e7f8f76eb99791ff8ffca941b93f1629a279ff186ad",
+        "verification_url": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json"
+      }
+    },
+    {
+      "project": "di-sk-joint-limit",
+      "topic": "排列统计",
+      "scope_zh": "di-sk 树上八个初始段的联合极限",
+      "repository": "https://github.com/AlexZander-666/di-sk-joint-limit",
+      "pinned_commit": "bbdc9bbdd4758fefef7b319638ea7acfe10ce42f",
+      "releases": [],
+      "snapshot": {
+        "title": "A joint limit for eight initial runs on di-sk trees",
+        "paper_pdf": "https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/paper/joint-traversals.pdf",
+        "paper_sha256": "8958f1020d2ed95c72b943ebd97efffd227d1688d11df38abbc50d36eb7abf5a",
+        "commit": "bbdc9bbdd4758fefef7b319638ea7acfe10ce42f",
         "zenodo": null,
         "authors": [
           "Bowen Zuo",

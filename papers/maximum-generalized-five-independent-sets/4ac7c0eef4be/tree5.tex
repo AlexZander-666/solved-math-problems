@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[hidelinks,pdfauthor={Bowen Zuo and Xiaojuan Luo},
+pdftitle={Counting maximum generalized 5-independent sets in trees}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\ph}{\Phi_5}
+\newcommand{\al}{\alpha_5}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\setlength{\emergencystretch}{1em}
+\title{Counting maximum generalized\\5-independent sets in trees}
+\author{Bowen Zuo \qquad Xiaojuan Luo\thanks{Corresponding author.}\\[4pt]
+\small East China University of Science and Technology\\
+\small\texttt{blackwhitez246@gmail.com}\qquad\texttt{luoxj@ecust.edu.cn}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the largest number of maximum-cardinality vertex sets
+inducing components of order at most four in a tree of given order.
+For $n=5p+q$ with $p\ge1$ and $0\le q\le4$, this number is
+$5^{p-1}+\binom{p+3-q}{p}$. A tree attaining the bound consists of
+$p$ disjoint five-vertex paths joined at their heads by a star,
+with $q$ extra leaves at its center. The proof compares extensions of
+a fixed exterior choice. A weighted deletion bound concentrates the
+attachments of each path at one end, and an injection on two
+coordinates concentrates the remaining branches at the center.
+\end{abstract}
+
+\section{The bound}
+For a finite simple tree $T$, call $S\subseteq V(T)$ admissible if every
+component of the induced graph $T[S]$ has at most four vertices.
+These are exactly the generalized $5$-independent sets. Indeed, a
+larger component contains a tree of order five, obtained by pruning
+leaves. Write $\al(T)$ for the largest size of an admissible set and
+$\ph(T)$ for the number of admissible sets of that size. We count
+distinct subsets separately even when an automorphism interchanges
+them. Define $M(n)=\max\{\ph(T):T\text{ is a tree of order }n\}$.
+
+Li and Xu \cite{LX} studied the analogous tree problem with forbidden
+order four. For forbidden order five, the forest bounds of Zhang and
+Xu \cite[Theorems 1 and 2]{ZX} apply to trees of order at least five.
+Their unrestricted forest maximum is $5^p$. Requiring every component
+to have order at least five gives the forest maximum
+$(5-s)^{p-r}(5-\lceil q/p\rceil)^r$, where $q=sp+r$, $0\le r<p$.
+For $p\ge2$ their extremal forests in both problems are disconnected.
+For $p=1$ the tree bound $5-q$ is already in \cite[Lemma 17]{ZX}.
+We give a self-contained proof for connected trees of all orders.
+
+\begin{theorem}\label{thm}
+Let $n=5p+q\ge1$, where $0\le q\le4$. For $p=0$ every tree has one
+maximum set. For $p\ge1$,
+\[
+ M(n)=5^{p-1}+\binom{p+3-q}{p}.
+\]
+A binomial coefficient with smaller upper than lower index is zero.
+An attaining tree $T_{p,q}$ is obtained by choosing a head at one end
+of each of $p$ disjoint paths of order five, joining the first head
+$c$ to every other head, and adjoining $q$ new leaves at $c$.
+\end{theorem}
+
+In order of increasing $q$, the second term is
+\[
+ \frac{(p+1)(p+2)(p+3)}6,\qquad
+ \frac{(p+1)(p+2)}2,\qquad p+1,\qquad 1,\qquad 0 .
+\]
+Each residue class therefore has a single exponential polynomial from
+$p=1$ onward. Attaching a new path by its head to $c$ increases $p$
+by one and preserves the specified construction.
+
+\section{Disjoint blocks and their attachments}
+A \emph{block} will mean a connected five-vertex set. A deletion set is
+the complement of an admissible set, or equivalently a set meeting
+every block. We recall the packing argument to specify precisely how
+we encode optimal deletions.
+
+\begin{lemma}\label{pack}
+The minimum number of deletions equals the maximum number $r$ of
+pairwise disjoint blocks. For any fixed maximum packing, an optimal
+deletion set consists of one vertex from each block and no others.
+\end{lemma}
+\begin{proof}
+Every deletion set meets every block of a packing. Conversely, root the
+tree. As long as at least five vertices remain, choose a deepest
+vertex $v$ whose descendant subtree, including $v$, has at least five
+vertices. Every child subtree has at most four vertices. Starting at
+$v$, grow a connected set inside this subtree one adjacent vertex at
+a time until it has size five. Record this block and the deletion of
+$v$, then remove the entire descendant subtree from consideration.
+The recorded blocks are disjoint. Restoring the removed subtrees in
+reverse order while leaving each selected $v$ absent adds only isolated
+child subtrees of order at most four. The remaining core also has order
+at most four. This realizes both bounds with the same number, so an
+optimal deletion must meet each packed block exactly once.
+\end{proof}
+
+When $p=0$, the whole tree is admissible. Assume $p\ge1$. If $r<p$,
+Lemma~\ref{pack} gives $\ph(T)\le5^r\le5^{p-1}$. Suppose henceforth
+that $r=p$. The $q$ vertices outside the packing are all retained. Each
+choice of one deletion per block that leaves an admissible set realizes
+cardinality $n-p$. We will change the tree while keeping these blocks
+connected. The packing remains maximum by its size.
+
+\begin{lemma}\label{weight}
+Let a five-vertex tree have positive integer vertex weights of total
+$W=5+A$. The number $h$ of vertices whose removal leaves all components
+of weight at most four is at most $1+\pos{4-A}$, where $t_+=\max(t,0)$.
+\end{lemma}
+\begin{proof}
+Assume $h\ge2$. Choose two eligible vertices $u,v$ at maximum distance
+among all such pairs. In the tree with $u$ removed, let $C$ be the
+component containing $v$. Define $D$ by interchanging $u,v$. The sets
+$C,D$ cover the tree. In fact any point outside $C$ reaches $u$
+without passing through $v$. Every other eligible vertex belongs to
+both sets, since one outside $C$ other than $u$ would be farther from
+$v$ than $u$ is, and likewise for $D$. Hence
+$8\ge w(C)+w(D)=W+w(C\cap D)\ge W+h-2$.
+\end{proof}
+
+\begin{lemma}\label{wire}
+Replace the edges inside one packed block $B$ by a five-vertex path
+and move the inside endpoint of every edge leaving $B$ to the same
+end of this path. The number of admissible deletion choices does not
+decrease.
+\end{lemma}
+\begin{proof}
+Each component of $T-B$ has exactly one edge to $B$ by connectedness
+and acyclicity. The replacement therefore gives a tree, with all
+other blocks intact. Fix the path order and its designated head
+before comparing choices.
+
+Fix the deleted vertex of each other block. If a surviving exterior
+component already has order greater than four, there is no extension
+in either tree. Otherwise assign to each edge leaving $B$ the size
+of the surviving exterior component at its outside endpoint, using zero
+if that endpoint was deleted. Positive contributions come from disjoint
+components. Write $A$ for their sum and give each vertex of $B$ weight
+one plus all contributions incident with it.
+
+Deleting a vertex of $B$ leaves the exterior components attached to
+that vertex separate from one another. Every remaining internal
+component, together with its surviving attachments, has order exactly
+its total weight. Lemma~\ref{weight} now bounds the number of
+extensions by $1+\pos{4-A}$.
+
+Index the vertices of the new path from zero at the head to four.
+Deleting vertex $x$ leaves a prefix of length $x$ and a separate
+tail of length $4-x$. Deleting the head always works. For $x>0$ the
+joined component has size $x+A$, so exactly $\pos{4-A}$ positive
+indices work. The bound is attained for each fixed exterior choice.
+Summing proves the result.
+\end{proof}
+
+Apply Lemma~\ref{wire} to all blocks. Replacing one block does not
+move the endpoint inside any other block. In particular, a block
+already treated retains its single attachment vertex.
+
+\section{A weighted tree on the heads}
+Index the paths by $1,\ldots,p$. A deletion vector $x$ has entries
+$x_i\in\{0,1,2,3,4\}$ in the path order of Lemma~\ref{wire}.
+Call $i$ active if $x_i>0$. We construct one tree $H$ on the indices
+and fixed loads $a_i\ge0$ with $\sum_i a_i=q$.
+
+Start with each path as a separate cell. While a vertex outside the
+cells remains, connectedness gives an edge from some cell to an
+unassigned vertex. Add that vertex to the cell. Write $a_i$ for the
+number added to cell $i$. In each cell the added vertices together
+with its head induce a connected tree, since only heads can meet
+edges leaving a path. Join cells that share a crossing edge and take
+a spanning tree $H$ of this connected graph.
+
+For an admissible vector and any connected set $C$ of active vertices
+in $H$, the prefixes in $C$ together with all the vertices added to their
+cells form a connected retained set. Indeed each crossing edge has
+both endpoints among the heads or added vertices. Consequently
+\begin{equation}\label{constraint}
+ \sum_{i\in C}(x_i+a_i)\le4.
+\end{equation}
+We only need this implication. In particular, vertices assigned to
+inactive cells need impose no constraints in the upper bound. Call
+a vector satisfying \eqref{constraint} for all such $C$ feasible.
+
+\begin{lemma}\label{move}
+Let $uv$ be an edge of $H$. Move every edge $vz$ other than $vu$ to
+$uz$, and replace $(a_u,a_v)$ by $(a_u+a_v,0)$. The resulting graph
+is a tree and has at least as many feasible vectors.
+\end{lemma}
+\begin{proof}
+Each moved branch is cut off and reattached once. Fix all coordinates
+except $x=x_u$ and $y=x_v$. If feasibility fails outside the pair,
+neither tree admits an extension. In the underlying tree before any
+inactive vertices are removed, each branch of $H-\{u,v\}$ has exactly
+one edge to the pair. Only the active component containing the exterior
+endpoint can attach along that edge, and it contributes nothing when
+the endpoint is inactive. Thus a surviving component has at most one
+edge to the pair.
+
+Add to $a_u$ the total weight of the active components that can attach
+on its side, obtaining $A$. Define $B$ on the $v$ side in the same way.
+The new loads including these contributions are $(A+B,0)$.
+When both coordinates are zero, or both positive, feasibility is
+unchanged. In the latter case it amounts to $x+y+A+B\le4$. A choice
+with only $y$ positive can only improve.
+
+The only old choices lost are $(x,0)$ with
+$x>0$, $x+A\le4$ and $x+A+B>4$. Map each of these to $(0,x+A)$,
+leaving all other choices unchanged. The new second coordinate
+lies between one and four and carries no exterior load. It exceeds
+$4-B$, so its image could not have occurred among the unchanged
+choices. Subtracting the fixed $A$ recovers $x$. This is an injection
+for each exterior assignment, and the exterior coordinates themselves
+are preserved.
+\end{proof}
+
+Choose a center $c$. Apply Lemma~\ref{move} with $u=c$ whenever a
+neighbor $v$ has another neighbor or positive load. Each step strictly
+increases $\deg_H(c)+a_c$, bounded by $p-1+q$, since a neighbor of $v$
+other than $c$ cannot already be adjacent to $c$. At termination
+connectedness gives a star with all $q$ units of load at its center.
+This includes the one-vertex case.
+
+\section{Counting and attainment}
+If $x_c=0$, the other $p-1$ coordinates are unrestricted. If
+$x_c>0$, all active vertices belong to one component, and we require
+$\sum_i x_i+q\le4$. For $q=4$ there is no such vector. Otherwise,
+subtract one from $x_c$ and add a slack variable. This gives exactly
+the nonnegative solutions in $p+1$ variables of sum $3-q$, since
+the original upper bounds of four are automatic. Choosing the $p$
+separator positions gives $\binom{p+3-q}{p}$ possibilities.
+
+In $T_{p,q}$ the paths form a packing and deleting their heads is
+admissible. Thus the optimum size is $n-p$. Every vector just counted
+is realized by the indicated path deletions. When the center is absent,
+the extra leaves are isolated and all surviving segments have size at
+most four. When it is present, the prefixes and leaves form the one
+component tested by the sum, and all remaining tails are admissible.
+Distinct vectors give distinct sets. The total also dominates the
+bound for $r<p$, proving Theorem~\ref{thm} in all cases.
+\hfill$\square$
+
+\paragraph{Formal verification.}
+The accompanying Lean project defines admissibility by testing every
+connected induced subset of a retained set. This is equivalent to the
+component condition since every such subset lies in a component and
+each component is itself induced. The declarations
+\texttt{Tree298.extremal}, \texttt{Tree298.realizes} and
+\texttt{Tree298.residues} establish the maximum, the construction and
+the residue formulas, respectively. The argument uses no external
+numerical certificate.
+
+\paragraph{Contributions and disclosure.}
+Bowen Zuo provided the ideas, decisions and methods and coordinated the
+research. Xiaojuan Luo oversaw the research direction. AI assisted with
+writing code and preparing the manuscript.
+
+\begin{thebibliography}{2}
+\bibitem{LX} P.~S. Li and M.~Xu,
+The maximum number of maximum generalized 4-independent sets in trees,
+\emph{Journal of Graph Theory} (2024).
+\href{https://doi.org/10.1002/jgt.23122}{doi:10.1002/jgt.23122}.
+\bibitem{ZX} N.~Zhang and M.~Xu,
+On the maximum number of maximum generalized $k$-independent sets in
+forests, \href{https://arxiv.org/abs/2611.41090v1}{arXiv:2611.41090v1}
+(2026).
+\end{thebibliography}
+\end{document}

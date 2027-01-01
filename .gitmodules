@@ -166,3 +166,27 @@
 [submodule "projects/rank-three-lym-minimum"]
 	path = projects/rank-three-lym-minimum
 	url = https://github.com/AlexZander-666/rank-three-lym-minimum.git
+[submodule "projects/unicyclic-diameter-connected-sets"]
+	path = projects/unicyclic-diameter-connected-sets
+	url = https://github.com/AlexZander-666/unicyclic-diameter-connected-sets.git
+[submodule "projects/perimeter-winternitz-counterexample"]
+	path = projects/perimeter-winternitz-counterexample
+	url = https://github.com/AlexZander-666/perimeter-winternitz-counterexample.git
+[submodule "projects/harmonic-power-mean-ratio"]
+	path = projects/harmonic-power-mean-ratio
+	url = https://github.com/AlexZander-666/harmonic-power-mean-ratio.git
+[submodule "projects/rake-burning-two-heights"]
+	path = projects/rake-burning-two-heights
+	url = https://github.com/AlexZander-666/rake-burning-two-heights.git
+[submodule "projects/six-row-grid-snakes"]
+	path = projects/six-row-grid-snakes
+	url = https://github.com/AlexZander-666/six-row-grid-snakes.git
+[submodule "projects/sparse-bipartite-peaks"]
+	path = projects/sparse-bipartite-peaks
+	url = https://github.com/AlexZander-666/sparse-bipartite-peaks.git
+[submodule "projects/maximum-generalized-five-independent-sets"]
+	path = projects/maximum-generalized-five-independent-sets
+	url = https://github.com/AlexZander-666/maximum-generalized-five-independent-sets.git
+[submodule "projects/di-sk-joint-limit"]
+	path = projects/di-sk-joint-limit
+	url = https://github.com/AlexZander-666/di-sk-joint-limit.git

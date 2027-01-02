@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 77 个数学项目，含 76 个 GitHub Release 和 13 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 83 个数学项目，含 88 个 GitHub Release 和 7 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -106,7 +106,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 
 | 主题 | 项目 | 论文 | 版本或固定提交 |
 | --- | --- | --- | --- |
-| 图着色与匹配 | [广义 Petersen 图 GP(n,3) 的完美三着色与标号计数](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) | [PDF](papers/gp3-perfect-three-colourings/bb0e8c72b303/paper.pdf) | [bb0e8c72b](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) |
+| 图着色与匹配 | [广义 Petersen 图 GP(n,3) 的完美三着色与标号计数](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) | [PDF](papers/gp3-perfect-three-colourings/v1.0.0/paper.pdf) | [bb0e8c72b](https://github.com/AlexZander-666/gp3-perfect-three-colourings/tree/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3) |
 | 图的结构与计数 | [图的联结与 P₄ 稀疏图上的容错电力支配](https://github.com/AlexZander-666/fort-join-power-domination) | [PDF](papers/fort-join-power-domination/v1.0.1/paper.pdf) | [v1.0.1](https://github.com/AlexZander-666/fort-join-power-domination/releases/tag/v1.0.1) |
 | 图的结构与计数 | [非三角数阶局部不规则图的极值构造与同构类计数](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) | [PDF](papers/nontriangular-locally-irregular-graphs/40213ba4046e/paper.pdf) | [40213ba40](https://github.com/AlexZander-666/nontriangular-locally-irregular-graphs/tree/40213ba4046eadafec11915eaf5dd93e2e362cd2) |
 
@@ -132,11 +132,11 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 排列统计 | [停车与 Foata 第二基本变换的交换条件](https://github.com/AlexZander-666/foata-parking-layers) | [PDF](papers/foata-parking-layers/v1.1.0/paper.pdf) | [v1.1.0](https://github.com/AlexZander-666/foata-parking-layers/releases/tag/v1.1.0) |
 | 图与超图 | [六点度单调路径饱和数的两个余类](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation) | [PDF](papers/six-vertex-degree-monotone-saturation/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/releases/tag/v1.0.0) |
 | 图与超图 | [单圈图全 {k} 支配数与同时取等判据](https://github.com/AlexZander-666/unicyclic-total-k-domination) | [PDF](papers/unicyclic-total-k-domination/5cfb34eaebe5/main.pdf) | [v1.0.0](https://github.com/AlexZander-666/unicyclic-total-k-domination/releases/tag/v1.0.0) |
-| 图与超图 | [给定边数的连通图最大线性排列与全部取等情形](https://github.com/AlexZander-666/connected-maximum-linear-arrangements) | [PDF](papers/connected-maximum-linear-arrangements/749c5e933372/main.pdf) | [仓库快照](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/tree/749c5e9333722a8be1fd4c65060a3d6f10f0edca) |
+| 图与超图 | [给定边数的连通图最大线性排列与全部取等情形](https://github.com/AlexZander-666/connected-maximum-linear-arrangements) | [PDF](papers/connected-maximum-linear-arrangements/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/connected-maximum-linear-arrangements/releases/tag/v1.0.0) |
 | 整数分拆 | [由折叠高度方阵恢复全部分拆](https://github.com/AlexZander-666/inverse-folded-heights) | [PDF](papers/inverse-folded-heights/v1.0.1/paper.pdf) | [v1.0.1](https://github.com/AlexZander-666/inverse-folded-heights/releases/tag/v1.0.1) |
 | 图与超图 | [有向圈幂的容错分辨多项式](https://github.com/AlexZander-666/directed-cycle-power-resolving) | [PDF](papers/directed-cycle-power-resolving/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/directed-cycle-power-resolving/releases/tag/v1.0.0) |
 | 图与超图 | [6 × 7 网格上无彩虹等距三元组的反例](https://github.com/AlexZander-666/rainbow-free-path-boxes) | [PDF](papers/rainbow-free-path-boxes/9bad651e496a/note.pdf) | [v1.0.0](https://github.com/AlexZander-666/rainbow-free-path-boxes/releases/tag/v1.0.0) |
-| 图与超图 | [极小四点双覆盖的三次缺口](https://github.com/AlexZander-666/cubic-gap-double-covers) | [PDF](papers/cubic-gap-double-covers/93596a25c15b/cubic-gap.pdf) | [仓库快照](https://github.com/AlexZander-666/cubic-gap-double-covers/tree/93596a25c15bec4a36e790bf1d53bb85e357fae0) |
+| 图与超图 | [极小四点双覆盖的三次缺口](https://github.com/AlexZander-666/cubic-gap-double-covers) | [PDF](papers/cubic-gap-double-covers/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/cubic-gap-double-covers/releases/tag/v1.0.0) |
 
 [版本清单](PUBLICATIONS.md#停车函数整数分拆与图论)列出各篇的适用条件、先行工作、Lean 声明和验证记录。
 
@@ -144,7 +144,7 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 
 | 项目 | 适用范围 | 论文 | 版本 |
 | --- | --- | --- | --- |
-| [秩至多三的极大反链的最小 LYM 权与取等分类](https://github.com/AlexZander-666/rank-three-lym-minimum) | n ≥ 10000，在整个布尔格中检验极大性 | [PDF](papers/rank-three-lym-minimum/78f38112b5b7/main.pdf) | [仓库快照](https://github.com/AlexZander-666/rank-three-lym-minimum/tree/78f38112b5b7f914e9dcac3757262d7dce99c697) |
+| [秩至多三的极大反链的最小 LYM 权与取等分类](https://github.com/AlexZander-666/rank-three-lym-minimum) | n ≥ 10000，在整个布尔格中检验极大性 | [PDF](papers/rank-three-lym-minimum/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/rank-three-lym-minimum/releases/tag/v1.0.0) |
 
 ## 图论、几何、组合与不等式
 
@@ -156,9 +156,9 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 图的结构与计数 | [齿长相差至多一的耙树的闭球覆盖](https://github.com/AlexZander-666/rake-burning-two-heights) | [PDF](papers/rake-burning-two-heights/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/rake-burning-two-heights/releases/tag/v1.0.0) |
 | 图的结构与计数 | [六行网格中最长诱导路径的转弯计数](https://github.com/AlexZander-666/six-row-grid-snakes) | [PDF](papers/six-row-grid-snakes/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/six-row-grid-snakes/releases/tag/v1.0.0) |
 | 随机图 | [稀疏随机二部图中的同色峰](https://github.com/AlexZander-666/sparse-bipartite-peaks) | [PDF](papers/sparse-bipartite-peaks/d5db36273026/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/sparse-bipartite-peaks/tree/d5db36273026e29f3ce2669031c262e1c3218a4d) |
-| 图的结构与计数 | [树中最大广义 5-独立集计数](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets) | [PDF](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/paper.pdf) · [TeX](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/tree5.tex) · [验证记录](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json) | [仓库快照](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/tree/4ac7c0eef4be0e64144d48324853a4dd24226cef) |
+| 图的结构与计数 | [树中最大广义 5-独立集计数](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets) | [PDF](papers/maximum-generalized-five-independent-sets/v1.0.0/paper.pdf) · [TeX](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/tree5.tex) · [验证记录](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json) | [v1.0.0](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/releases/tag/v1.0.0) |
 | 排列统计 | [di-sk 树上八个初始段的联合极限](https://github.com/AlexZander-666/di-sk-joint-limit) | [PDF](papers/di-sk-joint-limit/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/di-sk-joint-limit/releases/tag/v1.0.0) |
-| 图的结构与计数 | [给定合法分解时距离遗传图的诱导路径族计数](https://github.com/AlexZander-666/induced-path-family-counts) | [PDF](papers/induced-path-family-counts/2a96f42b1ea7/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/induced-path-family-counts/tree/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0) |
+| 图的结构与计数 | [给定合法分解时距离遗传图的诱导路径族计数](https://github.com/AlexZander-666/induced-path-family-counts) | [PDF](papers/induced-path-family-counts/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/induced-path-family-counts/releases/tag/v1.0.0) |
 | 图的结构与计数 | [单圈图中比例门槛激活的最小种子数极值](https://github.com/AlexZander-666/unicyclic-contagious-sets) | [PDF](papers/unicyclic-contagious-sets/dc9177255fed/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/unicyclic-contagious-sets/tree/dc9177255feddd614eb571f79cda8b0f5201bba8) |
 | 极值组合 | [固定占用格数时矩形棋盘内满十字的最大数目](https://github.com/AlexZander-666/rectangular-packed-centers) | [PDF](papers/rectangular-packed-centers/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/rectangular-packed-centers/releases/tag/v1.0.0) |
 | 图的结构与计数 | [直径 d ≥ 4 且 n − d − 1 ≥ 64 的连通简单二部图的严格第二大生成树数](https://github.com/AlexZander-666/bipartite-diameter-second-trees) | [PDF](papers/bipartite-diameter-second-trees/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/tag/v1.0.0) |
@@ -171,6 +171,12 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 离散几何 | [三维空间中六个内部互不相交的单位球的最小二阶矩](https://github.com/AlexZander-666/six-sphere-moment) | [PDF](papers/six-sphere-moment/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/six-sphere-moment/releases/tag/v1.0.0) |
 | 图的结构与计数 | [环面网格上七个带标号机器人的一般位置联合可达性](https://github.com/AlexZander-666/torus-labelled-reachability) | [PDF](papers/torus-labelled-reachability/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/torus-labelled-reachability/releases/tag/v1.0.0) |
 | 概率组合 | [连通闭曲流中带符号拱数的格点局部极限定理](https://github.com/AlexZander-666/signed-arch-local-limit) | [PDF](papers/signed-arch-local-limit/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/signed-arch-local-limit/releases/tag/v1.0.0) |
+| 图论 | [给定阶与路径覆盖数的细分树 coronas 的最小认证支配集](https://github.com/AlexZander-666/subdivided-corona-tree-extrema) | [PDF](papers/subdivided-corona-tree-extrema/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/subdivided-corona-tree-extrema/releases/tag/v1.0.0) |
+| 化学图论 | [树上一般 Trinajstić 指标临界指数的显式界](https://github.com/AlexZander-666/trinajstic-critical-exponent) | [PDF](papers/trinajstic-critical-exponent/v1.1.0/paper.pdf) | [v1.1.0](https://github.com/AlexZander-666/trinajstic-critical-exponent/releases/tag/v1.1.0) |
+| 排列组合 | [交错 Eulerian 行的最终严格 2-对数凹性](https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity) | [PDF](papers/alternating-eulerian-strict-log-concavity/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity/releases/tag/v1.0.0) |
+| 组合矩阵 | [具有唯一完美匹配的二值矩阵的不同永久子式](https://github.com/AlexZander-666/unique-matching-minors) | [PDF](papers/unique-matching-minors/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/unique-matching-minors/releases/tag/v1.0.0) |
+| 度量几何 | [具有指定最近邻对数的极少闭球](https://github.com/AlexZander-666/metric-balls-mutual-pairs) | [PDF](papers/metric-balls-mutual-pairs/v1.0.2/paper.pdf) | [v1.0.2](https://github.com/AlexZander-666/metric-balls-mutual-pairs/releases/tag/v1.0.2) |
+| 概率组合 | [固定长度组合的 Gini 指数正态逼近](https://github.com/AlexZander-666/fixed-length-composition-gini) | [PDF](papers/fixed-length-composition-gini/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/fixed-length-composition-gini/releases/tag/v1.0.0) |
 
 ## 下载与引用
 

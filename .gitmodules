@@ -229,3 +229,21 @@
 [submodule "projects/signed-arch-local-limit"]
 	path = projects/signed-arch-local-limit
 	url = https://github.com/AlexZander-666/signed-arch-local-limit.git
+[submodule "projects/subdivided-corona-tree-extrema"]
+	path = projects/subdivided-corona-tree-extrema
+	url = https://github.com/AlexZander-666/subdivided-corona-tree-extrema.git
+[submodule "projects/trinajstic-critical-exponent"]
+	path = projects/trinajstic-critical-exponent
+	url = https://github.com/AlexZander-666/trinajstic-critical-exponent.git
+[submodule "projects/alternating-eulerian-strict-log-concavity"]
+	path = projects/alternating-eulerian-strict-log-concavity
+	url = https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity.git
+[submodule "projects/unique-matching-minors"]
+	path = projects/unique-matching-minors
+	url = https://github.com/AlexZander-666/unique-matching-minors.git
+[submodule "projects/metric-balls-mutual-pairs"]
+	path = projects/metric-balls-mutual-pairs
+	url = https://github.com/AlexZander-666/metric-balls-mutual-pairs.git
+[submodule "projects/fixed-length-composition-gini"]
+	path = projects/fixed-length-composition-gini
+	url = https://github.com/AlexZander-666/fixed-length-composition-gini.git

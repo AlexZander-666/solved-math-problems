@@ -510,7 +510,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/boros-moll-interlacing/blob/e315ecfeac09f5e4d2767cc085d27474b214129d/paper/main.pdf",
           "paper_sha256": "8bda855e374e34be5a9e04f3d3d991caf67e09982df62b766627802f77210b3e",
           "commit": "e315ecfeac09f5e4d2767cc085d27474b214129d",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890543",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -785,7 +785,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/paper/p30.pdf",
           "paper_sha256": "cc3104e01decc41bdabbb9637f423b4998d873f50bc0a1aba28921d7fdd53c43",
           "commit": "d5ecae3c1bdb9de1196908a6b25906a419f5f20b",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890160",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -897,7 +897,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/paper/torus.pdf",
           "paper_sha256": "d6dca8a3b9508087d79c6c4304fbe236cef432686f94229ec09a05174580e229",
           "commit": "50c0104859ae4effc2f1becaa53f790b07110f54",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890172",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -960,7 +960,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/slow-coloring-2-trees/blob/991471686ec649658789c543f006fd6e6683eb36/paper/main.pdf",
           "paper_sha256": "3ba54e85aa8078cb207d2fe3bad84235102a9e1f9fc34724ef7bad7a2e63340a",
           "commit": "991471686ec649658789c543f006fd6e6683eb36",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890208",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1066,7 +1066,26 @@
       "scope_zh": "广义 Petersen 图 GP(n,3) 的完美三着色与标号计数",
       "repository": "https://github.com/AlexZander-666/gp3-perfect-three-colourings",
       "pinned_commit": "bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Perfect three-colourings of GP(n,3) — Periods and labelled counts",
+          "paper_pdf": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/blob/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3/paper/gp3.pdf",
+          "paper_sha256": "9d897861d9d47ce0c60e82f7546a45660e7cfd9c0427fb0501b1f62fcf06835c",
+          "commit": "bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:44:05Z",
+          "verification_url": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/blob/cb8a612d5bd16968e890ed10bbbd320b068489a1/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/blob/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3/paper/gp3.tex",
+          "paper_tex_sha256": "e87039502dee982167f3658d30d4a96243ff44f9812b0178dcb41bbd45396da8"
+        }
+      ],
       "snapshot": {
         "title": "Perfect three-colourings of GP(n,3) - Periods and labelled counts",
         "paper_pdf": "https://github.com/AlexZander-666/gp3-perfect-three-colourings/blob/bb0e8c72b303922dabc9af0ef4ce29b35a4a62e3/paper/gp3.pdf",
@@ -1327,7 +1346,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/paper/six.pdf",
           "paper_sha256": "0ffa5887065cff0fb26b9c07842a894d76256a42627f42ad1f5883cde6f744c5",
           "commit": "8e765d0596568a84eaf8892c43496231c6d7766c",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890203",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1384,7 +1403,26 @@
       "scope_zh": "给定边数的连通图最大线性排列与全部取等情形",
       "repository": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements",
       "pinned_commit": "749c5e9333722a8be1fd4c65060a3d6f10f0edca",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Maximum linear arrangements of connected graphs with a prescribed number of edges",
+          "paper_pdf": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/paper/main.pdf",
+          "paper_sha256": "96a4c18989fac9fd8614cf245b28c44bdf93e29ac36ddc05eeb399eb061fa2a8",
+          "commit": "749c5e9333722a8be1fd4c65060a3d6f10f0edca",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:23:28Z",
+          "verification_url": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/paper/main.tex",
+          "paper_tex_sha256": "8230ae9f1327f6179624e5655b5e8ea433f7083763ec1337765aae7b490cdba3"
+        }
+      ],
       "snapshot": {
         "title": "Maximum linear arrangements of connected graphs with a prescribed number of edges",
         "paper_pdf": "https://github.com/AlexZander-666/connected-maximum-linear-arrangements/blob/749c5e9333722a8be1fd4c65060a3d6f10f0edca/paper/main.pdf",
@@ -1502,7 +1540,26 @@
       "scope_zh": "极小四点双覆盖的三次缺口",
       "repository": "https://github.com/AlexZander-666/cubic-gap-double-covers",
       "pinned_commit": "93596a25c15bec4a36e790bf1d53bb85e357fae0",
-      "releases": [],
+      "releases": [
+        {
+          "title": "A cubic gap for minimal four-point double covers",
+          "paper_pdf": "https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/paper/cubic-gap.pdf",
+          "paper_sha256": "2e3eea3ce812e3fd83691b5fe1abd07a912e57ca44c6f7f5037bfe0b637e2e3f",
+          "commit": "93596a25c15bec4a36e790bf1d53bb85e357fae0",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/cubic-gap-double-covers/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:44:48Z",
+          "verification_url": "https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/paper/cubic-gap.tex",
+          "paper_tex_sha256": "77b6dcac93d7ffe03db0fab9098d0460c3482facbd70dfa66cbe5c5b1dd6bea8"
+        }
+      ],
       "snapshot": {
         "title": "A cubic gap for minimal four-point double covers",
         "paper_pdf": "https://github.com/AlexZander-666/cubic-gap-double-covers/blob/93596a25c15bec4a36e790bf1d53bb85e357fae0/paper/cubic-gap.pdf",
@@ -1522,7 +1579,26 @@
       "scope_zh": "当 n ≥ 10000 时，布尔格中秩至多三的极大反链的最小 LYM 权及全部取等族。",
       "repository": "https://github.com/AlexZander-666/rank-three-lym-minimum",
       "pinned_commit": "78f38112b5b7f914e9dcac3757262d7dce99c697",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Minimum LYM weight of maximal antichains of rank at most three",
+          "paper_pdf": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.pdf",
+          "paper_sha256": "4a29cedfb63e9ca2a3251bd785b7da4aeb98a9f955a48e0dbff9dce1b13d73a4",
+          "commit": "78f38112b5b7f914e9dcac3757262d7dce99c697",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/rank-three-lym-minimum/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:45:15Z",
+          "verification_url": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/8c26d2c7c7e6091b4ae589277b9348205438f4cb/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.tex",
+          "paper_tex_sha256": "4dc338994355faefe4685944de7911169566328d053231aa3f345f8fb781037d"
+        }
+      ],
       "snapshot": {
         "title": "Minimum LYM weight of maximal antichains of rank at most three",
         "paper_pdf": "https://github.com/AlexZander-666/rank-three-lym-minimum/blob/78f38112b5b7f914e9dcac3757262d7dce99c697/paper/main.pdf",
@@ -1548,7 +1624,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8/paper/main.pdf",
           "paper_sha256": "a2884ffbc0d37e823ff63af952fbb14357156575ec985fd69d0ed6a8686514e4",
           "commit": "1f3ca7776a1685f1f7e97906b8b08f29e4d05de8",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890187",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1587,7 +1663,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e/note.pdf",
           "paper_sha256": "3117564336962d1862f85f54d2135b5d6ac5509727a0f3ee19489654d5999b6d",
           "commit": "e5357cb3e42ada81e7398b31c0e51f69c6a1b81e",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25889980",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1626,7 +1702,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/cfc1e3f54a43a7adf261e5984bc6550d8b520435/paper/main.pdf",
           "paper_sha256": "67209441e55afd579d3e76b04fcebacfa27f9154f64607a6b94f355761604f87",
           "commit": "cfc1e3f54a43a7adf261e5984bc6550d8b520435",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890086",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1690,7 +1766,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/six-row-grid-snakes/blob/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf/paper/article.pdf",
           "paper_sha256": "b68fe4a0b408b1e88cbbe5fba5d2e71d3dad0df2a072126256dbfdcf8e90d9e3",
           "commit": "e6991a2893400c8df20f6ed475dcfd8a5a56ddcf",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890223",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1743,7 +1819,26 @@
       "scope_zh": "树中最大广义 5-独立集计数",
       "repository": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets",
       "pinned_commit": "4ac7c0eef4be0e64144d48324853a4dd24226cef",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Counting maximum generalized 5-independent sets in trees",
+          "paper_pdf": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/paper/tree5.pdf",
+          "paper_sha256": "308dedab39075347cd39dbfac62321577a48dbf90b82cd18d01afda6d3c208ec",
+          "commit": "4ac7c0eef4be0e64144d48324853a4dd24226cef",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T04:53:03Z",
+          "verification_url": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/paper/tree5.tex",
+          "paper_tex_sha256": "cbf4350b449f333f9fb17e7f8f76eb99791ff8ffca941b93f1629a279ff186ad"
+        }
+      ],
       "snapshot": {
         "title": "Counting maximum generalized 5-independent sets in trees",
         "paper_pdf": "https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/paper/tree5.pdf",
@@ -1772,7 +1867,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/paper/joint-traversals.pdf",
           "paper_sha256": "8958f1020d2ed95c72b943ebd97efffd227d1688d11df38abbc50d36eb7abf5a",
           "commit": "bbdc9bbdd4758fefef7b319638ea7acfe10ce42f",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890471",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1805,7 +1900,26 @@
       "scope_zh": "给定合法分解时距离遗传图的诱导路径族计数",
       "repository": "https://github.com/AlexZander-666/induced-path-family-counts",
       "pinned_commit": "2a96f42b1ea71cdecf0b5acfd632032a8504f7f0",
-      "releases": [],
+      "releases": [
+        {
+          "title": "Counting overlapping families of distinct induced paths in distance-hereditary graphs",
+          "paper_pdf": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/paper/main.pdf",
+          "paper_sha256": "181ee04393cfbc9d1438ef18e7c23546f0b369a86c8ac93757d42ae5e7293b95",
+          "commit": "2a96f42b1ea71cdecf0b5acfd632032a8504f7f0",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/induced-path-family-counts/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:22:59Z",
+          "verification_url": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/paper/main.tex",
+          "paper_tex_sha256": "159fdc55190a712634e3dda6496fec40cdde5b064e9d8206dc4fe58a1e983799"
+        }
+      ],
       "snapshot": {
         "title": "Counting overlapping families of distinct induced paths in distance-hereditary graphs",
         "paper_pdf": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/paper/main.pdf",
@@ -1878,7 +1992,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/paper/main.pdf",
           "paper_sha256": "19198ded6f56ddf11c7d9a383c0fa75bc8df2d6d062f886c6050e86f2c8349e0",
           "commit": "8ae0be6ecdd3e9170fa199c524b10022f6594a4c",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890463",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1903,7 +2017,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb/paper/paper.pdf",
           "paper_sha256": "f3a950131dbcf68b94e7acad28efa39c18bcd035d7a4eef9b45d2fa6e446e994",
           "commit": "28ebdfb77ab306fe799f6cc57b1b6209c6081bbb",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890245",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1930,7 +2044,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/square-triple-minimum/blob/e1dc8fb6f563ec042aef24754d7a63a7dad398e1/paper/minimum.pdf",
           "paper_sha256": "f83f4cb07adcd03a48de39d14d572a66a37ef00fc005930eee1942ed3c9d5f49",
           "commit": "e1dc8fb6f563ec042aef24754d7a63a7dad398e1",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890269",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1957,7 +2071,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/5bbbd57c1805b06da01928ea45fcda6024be00b4/paper/main.pdf",
           "paper_sha256": "af8eeca834d6ff7f2fa2488c4db2827d33741e1debd6fc091aea44cc8f222dfb",
           "commit": "5bbbd57c1805b06da01928ea45fcda6024be00b4",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890278",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -1984,7 +2098,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/mixed-class-staircase/blob/7803ed218db874f2a14a0b9832e9e56cc3ed8f94/paper/main.pdf",
           "paper_sha256": "b772062de95181b7391708efeafe076b4511712d4c607c8aadd98729b71ae4c0",
           "commit": "7803ed218db874f2a14a0b9832e9e56cc3ed8f94",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890367",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2011,7 +2125,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/uig-disconnection/blob/53132da18673e1ac9b35ec6e88547c88da8f92de/paper/main.pdf",
           "paper_sha256": "5592071ae855588a44f8d2928b63e451ef263dcac2d595c0d24269cb3d78e431",
           "commit": "53132da18673e1ac9b35ec6e88547c88da8f92de",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890401",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2038,7 +2152,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/5331006602249822eae18d366b9fb48f9ef117d0/paper/note.pdf",
           "paper_sha256": "a396614f45f85b8300d4eef7e2d7f8f1d487680ef94dda65df48eba395c449e2",
           "commit": "5331006602249822eae18d366b9fb48f9ef117d0",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890427",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2065,7 +2179,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/six-sphere-moment/blob/001ce080cff5c2dc84e266f59d91db6cb7bedcf1/paper/six.pdf",
           "paper_sha256": "db4c32cbaaf8d594865f2215a5df595df71fe7fa8626a17176aeaf36ed1c7c9a",
           "commit": "001ce080cff5c2dc84e266f59d91db6cb7bedcf1",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890438",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2092,7 +2206,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/torus-labelled-reachability/blob/286812156ff1d37dabcea22b759a8c9bd4c429c7/paper/torus.pdf",
           "paper_sha256": "2d8d9a69f6dac59efe2b0e061a44bf16e5005531a5ba44c188ae69e306f9c186",
           "commit": "286812156ff1d37dabcea22b759a8c9bd4c429c7",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890449",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2119,7 +2233,7 @@
           "paper_pdf": "https://github.com/AlexZander-666/signed-arch-local-limit/blob/59a26298771b35c4db6800e2483bb4c068b55acb/paper/meanders.pdf",
           "paper_sha256": "f64ecaad892933f2bf0aba23d7f4f6d332e235f8ee6def5f441c36b328fc25d2",
           "commit": "59a26298771b35c4db6800e2483bb4c068b55acb",
-          "zenodo": null,
+          "zenodo": "https://doi.org/10.5281/zenodo.25890495",
           "authors": [
             "Bowen Zuo",
             "Xiaojuan Luo"
@@ -2131,6 +2245,168 @@
           "published_at": "2027-01-02T03:00:30Z",
           "paper_tex": "https://github.com/AlexZander-666/signed-arch-local-limit/blob/59a26298771b35c4db6800e2483bb4c068b55acb/paper/meanders.tex",
           "paper_tex_sha256": "db1514c3776249278307611addf905e02b152187a65591d041d3eaafd3b79247"
+        }
+      ]
+    },
+    {
+      "project": "subdivided-corona-tree-extrema",
+      "topic": "图论",
+      "scope_zh": "给定阶与路径覆盖数的细分树 coronas 的最小认证支配集",
+      "repository": "https://github.com/AlexZander-666/subdivided-corona-tree-extrema",
+      "pinned_commit": "0c02ee12765887ca47bd7e03eabdaa4e586bf57d",
+      "releases": [
+        {
+          "title": "Minimum certified dominating sets in subdivided coronas of trees with prescribed order and path cover number",
+          "paper_pdf": "https://github.com/AlexZander-666/subdivided-corona-tree-extrema/blob/0c02ee12765887ca47bd7e03eabdaa4e586bf57d/paper/article.pdf",
+          "paper_sha256": "d25c520033d0203a51d680396671a8f5a2ab53fcdbee58dc494c641403b5c323",
+          "commit": "0c02ee12765887ca47bd7e03eabdaa4e586bf57d",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/subdivided-corona-tree-extrema/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T04:23:38Z",
+          "verification_url": "https://github.com/AlexZander-666/subdivided-corona-tree-extrema/blob/65a7e66219af85111cc6ee4765db215c24987109/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/subdivided-corona-tree-extrema/blob/0c02ee12765887ca47bd7e03eabdaa4e586bf57d/paper/article.tex",
+          "paper_tex_sha256": "4fba7c64a25f7808a131c7c63d089cc69e3ce0bb1ede88a0389efe4c702dbc45"
+        }
+      ]
+    },
+    {
+      "project": "trinajstic-critical-exponent",
+      "topic": "化学图论",
+      "scope_zh": "树上一般 Trinajstić 指标临界指数的显式界",
+      "repository": "https://github.com/AlexZander-666/trinajstic-critical-exponent",
+      "pinned_commit": "d7b3ea06e73ef97c8086b8419aac89cefa8c48d0",
+      "releases": [
+        {
+          "title": "An explicit bound for the critical exponent of the general Trinajstić index on trees",
+          "paper_pdf": "https://github.com/AlexZander-666/trinajstic-critical-exponent/blob/d7b3ea06e73ef97c8086b8419aac89cefa8c48d0/paper/paper.pdf",
+          "paper_sha256": "75f8bb8868712ad9587f053cde06eb3b6e412ac310bff268006f0b605e96c646",
+          "commit": "d7b3ea06e73ef97c8086b8419aac89cefa8c48d0",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.1.0",
+          "release_url": "https://github.com/AlexZander-666/trinajstic-critical-exponent/releases/tag/v1.1.0",
+          "published_at": "2027-01-02T04:36:43Z",
+          "verification_url": "https://github.com/AlexZander-666/trinajstic-critical-exponent/blob/d7b3ea06e73ef97c8086b8419aac89cefa8c48d0/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/trinajstic-critical-exponent/blob/d7b3ea06e73ef97c8086b8419aac89cefa8c48d0/paper/paper.tex",
+          "paper_tex_sha256": "3a715a55ed479fef73168385a0c82f082e28094a157afd32e4bfcbebe815a7bb"
+        }
+      ]
+    },
+    {
+      "project": "alternating-eulerian-strict-log-concavity",
+      "topic": "排列组合",
+      "scope_zh": "交错 Eulerian 行的最终严格 2-对数凹性",
+      "repository": "https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity",
+      "pinned_commit": "50a5a11f4720a2cb1b13a63c630f38cb52d19102",
+      "releases": [
+        {
+          "title": "Eventual strict 2-log-concavity of alternating Eulerian rows",
+          "paper_pdf": "https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity/blob/50a5a11f4720a2cb1b13a63c630f38cb52d19102/paper/paper.pdf",
+          "paper_sha256": "59bd10e6f5f7d625e7db72e97d012aa66a588bbec6b859ca70e9346548097884",
+          "commit": "50a5a11f4720a2cb1b13a63c630f38cb52d19102",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T04:41:35Z",
+          "verification_url": "https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity/blob/1446387ec110e0452a7929e1c68ee8542ff8c3f1/evidence/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/alternating-eulerian-strict-log-concavity/blob/50a5a11f4720a2cb1b13a63c630f38cb52d19102/paper/paper.tex",
+          "paper_tex_sha256": "317ef09ff4ec1dfbc2c83206b726dd07030879d28aeb2fc58ca98fabf8607bcf"
+        }
+      ]
+    },
+    {
+      "project": "unique-matching-minors",
+      "topic": "组合矩阵",
+      "scope_zh": "具有唯一完美匹配的二值矩阵的不同永久子式",
+      "repository": "https://github.com/AlexZander-666/unique-matching-minors",
+      "pinned_commit": "337ab0e08339b0ea658d361fdc9a190315bd508e",
+      "releases": [
+        {
+          "title": "Distinct permanental minors of binary matrices with a unique perfect matching",
+          "paper_pdf": "https://github.com/AlexZander-666/unique-matching-minors/blob/337ab0e08339b0ea658d361fdc9a190315bd508e/paper/main.pdf",
+          "paper_sha256": "bcf6b4ddffb00453dd4f3cc6edaf16f740ffd5b33fba297c61e4b4a93002ab46",
+          "commit": "337ab0e08339b0ea658d361fdc9a190315bd508e",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/unique-matching-minors/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T04:47:15Z",
+          "verification_url": "https://github.com/AlexZander-666/unique-matching-minors/blob/8fa0d8a418435dedddd0d3a1e42607f41e7d0520/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/unique-matching-minors/blob/337ab0e08339b0ea658d361fdc9a190315bd508e/paper/main.tex",
+          "paper_tex_sha256": "064d303cecf7cd13edcdb4dcf6c579bcdb7664cb9e19b380b4c118528cb1cb9d"
+        }
+      ]
+    },
+    {
+      "project": "metric-balls-mutual-pairs",
+      "topic": "度量几何",
+      "scope_zh": "具有指定最近邻对数的极少闭球",
+      "repository": "https://github.com/AlexZander-666/metric-balls-mutual-pairs",
+      "pinned_commit": "32d1c43f4b30c57c18dd446861856b4f6ac4d9cc",
+      "releases": [
+        {
+          "title": "Fewest closed balls with a prescribed number of mutual nearest-neighbour pairs",
+          "paper_pdf": "https://github.com/AlexZander-666/metric-balls-mutual-pairs/blob/32d1c43f4b30c57c18dd446861856b4f6ac4d9cc/paper/paper.pdf",
+          "paper_sha256": "948bfb01ef70b8f5d12d7bff40ac061d3838360ca7654df928c54a281394139f",
+          "commit": "32d1c43f4b30c57c18dd446861856b4f6ac4d9cc",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.2",
+          "release_url": "https://github.com/AlexZander-666/metric-balls-mutual-pairs/releases/tag/v1.0.2",
+          "published_at": "2027-01-02T04:55:30Z",
+          "verification_url": "https://github.com/AlexZander-666/metric-balls-mutual-pairs/blob/32d1c43f4b30c57c18dd446861856b4f6ac4d9cc/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/metric-balls-mutual-pairs/blob/32d1c43f4b30c57c18dd446861856b4f6ac4d9cc/paper/paper.tex",
+          "paper_tex_sha256": "56fdf75fd20b056f50545b7d7901dcced93016e494bcda35606158070f8c81f4"
+        }
+      ]
+    },
+    {
+      "project": "fixed-length-composition-gini",
+      "topic": "概率组合",
+      "scope_zh": "固定长度组合的 Gini 指数正态逼近",
+      "repository": "https://github.com/AlexZander-666/fixed-length-composition-gini",
+      "pinned_commit": "b868646e63d180b3d9f69732ffa3ad9119561c5b",
+      "releases": [
+        {
+          "title": "Normal approximation for the Gini index of a composition of fixed length",
+          "paper_pdf": "https://github.com/AlexZander-666/fixed-length-composition-gini/blob/b868646e63d180b3d9f69732ffa3ad9119561c5b/paper/gini.pdf",
+          "paper_sha256": "5c089f2b8c84df7872783af9b90ee946a3df5e77c55f5700a0e328f4b83d5b4b",
+          "commit": "b868646e63d180b3d9f69732ffa3ad9119561c5b",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/fixed-length-composition-gini/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T05:18:09Z",
+          "verification_url": "https://github.com/AlexZander-666/fixed-length-composition-gini/blob/b868646e63d180b3d9f69732ffa3ad9119561c5b/verification/run.json",
+          "paper_tex": "https://github.com/AlexZander-666/fixed-length-composition-gini/blob/b868646e63d180b3d9f69732ffa3ad9119561c5b/paper/gini.tex",
+          "paper_tex_sha256": "2c77d2fbf8a5d02ed88b4700644d262902972ec3a7f84e3380df026974abe388"
         }
       ]
     }

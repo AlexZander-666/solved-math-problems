@@ -190,3 +190,15 @@
 [submodule "projects/di-sk-joint-limit"]
 	path = projects/di-sk-joint-limit
 	url = https://github.com/AlexZander-666/di-sk-joint-limit.git
+[submodule "projects/induced-path-family-counts"]
+	path = projects/induced-path-family-counts
+	url = https://github.com/AlexZander-666/induced-path-family-counts.git
+[submodule "projects/unicyclic-contagious-sets"]
+	path = projects/unicyclic-contagious-sets
+	url = https://github.com/AlexZander-666/unicyclic-contagious-sets.git
+[submodule "projects/rectangular-packed-centers"]
+	path = projects/rectangular-packed-centers
+	url = https://github.com/AlexZander-666/rectangular-packed-centers.git
+[submodule "projects/bipartite-diameter-second-trees"]
+	path = projects/bipartite-diameter-second-trees
+	url = https://github.com/AlexZander-666/bipartite-diameter-second-trees.git

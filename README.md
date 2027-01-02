@@ -4,7 +4,7 @@
 
 引用论文时，请按各版本题名页列出全部作者。
 
-这里汇集 64 个数学项目，含 55 个 GitHub Release 和 20 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
+这里汇集 68 个数学项目，含 57 个 GitHub Release 和 22 个仅以仓库快照收录的项目。按主题查找论文和证明材料；同一论文的修订版沿用原项目。GitHub 与 Zenodo 的公开记录涵盖预印本、形式化证明和软件。期刊发表状态以期刊记录为准。
 
 **[浏览所有论文 PDF、版本 DOI 与固定源码](PUBLICATIONS.md)** · [按项目和版本下载论文原件](papers) · [机器可读目录](catalog.json) · [全部项目源码](projects)
 
@@ -158,6 +158,10 @@ Bowen Zuo、Xiaojuan Luo（通讯作者） · [论文](papers/boros-moll-interla
 | 随机图 | [稀疏随机二部图中的同色峰](https://github.com/AlexZander-666/sparse-bipartite-peaks) | [PDF](papers/sparse-bipartite-peaks/d5db36273026/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/sparse-bipartite-peaks/tree/d5db36273026e29f3ce2669031c262e1c3218a4d) |
 | 图的结构与计数 | [树中最大广义 5-独立集计数](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets) | [PDF](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/paper.pdf) · [TeX](papers/maximum-generalized-five-independent-sets/4ac7c0eef4be/tree5.tex) · [验证记录](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/blob/4ac7c0eef4be0e64144d48324853a4dd24226cef/verification/run.json) | [仓库快照](https://github.com/AlexZander-666/maximum-generalized-five-independent-sets/tree/4ac7c0eef4be0e64144d48324853a4dd24226cef) |
 | 排列统计 | [di-sk 树上八个初始段的联合极限](https://github.com/AlexZander-666/di-sk-joint-limit) | [PDF](papers/di-sk-joint-limit/bbdc9bbdd475/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) |
+| 图的结构与计数 | [给定合法分解时距离遗传图的诱导路径族计数](https://github.com/AlexZander-666/induced-path-family-counts) | [PDF](papers/induced-path-family-counts/2a96f42b1ea7/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/induced-path-family-counts/tree/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0) |
+| 图的结构与计数 | [单圈图中比例门槛激活的最小种子数极值](https://github.com/AlexZander-666/unicyclic-contagious-sets) | [PDF](papers/unicyclic-contagious-sets/dc9177255fed/paper.pdf) | [仓库快照](https://github.com/AlexZander-666/unicyclic-contagious-sets/tree/dc9177255feddd614eb571f79cda8b0f5201bba8) |
+| 极值组合 | [固定占用格数时矩形棋盘内满十字的最大数目](https://github.com/AlexZander-666/rectangular-packed-centers) | [PDF](papers/rectangular-packed-centers/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/rectangular-packed-centers/releases/tag/v1.0.0) |
+| 图的结构与计数 | [直径 d ≥ 4 且 n − d − 1 ≥ 64 的连通简单二部图的严格第二大生成树数](https://github.com/AlexZander-666/bipartite-diameter-second-trees) | [PDF](papers/bipartite-diameter-second-trees/v1.0.0/paper.pdf) | [v1.0.0](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/tag/v1.0.0) |
 
 ## 下载与引用
 

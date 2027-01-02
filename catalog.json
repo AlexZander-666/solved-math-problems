@@ -1608,6 +1608,98 @@
         ],
         "corresponding_author": "Xiaojuan Luo"
       }
+    },
+    {
+      "project": "induced-path-family-counts",
+      "topic": "图的结构与计数",
+      "scope_zh": "给定合法分解时距离遗传图的诱导路径族计数",
+      "repository": "https://github.com/AlexZander-666/induced-path-family-counts",
+      "pinned_commit": "2a96f42b1ea71cdecf0b5acfd632032a8504f7f0",
+      "releases": [],
+      "snapshot": {
+        "title": "Counting overlapping families of distinct induced paths in distance-hereditary graphs",
+        "paper_pdf": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/paper/main.pdf",
+        "paper_sha256": "181ee04393cfbc9d1438ef18e7c23546f0b369a86c8ac93757d42ae5e7293b95",
+        "commit": "2a96f42b1ea71cdecf0b5acfd632032a8504f7f0",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo",
+        "verification_url": "https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/evidence/run.json"
+      }
+    },
+    {
+      "project": "unicyclic-contagious-sets",
+      "topic": "图的结构与计数",
+      "scope_zh": "单圈图中比例门槛激活的最小种子数极值",
+      "repository": "https://github.com/AlexZander-666/unicyclic-contagious-sets",
+      "pinned_commit": "dc9177255feddd614eb571f79cda8b0f5201bba8",
+      "releases": [],
+      "snapshot": {
+        "title": "Extremal contagious sets in unicyclic graphs with degree-proportional thresholds",
+        "paper_pdf": "https://github.com/AlexZander-666/unicyclic-contagious-sets/blob/dc9177255feddd614eb571f79cda8b0f5201bba8/paper/main.pdf",
+        "paper_sha256": "866984137b577f2834e358127290d25ae5d73ac587d602f1b637d96508d8144b",
+        "commit": "dc9177255feddd614eb571f79cda8b0f5201bba8",
+        "zenodo": null,
+        "authors": [
+          "Bowen Zuo",
+          "Xiaojuan Luo"
+        ],
+        "corresponding_author": "Xiaojuan Luo",
+        "verification_url": "https://github.com/AlexZander-666/unicyclic-contagious-sets/blob/dc9177255feddd614eb571f79cda8b0f5201bba8/evidence/run.json"
+      }
+    },
+    {
+      "project": "rectangular-packed-centers",
+      "topic": "极值组合",
+      "scope_zh": "固定占用格数时矩形棋盘内满十字的最大数目",
+      "repository": "https://github.com/AlexZander-666/rectangular-packed-centers",
+      "pinned_commit": "da313bf5190adcda3bc322e13413be5d4c0e7868",
+      "releases": [
+        {
+          "title": "Maximizing packed cells in a rectangle at fixed occupancy",
+          "paper_pdf": "https://github.com/AlexZander-666/rectangular-packed-centers/blob/da313bf5190adcda3bc322e13413be5d4c0e7868/paper/crosses.pdf",
+          "paper_sha256": "82f14fe11f116ea2ab8f3ab25bd0bdfb3b510873e8778722c2ab350fec7bd646",
+          "commit": "da313bf5190adcda3bc322e13413be5d4c0e7868",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "verification_url": "https://github.com/AlexZander-666/rectangular-packed-centers/blob/da313bf5190adcda3bc322e13413be5d4c0e7868/verification/run.json",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/rectangular-packed-centers/releases/tag/v1.0.0",
+          "published_at": "2026-12-30T07:15:04Z"
+        }
+      ]
+    },
+    {
+      "project": "bipartite-diameter-second-trees",
+      "topic": "图的结构与计数",
+      "scope_zh": "直径 d ≥ 4 且 n − d − 1 ≥ 64 的连通简单二部图的严格第二大生成树数",
+      "repository": "https://github.com/AlexZander-666/bipartite-diameter-second-trees",
+      "pinned_commit": "8ae0be6ecdd3e9170fa199c524b10022f6594a4c",
+      "releases": [
+        {
+          "title": "The second largest spanning tree count for bipartite graphs of given order and diameter",
+          "paper_pdf": "https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/paper/main.pdf",
+          "paper_sha256": "19198ded6f56ddf11c7d9a383c0fa75bc8df2d6d062f886c6050e86f2c8349e0",
+          "commit": "8ae0be6ecdd3e9170fa199c524b10022f6594a4c",
+          "zenodo": null,
+          "authors": [
+            "Bowen Zuo",
+            "Xiaojuan Luo"
+          ],
+          "corresponding_author": "Xiaojuan Luo",
+          "verification_url": "https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/verification/run.json",
+          "tag": "v1.0.0",
+          "release_url": "https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/tag/v1.0.0",
+          "published_at": "2027-01-02T02:22:50Z"
+        }
+      ]
     }
   ]
 }

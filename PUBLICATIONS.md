@@ -740,3 +740,43 @@ Lean 声明见 [`Tree298.witness`](https://github.com/AlexZander-666/maximum-gen
 | — | [仓库快照](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) · A joint limit for eight initial runs on di-sk trees | [PDF](papers/di-sk-joint-limit/bbdc9bbdd475/paper.pdf) | [bbdc9bbdd](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) | — |
 
 Lean 声明见 [`P306.joint_limit`](https://github.com/AlexZander-666/di-sk-joint-limit/blob/aa210d5fc5874031200945307cf9c7df7a8a56ff/Lean/Theorem.lean)。另见[验证记录](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/verification/run.json)。 作者许可本目录收录论文。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/README.md)。
+
+### 给定合法分解时距离遗传图的诱导路径族计数
+
+[induced-path-family-counts](https://github.com/AlexZander-666/induced-path-family-counts)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/induced-path-family-counts/tree/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0) · Counting overlapping families of distinct induced paths in distance-hereditary graphs | [PDF](papers/induced-path-family-counts/2a96f42b1ea7/paper.pdf) | [2a96f42b1](https://github.com/AlexZander-666/induced-path-family-counts/tree/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0) | — |
+
+Lean 声明见 [`Path103.original`](https://github.com/AlexZander-666/induced-path-family-counts/blob/58acf847233fdcd123f916100bc672793927f417/lean/Result.lean)。另见[验证记录](https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/evidence/run.json)与[署名及许可](https://github.com/AlexZander-666/induced-path-family-counts/blob/2a96f42b1ea71cdecf0b5acfd632032a8504f7f0/README.md)。
+
+### 单圈图中比例门槛激活的最小种子数极值
+
+[unicyclic-contagious-sets](https://github.com/AlexZander-666/unicyclic-contagious-sets)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| — | [仓库快照](https://github.com/AlexZander-666/unicyclic-contagious-sets/tree/dc9177255feddd614eb571f79cda8b0f5201bba8) · Extremal contagious sets in unicyclic graphs with degree-proportional thresholds | [PDF](papers/unicyclic-contagious-sets/dc9177255fed/paper.pdf) | [dc9177255](https://github.com/AlexZander-666/unicyclic-contagious-sets/tree/dc9177255feddd614eb571f79cda8b0f5201bba8) | — |
+
+Lean 声明见 [`P268.extremal`](https://github.com/AlexZander-666/unicyclic-contagious-sets/blob/bddecadd0b7b8b502a78a12913af35a53eec0255/lean/Extremal.lean)。另见[验证记录](https://github.com/AlexZander-666/unicyclic-contagious-sets/blob/dc9177255feddd614eb571f79cda8b0f5201bba8/evidence/run.json)与[署名及许可](https://github.com/AlexZander-666/unicyclic-contagious-sets/blob/dc9177255feddd614eb571f79cda8b0f5201bba8/README.md)。
+
+### 固定占用格数时矩形棋盘内满十字的最大数目
+
+[rectangular-packed-centers](https://github.com/AlexZander-666/rectangular-packed-centers)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2026-12-30 | [v1.0.0](https://github.com/AlexZander-666/rectangular-packed-centers/releases/tag/v1.0.0) · Maximizing packed cells in a rectangle at fixed occupancy | [PDF](papers/rectangular-packed-centers/v1.0.0/paper.pdf) | [da313bf51](https://github.com/AlexZander-666/rectangular-packed-centers/tree/da313bf5190adcda3bc322e13413be5d4c0e7868) | — |
+
+Lean 声明见 [`Cross282.main_result`](https://github.com/AlexZander-666/rectangular-packed-centers/blob/ea92abbe65745c149c794edddedf95255bfe7e69/lean/Contracts.lean) 和 [`Cross282.capacity_exact`](https://github.com/AlexZander-666/rectangular-packed-centers/blob/ea92abbe65745c149c794edddedf95255bfe7e69/lean/Contracts.lean)。另见[验证记录](https://github.com/AlexZander-666/rectangular-packed-centers/blob/da313bf5190adcda3bc322e13413be5d4c0e7868/verification/run.json)与[署名及许可](https://github.com/AlexZander-666/rectangular-packed-centers/blob/da313bf5190adcda3bc322e13413be5d4c0e7868/README.md)。 该发行没有单独上传的附件，论文取自固定提交。
+
+### 直径 d ≥ 4 且 n − d − 1 ≥ 64 的连通简单二部图的严格第二大生成树数
+
+[bipartite-diameter-second-trees](https://github.com/AlexZander-666/bipartite-diameter-second-trees)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/tag/v1.0.0) · The second largest spanning tree count for bipartite graphs of given order and diameter | [PDF](papers/bipartite-diameter-second-trees/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/download/v1.0.0/main.pdf) · [发行包](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/download/v1.0.0/edition.zip) | [8ae0be6ec](https://github.com/AlexZander-666/bipartite-diameter-second-trees/tree/8ae0be6ecdd3e9170fa199c524b10022f6594a4c) | — |
+
+Lean 声明见 [`P285.strictSecond`](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/cf5728ba60333a563491835cb9064f7f12f39ca8/lean/StrictSecond.lean)。另见[验证记录](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/verification/run.json)与[署名及许可](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/README.md)。

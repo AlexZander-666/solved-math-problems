@@ -162,13 +162,16 @@
 
 ## Boros–Moll 多项式第一 Turán 变换的相邻次数严格交错
 
-[boros-moll-interlacing](https://github.com/AlexZander-666/boros-moll-interlacing) · Bowen Zuo、Xiaojuan Luo（通讯作者） · [贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md)
+[boros-moll-interlacing](https://github.com/AlexZander-666/boros-moll-interlacing) · Bowen Zuo、Xiaojuan Luo（通讯作者） · [v1.0.0 贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/f13e3b57912d2a4993739f3089658b2e15b122a1/docs/AI-DISCLOSURE.md)
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.1](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.1) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [PDF](papers/boros-moll-interlacing/v1.0.1/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/boros-moll-interlacing/releases/download/v1.0.1/Boros-Moll-interlacing.pdf) · [LaTeX 包](https://github.com/AlexZander-666/boros-moll-interlacing/releases/download/v1.0.1/Boros-Moll-LaTeX.zip) · [发行包](https://github.com/AlexZander-666/boros-moll-interlacing/releases/download/v1.0.1/Boros-Moll-v1.0.1.zip) · [校验清单](https://github.com/AlexZander-666/boros-moll-interlacing/releases/download/v1.0.1/SHA256SUMS) | [e315ecfea](https://github.com/AlexZander-666/boros-moll-interlacing/tree/e315ecfeac09f5e4d2767cc085d27474b214129d) · [TeX](https://github.com/AlexZander-666/boros-moll-interlacing/blob/e315ecfeac09f5e4d2767cc085d27474b214129d/paper/main.tex) | — |
 | 2026-12-19 | [v1.0.0](https://github.com/AlexZander-666/boros-moll-interlacing/releases/tag/v1.0.0) · Strict Interlacing of Consecutive First Turán Transforms of the Boros–Moll Polynomials | [仓库内 PDF](papers/boros-moll-interlacing/v1.0.0/Boros-Moll-interlacing.pdf) | [f13e3b57912d](https://github.com/AlexZander-666/boros-moll-interlacing/tree/f13e3b57912d2a4993739f3089658b2e15b122a1) | [10.5281/zenodo.25418251](https://doi.org/10.5281/zenodo.25418251) |
 
-[Lean 定理 BorosMoll.adjacent_strict](https://github.com/AlexZander-666/boros-moll-interlacing/blob/314bf7b6ee42d8a83c16498866d7ac573d0a31a5/verification/S/Final.lean) · [验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/6af7b5778aef148dcb5a307038499f404c4418ef/evidence/run.json)
+v1.0.1 的Lean 声明见 [`BorosMoll.adjacent_strict`](https://github.com/AlexZander-666/boros-moll-interlacing/blob/be833306c58f6f57b70ac05a7627e68a75f46e70/verification/S/Final.lean)。另见[验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/1a50f367257d6c9f4525b2e1bf852a9d7f000b8f/evidence/revision-20261229/run.json)。[贡献与 AI 披露](https://github.com/AlexZander-666/boros-moll-interlacing/blob/e315ecfeac09f5e4d2767cc085d27474b214129d/docs/AI-DISCLOSURE.md) · [权利声明](https://github.com/AlexZander-666/boros-moll-interlacing/blob/e315ecfeac09f5e4d2767cc085d27474b214129d/LICENSE)
+
+v1.0.0 的 [Lean 定理 BorosMoll.adjacent_strict](https://github.com/AlexZander-666/boros-moll-interlacing/blob/314bf7b6ee42d8a83c16498866d7ac573d0a31a5/verification/S/Final.lean) · [验证记录](https://github.com/AlexZander-666/boros-moll-interlacing/blob/6af7b5778aef148dcb5a307038499f404c4418ef/evidence/run.json)
 
 ## 棱柱切片的 Ehrhart 分子与单位拆分
 
@@ -302,7 +305,10 @@ Bowen Zuo、Xiaojuan Luo（通讯作者）。由 Bowen Zuo 提供思路、决策
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/invariant-spanning-tree-correction/releases/tag/v1.0.0) · A positive logarithmic correction for the maximum number of invariant spanning trees | [PDF](papers/invariant-spanning-tree-correction/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/invariant-spanning-tree-correction/releases/download/v1.0.0/p30.pdf) · [发行包](https://github.com/AlexZander-666/invariant-spanning-tree-correction/releases/download/v1.0.0/release.zip) | [d5ecae3c1](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) · [TeX](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/paper/p30.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) · A positive logarithmic correction for the maximum number of invariant spanning trees | [PDF](papers/invariant-spanning-tree-correction/d5ecae3c1bdb/paper.pdf) | [d5ecae3c1](https://github.com/AlexZander-666/invariant-spanning-tree-correction/tree/d5ecae3c1bdb9de1196908a6b25906a419f5f20b) | — |
+
+[论文由作者另行分发，原创代码采用 Apache-2.0 许可](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/README.md)。
 
 Lean 声明见 [`P30.logarithmic_correction`](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/72901942e6c4b5c93057416e22ecdcea233a40cf/lean/InvariantTrees.lean)、[`P30.explicit_bound`](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/72901942e6c4b5c93057416e22ecdcea233a40cf/lean/InvariantTrees.lean)。另见[验证记录](https://github.com/AlexZander-666/invariant-spanning-tree-correction/blob/d5ecae3c1bdb9de1196908a6b25906a419f5f20b/verification/run.json)。
 
@@ -342,7 +348,10 @@ Lean 声明见 [`Publication.classification`](https://github.com/AlexZander-666/
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/releases/tag/v1.0.0) · Toroidal grids are not pairwise compatibility graphs of unweighted caterpillars | [PDF](papers/toroidal-grids-cat-pcg/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/releases/download/v1.0.0/torus.pdf) · [发行包](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/releases/download/v1.0.0/Torus51.zip) | [50c010485](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) · [TeX](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/paper/torus.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) · Toroidal grids are not pairwise compatibility graphs of unweighted caterpillars | [PDF](papers/toroidal-grids-cat-pcg/50c0104859ae/paper.pdf) | [50c010485](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/tree/50c0104859ae4effc2f1becaa53f790b07110f54) | — |
+
+[论文版权归作者所有，代码采用 Apache-2.0 许可](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/README.md)。
 
 Lean 声明见 [`Torus51.cat_iff_difference`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Build.lean)、[`Torus51.classification`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Main.lean)、[`Torus51.original`](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/17c3e15c6ae69a70632908088d13a9682a18025b/lean/P51Main.lean)。另见[验证记录](https://github.com/AlexZander-666/toroidal-grids-cat-pcg/blob/50c0104859ae4effc2f1becaa53f790b07110f54/verification/run.json)。
 
@@ -362,7 +371,10 @@ Lean 声明见 [`Tail41.all_orders`](https://github.com/AlexZander-666/perfect-m
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/slow-coloring-2-trees/releases/tag/v1.0.0) · Minimum slow-coloring cost of 2-trees at nontriangular offsets | [PDF](papers/slow-coloring-2-trees/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/slow-coloring-2-trees/releases/download/v1.0.0/edition.zip) | [991471686](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) · [TeX](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/991471686ec649658789c543f006fd6e6683eb36/paper/main.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) · Minimum slow-coloring cost of 2-trees at nontriangular offsets | [PDF](papers/slow-coloring-2-trees/991471686ec6/paper.pdf) | [991471686](https://github.com/AlexZander-666/slow-coloring-2-trees/tree/991471686ec649658789c543f006fd6e6683eb36) | — |
+
+[论文采用 CC BY 4.0，原创代码采用 MIT 许可](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/991471686ec649658789c543f006fd6e6683eb36/LICENSE)。
 
 Lean 声明见 [`Slow39.star_baseline`](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/ee6f1170bda27021dac0345a5a90e114241019c4/formal/Slow39/Join.lean)、[`Slow39.ireland_second`](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/ee6f1170bda27021dac0345a5a90e114241019c4/formal/Slow39/Finish.lean)。另见[验证记录](https://github.com/AlexZander-666/slow-coloring-2-trees/blob/3f8c7c52ca48cb15729b1a347cc57c5dcfe72f95/evidence/run.json)。
 
@@ -472,7 +484,7 @@ Lean 声明见 [`P66.solution`](https://github.com/AlexZander-666/cycle-two-toke
 
 ## 停车函数、整数分拆与图论
 
-本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。六个项目已有 GitHub Release，另六个项目仅收录仓库快照。停车函数、折叠高度和有向圈幂三项同时保留快照。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
+本节论文的作者均为 Bowen Zuo 和 Xiaojuan Luo（通讯作者），单位为 East China University of Science and Technology。由 Bowen Zuo 提供思路、决策和方法，AI 负责撰写代码等工作。七个项目已有 GitHub Release，另五个项目仅收录仓库快照。停车函数、六点度单调路径、折叠高度和有向圈幂四项同时保留快照。各项目原创代码采用 Apache-2.0，论文许可逐项列明。
 
 ### 指定幸运车集合的停车结果下降分布
 
@@ -545,6 +557,7 @@ Lean 声明见 [`Parking53.classification`](https://github.com/AlexZander-666/fo
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/releases/tag/v1.0.0) · Six-vertex degree-monotone path saturation in two residue classes | [PDF](papers/six-vertex-degree-monotone-saturation/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/releases/download/v1.0.0/six.pdf) · [发行包](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/releases/download/v1.0.0/V.zip) | [8e765d059](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) · [TeX](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/paper/six.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) · Six-vertex degree-monotone path saturation in two residue classes | [仓库内 PDF](papers/six-vertex-degree-monotone-saturation/8e765d059656/six.pdf) · [原文](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/blob/8e765d0596568a84eaf8892c43496231c6d7766c/paper/six.pdf) | [8e765d059](https://github.com/AlexZander-666/six-vertex-degree-monotone-saturation/tree/8e765d0596568a84eaf8892c43496231c6d7766c) | — |
 
 在有限简单图中，禁止沿六个不同顶点的路径出现非递减的全图度数，并要求每加一条缺边后都出现这样的路径。加边后重算端点度数，见证路径可以避开新边。最少边数为 h(12m + 4, 6) = 15m + 6（m ≥ 1）和 h(12m + 8, 6) = 15m + 12（m ≥ 0）。He 已给出各阶的有界表达式及大阶的十二步递推。本版给出这两个余类的显式值，尤其排除第二族中 4e − 5n = 4 的情形。
@@ -657,6 +670,7 @@ Lean 声明 [`RankThree95.exact95`](https://github.com/AlexZander-666/rank-three
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/releases/tag/v1.0.0) · Sharp order thresholds for connected sets in unicyclic graphs of large diameter | [PDF](papers/unicyclic-diameter-connected-sets/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/releases/download/v1.0.0/unicyclic-v1.0.0.zip) | [1f3ca7776](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/tree/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8) · [TeX](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/blob/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8/paper/main.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/tree/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8) · Sharp order thresholds for connected sets in unicyclic graphs of large diameter | [PDF](papers/unicyclic-diameter-connected-sets/1f3ca7776a16/paper.pdf) | [1f3ca7776](https://github.com/AlexZander-666/unicyclic-diameter-connected-sets/tree/1f3ca7776a1685f1f7e97906b8b08f29e4d05de8) | — |
 
 取直径 d ≥ 25、阶数 n ≥ d + 2 的连通简单单圈图，记 m = n − d。文中给出非空连通诱导顶点集数的最大值及全部取等图，单点集计入总数。新增比较覆盖 m ≥ 3，奇直径且 m = 5 时有两个非同构的极值图。边界 m = 2 见 [Dossou-Olory、Alghafri 与 Atindehou 的定理 7](https://arxiv.org/abs/2612.35778v1)。
@@ -669,6 +683,7 @@ Lean 声明 [`RankThree95.exact95`](https://github.com/AlexZander-666/rank-three
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/releases/tag/v1.0.0) · A counterexample to the Perimeter Winternitz Conjecture | [PDF](papers/perimeter-winternitz-counterexample/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/releases/download/v1.0.0/note.pdf) · [发行包](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/releases/download/v1.0.0/perimeter-v1.0.0.zip) · [校验清单](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/releases/download/v1.0.0/SHA256SUMS) | [e5357cb3e](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/tree/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e) · [TeX](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/blob/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e/note.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/tree/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e) · A counterexample to the Perimeter Winternitz Conjecture | [PDF](papers/perimeter-winternitz-counterexample/e5357cb3e42a/paper.pdf) | [e5357cb3e](https://github.com/AlexZander-666/perimeter-winternitz-counterexample/tree/e5357cb3e42ada81e7398b31c0e51f69c6a1b81e) | — |
 
 文中给出一条过三角形面积重心的中线，截得的原周长比例小于 3/10。Lean 仅覆盖论文第 1 节，第 2、3 节为纸面论证。
@@ -681,6 +696,7 @@ Lean 声明见 [`Winternitz.counterexample`](https://github.com/AlexZander-666/p
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/harmonic-power-mean-ratio/releases/tag/v1.0.0) · Sharp bounds for a ratio of power mean differences with harmonic reference | [PDF](papers/harmonic-power-mean-ratio/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/harmonic-power-mean-ratio/releases/download/v1.0.0/harmonic-power-mean-ratio-v1.0.0.zip) · [发行版 PDF](https://github.com/AlexZander-666/harmonic-power-mean-ratio/releases/download/v1.0.0/main.pdf) · [校验清单](https://github.com/AlexZander-666/harmonic-power-mean-ratio/releases/download/v1.0.0/SHA256SUMS) | [cfc1e3f54](https://github.com/AlexZander-666/harmonic-power-mean-ratio/tree/cfc1e3f54a43a7adf261e5984bc6550d8b520435) · [TeX](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/cfc1e3f54a43a7adf261e5984bc6550d8b520435/paper/main.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/harmonic-power-mean-ratio/tree/cfc1e3f54a43a7adf261e5984bc6550d8b520435) · Sharp bounds for a ratio of power mean differences with harmonic reference | [PDF](papers/harmonic-power-mean-ratio/cfc1e3f54a43/paper.pdf) | [cfc1e3f54](https://github.com/AlexZander-666/harmonic-power-mean-ratio/tree/cfc1e3f54a43a7adf261e5984bc6550d8b520435) | — |
 
 Lean 声明见 [`Ratio132.sharp_all`](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/c6fd4bcf1da85bf49306c479e67ee1e037d731fe/lean/Sharp132.lean)。另见[验证记录](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/62372a6bdd169d171f542417c6e267bb79d27b66/evidence/run.json)。 论文由作者保留权利。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/harmonic-power-mean-ratio/blob/cfc1e3f54a43a7adf261e5984bc6550d8b520435/README.md)。
@@ -703,6 +719,7 @@ Lean 声明见 [`Ratio132.sharp_all`](https://github.com/AlexZander-666/harmonic
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/six-row-grid-snakes/releases/tag/v1.0.0) · Counting longest induced paths by turns in six-row grids | [PDF](papers/six-row-grid-snakes/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/six-row-grid-snakes/releases/download/v1.0.0/six-row-grid-snakes-v1.0.0.zip) | [e6991a289](https://github.com/AlexZander-666/six-row-grid-snakes/tree/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf) · [TeX](https://github.com/AlexZander-666/six-row-grid-snakes/blob/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf/paper/article.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/six-row-grid-snakes/tree/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf) · Counting longest induced paths by turns in six-row grids | [PDF](papers/six-row-grid-snakes/e6991a289340/paper.pdf) | [e6991a289](https://github.com/AlexZander-666/six-row-grid-snakes/tree/e6991a2893400c8df20f6ed475dcfd8a5a56ddcf) | — |
 
 在六行网格中按宽度和转弯数统计最长诱导路径。面积上界沿用前作。
@@ -737,6 +754,7 @@ Lean 声明见 [`Tree298.witness`](https://github.com/AlexZander-666/maximum-gen
 
 | 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/di-sk-joint-limit/releases/tag/v1.0.0) · A joint limit for eight initial runs on di-sk trees | [PDF](papers/di-sk-joint-limit/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/di-sk-joint-limit/releases/download/v1.0.0/di-sk-joint-limit-1.0.0.zip) · [发行版 PDF](https://github.com/AlexZander-666/di-sk-joint-limit/releases/download/v1.0.0/joint-traversals.pdf) | [bbdc9bbdd](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) · [TeX](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/paper/joint-traversals.tex) | — |
 | — | [仓库快照](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) · A joint limit for eight initial runs on di-sk trees | [PDF](papers/di-sk-joint-limit/bbdc9bbdd475/paper.pdf) | [bbdc9bbdd](https://github.com/AlexZander-666/di-sk-joint-limit/tree/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f) | — |
 
 Lean 声明见 [`P306.joint_limit`](https://github.com/AlexZander-666/di-sk-joint-limit/blob/aa210d5fc5874031200945307cf9c7df7a8a56ff/Lean/Theorem.lean)。另见[验证记录](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/verification/run.json)。 作者许可本目录收录论文。原创代码采用 Apache-2.0 许可。 [该版署名与许可](https://github.com/AlexZander-666/di-sk-joint-limit/blob/bbdc9bbdd4758fefef7b319638ea7acfe10ce42f/README.md)。
@@ -780,3 +798,93 @@ Lean 声明见 [`Cross282.main_result`](https://github.com/AlexZander-666/rectan
 | 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/tag/v1.0.0) · The second largest spanning tree count for bipartite graphs of given order and diameter | [PDF](papers/bipartite-diameter-second-trees/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/download/v1.0.0/main.pdf) · [发行包](https://github.com/AlexZander-666/bipartite-diameter-second-trees/releases/download/v1.0.0/edition.zip) | [8ae0be6ec](https://github.com/AlexZander-666/bipartite-diameter-second-trees/tree/8ae0be6ecdd3e9170fa199c524b10022f6594a4c) | — |
 
 Lean 声明见 [`P285.strictSecond`](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/cf5728ba60333a563491835cb9064f7f12f39ca8/lean/StrictSecond.lean)。另见[验证记录](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/verification/run.json)与[署名及许可](https://github.com/AlexZander-666/bipartite-diameter-second-trees/blob/8ae0be6ecdd3e9170fa199c524b10022f6594a4c/README.md)。
+
+### 固定高度和强迫数超额的矩形网格完美匹配计数
+
+[rectangle-grid-forcing-layers](https://github.com/AlexZander-666/rectangle-grid-forcing-layers)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/releases/tag/v1.0.0) · Counting grid matchings at a fixed excess over the minimum forcing number | [PDF](papers/rectangle-grid-forcing-layers/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/releases/download/v1.0.0/distribution.zip) · [发行版 PDF](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/releases/download/v1.0.0/paper.pdf) | [28ebdfb77](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/tree/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb) · [TeX](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb/paper/paper.tex) | — |
+
+Lean 声明见 [`Grid105.rectangle_forcing_layers`](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/76ba4376c4490a2e93c563723681a9d06ffc7719/lean/Theorem.lean)。另见[验证记录](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb/verification/run.json)。论文版权归作者所有。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/rectangle-grid-forcing-layers/blob/28ebdfb77ab306fe799f6cc57b1b6209c6081bbb/README.md)。
+
+### 单位线段、边长 1/2 的正三角形与边长 1/3 的正方形的最小凸包面积
+
+[square-triple-minimum](https://github.com/AlexZander-666/square-triple-minimum)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/square-triple-minimum/releases/tag/v1.0.0) · The minimum convex hull of a unit segment, an equilateral triangle and a square | [PDF](papers/square-triple-minimum/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/square-triple-minimum/releases/download/v1.0.0/minimum.pdf) · [发行包](https://github.com/AlexZander-666/square-triple-minimum/releases/download/v1.0.0/square-triple-minimum-v1.0.0.zip) | [e1dc8fb6f](https://github.com/AlexZander-666/square-triple-minimum/tree/e1dc8fb6f563ec042aef24754d7a63a7dad398e1) · [TeX](https://github.com/AlexZander-666/square-triple-minimum/blob/e1dc8fb6f563ec042aef24754d7a63a7dad398e1/paper/minimum.tex) | — |
+
+Lean 声明见 [`SquareTriple.answer`](https://github.com/AlexZander-666/square-triple-minimum/blob/644fe562935bb0175c1f0bff2f29ffff146de67e/lean/SquareTriple123.lean)。另见[验证记录](https://github.com/AlexZander-666/square-triple-minimum/blob/bfcc3325bfca629435f6204daecdbd8a619d0a82/evidence/run.json)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/square-triple-minimum/blob/e1dc8fb6f563ec042aef24754d7a63a7dad398e1/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/square-triple-minimum/blob/e1dc8fb6f563ec042aef24754d7a63a7dad398e1/README.md)。
+
+### Ding 九状态词的阿贝尔复杂度是 2-正则序列
+
+[ding-nine-state-abelian-complexity](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/releases/tag/v1.0.0) · The abelian complexity of Ding’s nine-state word is 2-regular | [PDF](papers/ding-nine-state-abelian-complexity/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/releases/download/v1.0.0/ding-nine-state-v1.0.0.zip) · [发行版 PDF](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/releases/download/v1.0.0/main.pdf) | [5bbbd57c1](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/tree/5bbbd57c1805b06da01928ea45fcda6024be00b4) · [TeX](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/5bbbd57c1805b06da01928ea45fcda6024be00b4/paper/main.tex) | — |
+
+Lean 声明见 [`Ding.answer`](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/692147a979aebaae425447eb3509160a7a3e389e/lean/Ding151.lean)。另见[验证记录](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/8793a3a71933823f8895a6c00ea551c213f9c624/verification/run.json)。论文版权归作者所有。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/5bbbd57c1805b06da01928ea45fcda6024be00b4/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/ding-nine-state-abelian-complexity/blob/5bbbd57c1805b06da01928ea45fcda6024be00b4/README.md)。
+
+### 避免 321 的排列在等长递增分解中的混合类数
+
+[mixed-class-staircase](https://github.com/AlexZander-666/mixed-class-staircase)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/mixed-class-staircase/releases/tag/v1.0.0) · Forcing mixed classes in equitable increasing decompositions | [PDF](papers/mixed-class-staircase/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/mixed-class-staircase/releases/download/v1.0.0/main.pdf) · [发行包](https://github.com/AlexZander-666/mixed-class-staircase/releases/download/v1.0.0/mixed-class-staircase-v1.0.0.zip) | [7803ed218](https://github.com/AlexZander-666/mixed-class-staircase/tree/7803ed218db874f2a14a0b9832e9e56cc3ed8f94) · [TeX](https://github.com/AlexZander-666/mixed-class-staircase/blob/7803ed218db874f2a14a0b9832e9e56cc3ed8f94/paper/main.tex) | — |
+
+Lean 声明见 [`Stair.construction`](https://github.com/AlexZander-666/mixed-class-staircase/blob/18f86ecb28f032cb93c10e9635b75245658e74cd/lean/Claims.lean)、[`Stair.exponential`](https://github.com/AlexZander-666/mixed-class-staircase/blob/18f86ecb28f032cb93c10e9635b75245658e74cd/lean/Claims.lean)、[`Stair.question`](https://github.com/AlexZander-666/mixed-class-staircase/blob/18f86ecb28f032cb93c10e9635b75245658e74cd/lean/Claims.lean)、[`Stair.threshold`](https://github.com/AlexZander-666/mixed-class-staircase/blob/18f86ecb28f032cb93c10e9635b75245658e74cd/lean/Claims.lean)。另见[验证记录](https://github.com/AlexZander-666/mixed-class-staircase/blob/e679c8eba4df1222bdf1772279ddca530dae320e/verification/run.json)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/mixed-class-staircase/blob/7803ed218db874f2a14a0b9832e9e56cc3ed8f94/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/mixed-class-staircase/blob/7803ed218db874f2a14a0b9832e9e56cc3ed8f94/README.md)。
+
+### 均匀无向增长历史的不连通概率及其渐近展开
+
+[uig-disconnection](https://github.com/AlexZander-666/uig-disconnection)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/uig-disconnection/releases/tag/v1.0.0) · Disconnection in uniform undirected growth histories | [PDF](papers/uig-disconnection/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/uig-disconnection/releases/download/v1.0.0/main.pdf) · [发行包](https://github.com/AlexZander-666/uig-disconnection/releases/download/v1.0.0/uig-disconnection-v1.0.0.zip) | [53132da18](https://github.com/AlexZander-666/uig-disconnection/tree/53132da18673e1ac9b35ec6e88547c88da8f92de) · [TeX](https://github.com/AlexZander-666/uig-disconnection/blob/53132da18673e1ac9b35ec6e88547c88da8f92de/paper/main.tex) | — |
+
+Lean 声明见 [`UIG187.explicitBound`](https://github.com/AlexZander-666/uig-disconnection/blob/120867f74212681c2c3c2ef6f1ae1da879b7378a/Lean/Result.lean)、[`UIG187.expansion`](https://github.com/AlexZander-666/uig-disconnection/blob/120867f74212681c2c3c2ef6f1ae1da879b7378a/Lean/Result.lean)、[`UIG187.leadingTerm`](https://github.com/AlexZander-666/uig-disconnection/blob/120867f74212681c2c3c2ef6f1ae1da879b7378a/Lean/Result.lean)、[`UIG187.shiftLimit`](https://github.com/AlexZander-666/uig-disconnection/blob/120867f74212681c2c3c2ef6f1ae1da879b7378a/Lean/Result.lean)。另见[验证记录](https://github.com/AlexZander-666/uig-disconnection/blob/53132da18673e1ac9b35ec6e88547c88da8f92de/evidence/run.json)。论文版权归作者所有。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/uig-disconnection/blob/53132da18673e1ac9b35ec6e88547c88da8f92de/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/uig-disconnection/blob/53132da18673e1ac9b35ec6e88547c88da8f92de/README.md)。
+
+### 固定比例取整对最大最小间距上尾的影响
+
+[rounding-maximal-minimal-spacing](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/releases/tag/v1.0.0) · Rounding in the upper tail of maximal minimal spacing | [PDF](papers/rounding-maximal-minimal-spacing/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/releases/download/v1.0.0/note.pdf) · [发行包](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/releases/download/v1.0.0/spacing-v1.0.0.zip) | [533100660](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/tree/5331006602249822eae18d366b9fb48f9ef117d0) · [TeX](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/5331006602249822eae18d366b9fb48f9ef117d0/paper/note.tex) | — |
+
+Lean 声明见 [`Spacing340.control_limit`](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/9c71061dac731c4d7ae06b4288609a852afb5af7/lean/Spacing340.lean#L480)、[`Spacing340.original_exact`](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/9c71061dac731c4d7ae06b4288609a852afb5af7/lean/Bridge340.lean)、[`Spacing340.ratio_bounds`](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/9c71061dac731c4d7ae06b4288609a852afb5af7/lean/Spacing340.lean#L118)、[`Spacing340.source_ratio`](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/9c71061dac731c4d7ae06b4288609a852afb5af7/lean/Bridge340.lean)、[`Spacing340.witness340`](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/9c71061dac731c4d7ae06b4288609a852afb5af7/lean/Bridge340.lean)。另见[验证记录](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/d6450db834d2b63bda95317c969f155add937fe7/evidence/run.json)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/5331006602249822eae18d366b9fb48f9ef117d0/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/rounding-maximal-minimal-spacing/blob/5331006602249822eae18d366b9fb48f9ef117d0/README.md)。
+
+### 三维空间中六个内部互不相交的单位球的最小二阶矩
+
+[six-sphere-moment](https://github.com/AlexZander-666/six-sphere-moment)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/six-sphere-moment/releases/tag/v1.0.0) · The minimum second moment of six unit spheres in three dimensions | [PDF](papers/six-sphere-moment/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/six-sphere-moment/releases/download/v1.0.0/six-sphere-moment-v1.0.0.zip) · [发行版 PDF](https://github.com/AlexZander-666/six-sphere-moment/releases/download/v1.0.0/six.pdf) | [001ce080c](https://github.com/AlexZander-666/six-sphere-moment/tree/001ce080cff5c2dc84e266f59d91db6cb7bedcf1) · [TeX](https://github.com/AlexZander-666/six-sphere-moment/blob/001ce080cff5c2dc84e266f59d91db6cb7bedcf1/paper/six.tex) | — |
+
+Lean 声明见 [`Six.minimum`](https://github.com/AlexZander-666/six-sphere-moment/blob/aadfbecc25c37599af8a6ef26054b554c6693d6e/Lean/SixBalls.lean)。另见[验证记录](https://github.com/AlexZander-666/six-sphere-moment/blob/c11373fc4bb4908be9c682884bf62c1a4a234e2f/evidence/run.json)。作者允许[注明出处分享未改动的论文](https://github.com/AlexZander-666/six-sphere-moment/blob/001ce080cff5c2dc84e266f59d91db6cb7bedcf1/NOTICE)。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/six-sphere-moment/blob/001ce080cff5c2dc84e266f59d91db6cb7bedcf1/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/six-sphere-moment/blob/001ce080cff5c2dc84e266f59d91db6cb7bedcf1/README.md)。
+
+### 环面网格上七个带标号机器人的一般位置联合可达性
+
+[torus-labelled-reachability](https://github.com/AlexZander-666/torus-labelled-reachability)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/torus-labelled-reachability/releases/tag/v1.0.0) · Joint reachability of seven labelled robots in general position on a torus | [PDF](papers/torus-labelled-reachability/v1.0.0/paper.pdf) · [发行包](https://github.com/AlexZander-666/torus-labelled-reachability/releases/download/v1.0.0/torus-v1.0.0.zip) | [286812156](https://github.com/AlexZander-666/torus-labelled-reachability/tree/286812156ff1d37dabcea22b759a8c9bd4c429c7) · [TeX](https://github.com/AlexZander-666/torus-labelled-reachability/blob/286812156ff1d37dabcea22b759a8c9bd4c429c7/paper/torus.tex) | — |
+
+Lean 声明见 [`Robots.PA.explicit304`](https://github.com/AlexZander-666/torus-labelled-reachability/blob/be2af8064cef6518e8efc1f4455bb8d4758b253c/lean/Slots.lean)。另见[验证记录](https://github.com/AlexZander-666/torus-labelled-reachability/blob/5b5842c521fa84c9a6d5656f618a740771ed20a9/verification/run.json)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/torus-labelled-reachability/blob/286812156ff1d37dabcea22b759a8c9bd4c429c7/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/torus-labelled-reachability/blob/286812156ff1d37dabcea22b759a8c9bd4c429c7/README.md)。
+
+### 连通闭曲流中带符号拱数的格点局部极限定理
+
+[signed-arch-local-limit](https://github.com/AlexZander-666/signed-arch-local-limit)
+
+| 发布日（UTC） | 版本与论文 | PDF | 固定源码 | Zenodo |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 | [v1.0.0](https://github.com/AlexZander-666/signed-arch-local-limit/releases/tag/v1.0.0) · A lattice local limit for the signed arch count of a closed meander | [PDF](papers/signed-arch-local-limit/v1.0.0/paper.pdf) · [发行版 PDF](https://github.com/AlexZander-666/signed-arch-local-limit/releases/download/v1.0.0/meanders.pdf) · [源码包](https://github.com/AlexZander-666/signed-arch-local-limit/releases/download/v1.0.0/p308-source.zip) · [验证包](https://github.com/AlexZander-666/signed-arch-local-limit/releases/download/v1.0.0/p308-verification.zip) | [59a262987](https://github.com/AlexZander-666/signed-arch-local-limit/tree/59a26298771b35c4db6800e2483bb4c068b55acb) · [TeX](https://github.com/AlexZander-666/signed-arch-local-limit/blob/59a26298771b35c4db6800e2483bb4c068b55acb/paper/meanders.tex) | — |
+
+Lean 声明见 [`P308.signed_arch_local_limit`](https://github.com/AlexZander-666/signed-arch-local-limit/blob/4a707554cb7e5ce9f4cbb8cc245a4268cf45b13d/Lean/Complete.lean)。另见[验证记录](https://github.com/AlexZander-666/signed-arch-local-limit/blob/e72f125370494531dbee8a6715341d73e404870b/verification/local_run.json)。论文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原创代码采用 [Apache-2.0](https://github.com/AlexZander-666/signed-arch-local-limit/blob/59a26298771b35c4db6800e2483bb4c068b55acb/LICENSE) 许可。见[项目说明](https://github.com/AlexZander-666/signed-arch-local-limit/blob/59a26298771b35c4db6800e2483bb4c068b55acb/README.md)。

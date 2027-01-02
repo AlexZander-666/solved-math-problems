@@ -202,3 +202,30 @@
 [submodule "projects/bipartite-diameter-second-trees"]
 	path = projects/bipartite-diameter-second-trees
 	url = https://github.com/AlexZander-666/bipartite-diameter-second-trees.git
+[submodule "projects/rectangle-grid-forcing-layers"]
+	path = projects/rectangle-grid-forcing-layers
+	url = https://github.com/AlexZander-666/rectangle-grid-forcing-layers.git
+[submodule "projects/square-triple-minimum"]
+	path = projects/square-triple-minimum
+	url = https://github.com/AlexZander-666/square-triple-minimum.git
+[submodule "projects/ding-nine-state-abelian-complexity"]
+	path = projects/ding-nine-state-abelian-complexity
+	url = https://github.com/AlexZander-666/ding-nine-state-abelian-complexity.git
+[submodule "projects/mixed-class-staircase"]
+	path = projects/mixed-class-staircase
+	url = https://github.com/AlexZander-666/mixed-class-staircase.git
+[submodule "projects/uig-disconnection"]
+	path = projects/uig-disconnection
+	url = https://github.com/AlexZander-666/uig-disconnection.git
+[submodule "projects/rounding-maximal-minimal-spacing"]
+	path = projects/rounding-maximal-minimal-spacing
+	url = https://github.com/AlexZander-666/rounding-maximal-minimal-spacing.git
+[submodule "projects/six-sphere-moment"]
+	path = projects/six-sphere-moment
+	url = https://github.com/AlexZander-666/six-sphere-moment.git
+[submodule "projects/torus-labelled-reachability"]
+	path = projects/torus-labelled-reachability
+	url = https://github.com/AlexZander-666/torus-labelled-reachability.git
+[submodule "projects/signed-arch-local-limit"]
+	path = projects/signed-arch-local-limit
+	url = https://github.com/AlexZander-666/signed-arch-local-limit.git
